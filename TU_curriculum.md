@@ -3,16 +3,17 @@ markdown
 
 ---
 
-## siksha | 1/13 | Come On In, Students! | word-search | Medium
+## siksha | 1/13 | Come On In, Students! | word-search | Easy
 Ref: https://upanishads.org.in
 Image: assets/lessons/siksha-01-students.jpg
 Hook: Come on in students from everywhere! Come here like rivers flowing into the ocean of learning.
-- आयन्तु | come | आ + इ | आ मा यन्तु ब्रह्मचारिणः स्वाहा | may students come to me from everywhere
-- दमायन्तु | self-control | दम् | दमायन्तु ब्रह्मचारिणः स्वाहा | may they practice self-restraint
-- शमायन्तु | peace | शम् | शमायन्तु ब्रह्मचारिणः स्वाहा | may they cultivate inner stillness
-- यन्ति | flow | इ | यथापः प्रवता यन्ति | just as waters flow downward naturally
-- सन्धावन्ति | rush together | सम् + धाव् | यथा मासा अहर्जरम् एवं मां ब्रह्मचारिणः धातर आयन्तु सर्वतः स्वाहा | just as months merge into the year, may seekers gather unto me
-- आवह | bring | आ + वह् | ततो मे श्रियमावह | thereafter, bring auspicious abundance to me
+- आयन्तु | come | | आ मा यन्तु ब्रह्मचारिणः स्वाहा | may students come to me from everywhere
+- दमायन्तु | self-control | | दमायन्तु ब्रह्मचारिणः स्वाहा | may they practice self-restraint
+- शमायन्तु | peace | | शमायन्तु ब्रह्मचारिणः स्वाहा | may they cultivate inner stillness
+- वासांसि | clothing | | वासांसि मम गावश्च | may clothing be there for household
+- गावः | cattle | | वासांसि मम गावश्च | may cattle be there
+- अन्नम् | food | | अन्नपाने च सर्वदा | may food be there
+- श्रियम् | prosperity | | ततो मे श्रियमावह | may prosperity be there
 
 ## siksha | 2/13 | Teacher's Silent Prayer | match | Easy
 Ref: https://upanishads.org.in
