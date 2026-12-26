@@ -11,43 +11,44 @@
     * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
     html, body { height: 100dvh; overflow: hidden; background: #FFFFFF; color: #121212; font-family: Georgia, "Times New Roman", serif; }
     body { display: flex; justify-content: center; }
-    .app { width: 100%; max-width: 460px; height: 100dvh; background: #FFFFFF; display: flex; flex-direction: column; padding: 8px 16px 12px; position: relative; }
-    .crumb { font-size: 12px; color: #121212; text-decoration: none; display: inline-block; margin-bottom: 2px; }
-    .masthead { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; border-bottom: 2px solid #121212; padding-bottom: 6px; }
-    .valli-title { font-family: "Noto Serif Devanagari", serif; font-size: 29px; font-weight: 900; line-height: 1.38; padding-top: 4px; white-space: nowrap; }
+    .app { width: 100%; max-width: 460px; height: 100dvh; background: #FFFFFF; display: flex; flex-direction: column; padding: 6px 16px 12px; position: relative; }
+    .crumb { font-size: 12px; color: #121212; text-decoration: none; display: inline-block; margin-bottom: 1px; }
+    .masthead { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; border-bottom: 2px solid #121212; padding-bottom: 5px; }
+    .valli-title { font-family: "Noto Serif Devanagari", serif; font-size: 29px; font-weight: 900; line-height: 1.38; padding-top: 2px; white-space: nowrap; }
     .valli-frac { font-family: Georgia, serif; font-size: 14px; font-weight: 700; margin-left: 4px; }
     .stage-title { font-size: 16px; font-weight: 900; line-height: 1.2; text-align: right; max-width: 44%; }
-    .utility { display: flex; justify-content: space-between; align-items: center; padding: 8px 0; font-size: 12.5px; border-bottom: 1px solid #121212; }
+    .utility { display: flex; justify-content: space-between; align-items: center; padding: 7px 0; font-size: 12.5px; border-bottom: 1px solid #121212; }
     .u-item { display: inline-flex; align-items: center; gap: 4px; background: none; border: none; color: #121212; font-family: inherit; font-size: 12.5px; cursor: pointer; text-decoration: none; }
     .u-mode { letter-spacing: 0.6px; }
     .u-lesson { font-style: italic; }
     .bulb-btn { width: 26px; height: 26px; border-radius: 50%; background: #F8D030; border: 1px solid #121212; display: inline-flex; align-items: center; justify-content: center; cursor: pointer; }
     .next-link { font-weight: 700; text-decoration: underline; }
-    .status-line { text-align: center; font-size: 13px; font-weight: 700; min-height: 24px; padding: 6px 0 2px; font-family: "Noto Serif Devanagari", Georgia, serif; }
-    .board-wrap { flex: 1; display: flex; flex-direction: column; justify-content: center; align-items: center; min-height: 0; }
-    .ws-stage { position: relative; width: min(84vw, 330px); height: min(84vw, 330px); touch-action: none; user-select: none; }
+    .status-line { text-align: center; font-size: 13.5px; font-weight: 700; padding: 6px 0 4px; font-family: "Noto Serif Devanagari", Georgia, serif; }
+
+    /* Top-aligned board wrapper — zero wasted space above grid */
+    .board-wrap { flex: 1; display: flex; flex-direction: column; justify-content: flex-start; align-items: center; min-height: 0; padding-top: 2px; }
+    .ws-stage { position: relative; width: min(82vw, 320px); height: min(82vw, 320px); touch-action: none; user-select: none; }
     .ws-svg { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
     .ws-grid { position: relative; z-index: 2; display: grid; width: 100%; height: 100%; }
     .ws-cell { display: flex; align-items: center; justify-content: center; font-family: "Noto Serif Devanagari", serif; font-size: 22px; font-weight: 400; cursor: pointer; }
 
-    /* Bottom Key Words — Horizontal Divider Line & Borderless Clean Text */
+    /* Full-width divider line + borderless bottom key words */
+    .grid-divider { width: 100%; border: none; border-top: 1px solid #121212; margin: 8px 0; }
     .pill-bank {
       width: 100%;
-      border-top: 1px solid #121212;
-      margin-top: 10px;
-      padding-top: 10px;
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 6px 12px;
-      justify-items: center;
+      gap: 6px 14px;
+      justify-items: start;
+      padding: 0 4px;
     }
     .word-pill {
       width: fit-content;
       max-width: 100%;
-      padding: 2px 8px;
+      padding: 2px 6px;
       border: none;
-      border-radius: 4px;
-      background: #FFFFFF;
+      border-radius: 0;
+      background: transparent;
       font-size: 13.5px;
       line-height: 1.35;
       white-space: nowrap;
@@ -57,7 +58,7 @@
     .word-pill strong { font-family: "Noto Serif Devanagari", serif; font-weight: 700; margin-right: 4px; }
     .word-pill.solved { background: #F8D030; }
 
-    .conn-wrap { width: 100%; display: flex; flex-direction: column; gap: 6px; }
+    .conn-wrap { width: 100%; display: flex; flex-direction: column; gap: 6px; margin-top: 6px; }
     .conn-solved { border: 1.5px solid #121212; background: #FFFFFF; border-radius: 7px; padding: 7px 10px; text-align: center; font-family: "Noto Serif Devanagari", serif; font-size: 13px; }
     .conn-solved strong { display: block; font-size: 14px; }
     .conn-grid { display: grid; gap: 6px; width: 100%; }
@@ -67,7 +68,7 @@
     .conn-actions { display: flex; justify-content: center; gap: 10px; margin-top: 8px; }
     .btn-bw { border: 1.5px solid #121212; background: #FFFFFF; color: #121212; font-family: Georgia, serif; font-weight: 700; font-size: 13px; padding: 7px 16px; border-radius: 999px; cursor: pointer; }
     .btn-bw.solid { background: #121212; color: #FFFFFF; }
-    .match-grid { width: 100%; display: grid; grid-template-columns: 1.25fr 1fr; gap: 8px; }
+    .match-grid { width: 100%; display: grid; grid-template-columns: 1.25fr 1fr; gap: 8px; margin-top: 6px; }
     .match-col { display: flex; flex-direction: column; gap: 8px; }
     .match-card { border: 1px solid #121212; border-radius: 8px; background: #FFFFFF; color: #121212; font-weight: 700; font-size: 13px; line-height: 1.35; padding: 10px; min-height: 52px; display: flex; align-items: center; justify-content: center; text-align: center; cursor: pointer; }
     .match-card.sa { font-family: "Noto Serif Devanagari", serif; font-size: 15px; }
@@ -108,7 +109,7 @@
       <button class="bulb-btn" id="clue-btn" title="Clue" aria-label="Clue">💡</button>
       <a class="u-item next-link" id="top-next" href="#">Next Game</a>
     </div>
-    <div class="status-line" id="status-line">Trace the akṣaras · 0 of 7 found</div>
+    <div class="status-line" id="status-line">Trace the word · 0 of 7 found</div>
     <div class="board-wrap" id="board-wrap"></div>
     <div class="win-bar" id="win-bar"><strong>Stage Complete!</strong><a class="win-btn" id="win-next" href="#">Next Game →</a></div>
     <section class="drawer" id="lesson-drawer">
@@ -277,8 +278,8 @@
       const { N, grid, placements } = buildWordSearchGrid(stage.items);
       const solved = new Set(); let activePath = [], clueCell = null, dragging = false;
       const cellSpan = 500 / N;
-      status.textContent = `Trace the akṣaras · 0 of ${stage.items.length} found`;
-      wrap.innerHTML = `<div class="ws-stage" id="ws-stage"><svg class="ws-svg" id="ws-svg" viewBox="0 0 500 500"></svg><div class="ws-grid" id="ws-grid" style="grid-template-columns:repeat(${N},1fr);grid-template-rows:repeat(${N},1fr);"></div></div><div class="pill-bank" id="pill-bank"></div>`;
+      status.textContent = `Trace the word · 0 of ${stage.items.length} found`;
+      wrap.innerHTML = `<div class="ws-stage" id="ws-stage"><svg class="ws-svg" id="ws-svg" viewBox="0 0 500 500"></svg><div class="ws-grid" id="ws-grid" style="grid-template-columns:repeat(${N},1fr);grid-template-rows:repeat(${N},1fr);"></div></div><hr class="grid-divider" /><div class="pill-bank" id="pill-bank"></div>`;
       const gridEl = document.getElementById("ws-grid"), svgEl = document.getElementById("ws-svg"), bankEl = document.getElementById("pill-bank");
       for (let r = 0; r < N; r++) for (let c = 0; c < N; c++) { const cell = document.createElement("div"); cell.className = "ws-cell"; cell.textContent = grid[r][c]; gridEl.appendChild(cell); }
       stage.items.forEach(it => { const pill = document.createElement("div"); pill.className = "word-pill"; pill.dataset.sa = it.sa; pill.innerHTML = `<strong>${it.sa}</strong> ${it.en}`; bankEl.appendChild(pill); });
@@ -329,7 +330,7 @@
           status.textContent = `${match.sa} ${match.en} · ${solved.size} of ${stage.items.length} found`;
           if (solved.size === stage.items.length) document.getElementById("win-bar").classList.add("show");
         } else {
-          status.textContent = `Trace the akṣaras · ${solved.size} of ${stage.items.length} found`;
+          status.textContent = `Trace the word · ${solved.size} of ${stage.items.length} found`;
         }
         activePath = []; drawPaths();
       });
