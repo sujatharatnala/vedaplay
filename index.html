@@ -1,3 +1,4 @@
+html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -11,11 +12,11 @@
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body { background: #FFFFFF; color: #121212; font-family: Georgia, "Times New Roman", serif; line-height: 1.55; display: flex; justify-content: center; }
     .sheet { width: 100%; max-width: 480px; min-height: 100dvh; background: #FFFFFF; padding: 22px 20px 36px; }
-    header { border-bottom: 2px solid #121212; padding-bottom: 10px; margin-bottom: 18px; display: flex; justify-content: space-between; align-items: baseline; }
+    header { border-bottom: 2px solid #121212; padding-bottom: 10px; margin-bottom: 16px; display: flex; justify-content: space-between; align-items: baseline; }
     .brand { font-size: 28px; font-weight: 900; letter-spacing: -0.5px; }
     .tagline { font-size: 13px; font-style: italic; }
-    .hero-art { display: block; width: 170px; height: auto; margin: 4px auto 14px; }
-    h1 { font-size: 22px; margin-bottom: 8px; }
+    .hero-art { display: block; width: 240px; max-width: 80%; height: auto; margin: 4px auto 14px; }
+    h1 { font-size: 22px; margin-bottom: 10px; }
     p { font-size: 15px; margin-bottom: 12px; }
     .section-label { font-size: 12px; text-transform: uppercase; letter-spacing: 1px; border-top: 2px solid #121212; padding-top: 14px; margin: 22px 0 12px; font-weight: 700; }
     .deck-card { border: 1px solid #121212; border-radius: 8px; padding: 14px 16px; margin-bottom: 12px; display: flex; justify-content: space-between; align-items: center; gap: 12px; }
@@ -30,33 +31,72 @@
   </style>
 </head>
 <body>
-  <main class="sheet">
-    <header><div class="brand">vedaplay</div><div class="tagline">Sanskrit Word Games</div></header>
-    <img class="hero-art" src="assets/hero-bird.jpg" alt="Bird solving a Sanskrit word puzzle" onerror="this.style.display='none'" />
-    <h1>Come on in!</h1>
-    <p>A humble effort to gamify word games based on beginner sūktams, Rudram, and Taittirīya Upaniṣad. And why not? The sacred sounds of Vedas fire thoughts and connections.</p>
-    <p>Step into ancient wisdom through <strong>Find the Word</strong>, <strong>Connections</strong>, and <strong>Match the Pairs</strong>—crisp puzzles across <strong>Easy</strong> and <strong>Medium</strong> levels, paired with bite-sized mini lessons and illustrations for key chapters.</p>
-    <div class="section-label">Taittirīya Upaniṣad · 28 Games</div>
-    <div class="deck-card">
-      <div><div class="valli-head"><span class="valli-sa">शीक्षावल्ली</span><span class="valli-count">· 13 Games</span></div><div class="valli-desc">Phonetics, cosmic cities, sacred 3s &amp; 5s, and graduation vows.</div></div>
-      <a class="play-btn" href="play.html?deck=TU&valli=siksha&stage=1">Play →</a>
-    </div>
-    <div class="deck-card">
-      <div><div class="valli-head"><span class="valli-sa">ब्रह्मानन्दवल्ली</span><span class="valli-count">· 10 Games</span></div><div class="valli-desc">The five inner sheaths, cosmic creation, and the ladder of bliss.</div></div>
-      <a class="play-btn" href="play.html?deck=TU&valli=brahmananda&stage=1">Play →</a>
-    </div>
-    <div class="deck-card">
-      <div><div class="valli-head"><span class="valli-sa">भृगुवल्ली</span><span class="valli-count">· 5 Games</span></div><div class="valli-desc">Gateways to Brahman, deep inquiry, sacred food vows, and oneness.</div></div>
-      <a class="play-btn" href="play.html?deck=TU&valli=bhrugu&stage=1">Play →</a>
-    </div>
-    <div class="section-label">Upcoming Decks</div>
-    <div class="upcoming"><strong>The Beginner Sūktams</strong> — Puruṣa, Śrī, Nārāyaṇa, Viṣṇu, Bhū, Durgā, Medhā, Mantra Puṣpam · <em>Curating</em></div>
-    <div class="upcoming"><strong>Rudram &amp; Camakam</strong> — Verbs, occupations, nature, weapons · <em>Curating</em></div>
-    <footer>
-      <div>In the spirit of learning and teaching</div>
-      <div><strong>Śrī Gurubhyo Namaḥ</strong></div>
-      <div class="disclaimer">Disclaimer: Language used is conversational and engaging, only meant for getting the diction and ideas, not for deep philosophical message.<br />Powered by Gemini AI for review and web design.</div>
-    </footer>
-  </main>
+  <main class="sheet" id="app"></main>
+  <script>
+    function mdInline(text) {
+      return text.replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>").replace(/\*(.+?)\*/g, "<em>$1</em>");
+    }
+
+    async function loadHome() {
+      const res = await fetch(`home.md?v=${Date.now()}`);
+      const md = await res.text();
+      let brand = "vedaplay", tagline = "", image = "", heading = "", paras = [];
+      let sections = [], curSec = null, footer1 = "", footer2 = "", disclaimer = "", credit = "";
+
+      md.split(/\r?\n/).forEach(raw => {
+        const line = raw.trim();
+        if (!line) return;
+        if (line.startsWith("Brand:")) brand = line.slice(6).trim();
+        else if (line.startsWith("Tagline:")) tagline = line.slice(8).trim();
+        else if (line.startsWith("Image:")) image = line.slice(6).trim();
+        else if (line.startsWith("# ")) heading = line.slice(2).trim();
+        else if (line.startsWith("## ")) {
+          curSec = { title: line.slice(3).trim(), items: [] };
+          sections.push(curSec);
+        } else if (line.startsWith("- ") && curSec) {
+          curSec.items.push(line.slice(2).split("|").map(s => s.trim()));
+        } else if (line.startsWith("Footer1:")) footer1 = line.slice(8).trim();
+        else if (line.startsWith("Footer2:")) footer2 = line.slice(8).trim();
+        else if (line.startsWith("Disclaimer:")) disclaimer = line.slice(11).trim();
+        else if (line.startsWith("Credit:")) credit = line.slice(7).trim();
+        else if (!curSec) paras.push(line);
+      });
+
+      const pngFallback = image.replace(/\.jpg$/i, ".png");
+      let html = `<header><div class="brand">${brand}</div><div class="tagline">${tagline}</div></header>`;
+      if (image) {
+        html += `<img class="hero-art" src="${image}" alt="" onerror="if(this.src.endsWith('.jpg')){this.src='${pngFallback}';}else{this.style.display='none';}" />`;
+      }
+      if (heading) html += `<h1>${heading}</h1>`;
+      paras.forEach(p => { html += `<p>${mdInline(p)}</p>`; });
+
+      sections.forEach(sec => {
+        html += `<div class="section-label">${sec.title}</div>`;
+        sec.items.forEach(cols => {
+          if (cols.length >= 4) {
+            html += `<div class="deck-card">
+              <div>
+                <div class="valli-head"><span class="valli-sa">${cols[0]}</span><span class="valli-count">${cols[1]}</span></div>
+                <div class="valli-desc">${cols[2]}</div>
+              </div>
+              <a class="play-btn" href="${cols[3]}">Play →</a>
+            </div>`;
+          } else {
+            html += `<div class="upcoming"><strong>${cols[0]}</strong> — ${mdInline(cols[1] || "")}</div>`;
+          }
+        });
+      });
+
+      html += `<footer>
+        <div>${footer1}</div>
+        <div><strong>${footer2}</strong></div>
+        <div class="disclaimer">${disclaimer}<br />${credit}</div>
+      </footer>`;
+
+      document.getElementById("app").innerHTML = html;
+    }
+
+    loadHome();
+  </script>
 </body>
 </html>
