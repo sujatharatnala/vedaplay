@@ -1,0 +1,18 @@
+<svg xmlns="http://w3.org" viewBox="0 0 128 128">
+  <rect width="128" height="128" rx="28" fill="#FFFFFF"/>
+  <!-- Tail feathers -->
+  <path d="M24 72 L10 56 L22 76 L10 88 L28 82 Z" fill="#F8D030" stroke="#121212" stroke-width="6" stroke-linejoin="round"/>
+  <!-- Curious plump body & tilted head -->
+  <path d="M32 76 C28 46, 54 24, 80 30 C102 35, 108 58, 100 80 C92 102, 58 106, 38 92 Z" fill="#F8D030" stroke="#121212" stroke-width="6" stroke-linejoin="round"/>
+  <!-- Cute head tuft -->
+  <path d="M66 28 Q62 14 74 18 Q72 24 76 29" fill="none" stroke="#121212" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Little white wing -->
+  <path d="M48 68 Q68 60 72 80 Q54 90 48 68 Z" fill="#FFFFFF" stroke="#121212" stroke-width="5.5" stroke-linejoin="round"/>
+  <!-- Beak -->
+  <polygon points="101,56 120,63 101,71" fill="#FFFFFF" stroke="#121212" stroke-width="6" stroke-linejoin="round"/>
+  <!-- Large curious eye -->
+  <circle cx="84" cy="52" r="10" fill="#121212"/>
+  <circle cx="87" cy="49" r="3.5" fill="#FFFFFF"/>
+  <!-- Tiny legs -->
+  <path d="M58 101 L58 114 M50 114 L66 114 M76 100 L76 114 M68 114 L84 114" stroke="#121212" stroke-width="5.5" stroke-linecap="round"/>
+</svg>
