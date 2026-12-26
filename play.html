@@ -10,22 +10,22 @@
   <link href="https://googleapis.com" rel="stylesheet" />
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
-    html, body { height: 100dvh; overflow: hidden; background: #FFFFFF; color: #121212; font-family: Georgia, "Times New Roman", serif; }
+    html, body { height: 100dvh; overflow: hidden; background: #FFFFFF; color: #121212; font-family: "Newsreader", Georgia, "Times New Roman", serif; }
     body { display: flex; justify-content: center; }
     .app { width: 100%; max-width: 460px; height: 100dvh; background: #FFFFFF; display: flex; flex-direction: column; padding: 10px 16px 12px; position: relative; overflow-y: auto; }
     .masthead { display: flex; justify-content: space-between; align-items: flex-end; gap: 8px; border-bottom: 2px solid #121212; padding-bottom: 6px; }
     .valli-lockup { display: flex; align-items: center; gap: 6px; min-width: 0; }
     .valli-title { font-family: "Noto Serif Devanagari", serif; font-size: 27px; font-weight: 900; line-height: 1.38; padding-top: 2px; white-space: nowrap; }
-    .valli-frac { font-family: Georgia, serif; font-size: 13.5px; font-weight: 700; margin-left: 4px; }
-    .stage-title { font-size: 17px; font-weight: 900; line-height: 1.2; text-align: right; max-width: 44%; }
+    .valli-frac { font-family: "Libre Franklin", sans-serif; font-size: 12.5px; font-weight: 800; margin-left: 4px; }
+    .stage-title { font-family: "Newsreader", Georgia, serif; font-size: 18.5px; font-weight: 800; line-height: 1.15; letter-spacing: -0.2px; text-align: right; max-width: 44%; }
 
     /* 3-Item Justified Utility Bar: Timer | Book + Underlined mini lesson | Mustard Bulb */
     .utility { display: flex; justify-content: space-between; align-items: center; padding: 7px 0; border-bottom: 1px solid #121212; font-size: 13.5px; }
-    .timer-box { display: inline-flex; align-items: center; gap: 5px; font-variant-numeric: tabular-nums; }
-    .lesson-trigger { display: inline-flex; align-items: center; gap: 6px; background: none; border: none; color: #121212; font-family: Georgia, serif; font-size: 14px; font-style: italic; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+    .timer-box { display: inline-flex; align-items: center; gap: 5px; font-family: "Libre Franklin", sans-serif; font-size: 12.5px; font-weight: 700; font-variant-numeric: tabular-nums; }
+    .lesson-trigger { display: inline-flex; align-items: center; gap: 6px; background: none; border: none; color: #121212; font-family: "Newsreader", Georgia, serif; font-size: 14.5px; font-style: italic; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
     .bulb-btn { width: 28px; height: 28px; border-radius: 50%; background: #F8D030; border: 1.5px solid #121212; display: inline-flex; align-items: center; justify-content: center; cursor: pointer; }
 
-    .status-line { text-align: center; font-size: 13px; font-weight: 700; letter-spacing: 0.4px; padding: 6px 0 4px; font-family: "Noto Serif Devanagari", Georgia, serif; }
+    .status-line { text-align: center; font-family: "Libre Franklin", "Noto Serif Devanagari", sans-serif; font-size: 12px; font-weight: 800; letter-spacing: 1px; padding: 7px 0 5px; }
     .board-wrap { display: flex; flex-direction: column; justify-content: flex-start; align-items: center; padding-top: 2px; }
     .ws-stage { position: relative; width: min(82vw, 315px); height: min(82vw, 315px); touch-action: none; user-select: none; }
     .ws-svg { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
@@ -34,7 +34,7 @@
 
     .grid-divider { width: 100%; border: none; border-top: 1px solid #121212; margin: 8px 0; }
     .pill-bank { width: 100%; display: grid; grid-template-columns: 1fr 1fr; gap: 6px 14px; justify-items: start; padding: 0 4px; }
-    .word-pill { width: fit-content; max-width: 100%; padding: 2px 6px; border: none; border-radius: 0; background: transparent; font-size: 13.5px; line-height: 1.35; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .word-pill { width: fit-content; max-width: 100%; padding: 2px 6px; border: none; border-radius: 0; background: transparent; font-family: "Newsreader", Georgia, serif; font-size: 14px; line-height: 1.35; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
     .word-pill strong { font-family: "Noto Serif Devanagari", serif; font-weight: 700; margin-right: 4px; }
     .word-pill.solved { background: #F8D030; }
 
@@ -46,11 +46,11 @@
     .conn-tile.anchor { border-width: 2px; }
     .conn-tile.selected { background: #121212; color: #FFFFFF; }
     .conn-actions { display: flex; justify-content: center; gap: 10px; margin-top: 8px; }
-    .btn-bw { border: 1.5px solid #121212; background: #FFFFFF; color: #121212; font-family: Georgia, serif; font-weight: 700; font-size: 13px; padding: 7px 16px; border-radius: 999px; cursor: pointer; }
+    .btn-bw { border: 1.5px solid #121212; background: #FFFFFF; color: #121212; font-family: "Libre Franklin", sans-serif; font-weight: 700; font-size: 12.5px; letter-spacing: 0.5px; padding: 7px 16px; border-radius: 999px; cursor: pointer; }
     .btn-bw.solid { background: #121212; color: #FFFFFF; }
     .match-grid { width: 100%; display: grid; grid-template-columns: 1.25fr 1fr; gap: 8px; margin-top: 6px; }
     .match-col { display: flex; flex-direction: column; gap: 8px; }
-    .match-card { border: 1px solid #121212; border-radius: 8px; background: #FFFFFF; color: #121212; font-weight: 700; font-size: 13px; line-height: 1.35; padding: 10px; min-height: 52px; display: flex; align-items: center; justify-content: center; text-align: center; cursor: pointer; }
+    .match-card { border: 1px solid #121212; border-radius: 8px; background: #FFFFFF; color: #121212; font-family: "Newsreader", Georgia, serif; font-weight: 700; font-size: 13.5px; line-height: 1.35; padding: 10px; min-height: 52px; display: flex; align-items: center; justify-content: center; text-align: center; cursor: pointer; }
     .match-card.sa { font-family: "Noto Serif Devanagari", serif; font-size: 15px; }
     .match-card.selected { background: #121212; color: #FFFFFF; }
 
@@ -64,7 +64,7 @@
       margin-top: 14px;
       border-top: 1px solid #121212;
     }
-    .win-note { font-size: 12px; font-weight: 900; text-transform: uppercase; letter-spacing: 0.4px; visibility: hidden; text-align: center; }
+    .win-note { font-family: "Libre Franklin", sans-serif; font-size: 11.5px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.6px; visibility: hidden; text-align: center; }
     .win-note.show { visibility: visible; }
     .nav-link {
       display: inline-flex;
@@ -73,10 +73,10 @@
       background: none;
       border: none;
       color: #121212;
-      font-family: Georgia, serif;
-      font-weight: 900;
-      font-size: 13px;
-      letter-spacing: 0.7px;
+      font-family: "Libre Franklin", sans-serif;
+      font-weight: 800;
+      font-size: 12.5px;
+      letter-spacing: 0.9px;
       text-transform: uppercase;
       padding: 4px 2px;
       text-decoration: none;
@@ -89,16 +89,16 @@
     .drawer-top { position: sticky; top: 0; background: #FFFFFF; border-bottom: 2px solid #121212; padding: 12px 16px; display: flex; justify-content: space-between; align-items: center; z-index: 5; }
     .drawer-body { padding: 16px; }
     .lesson-art { display: block; width: 100%; max-width: 100%; height: auto; border-radius: 8px; margin: 0 auto 14px; }
-    .lesson-hook { font-size: 15px; font-style: italic; margin-bottom: 14px; }
+    .lesson-hook { font-family: "Newsreader", Georgia, serif; font-size: 15.5px; font-style: italic; margin-bottom: 14px; }
     .lesson-card { border: 1px solid #121212; border-radius: 8px; padding: 10px 12px; margin-bottom: 10px; }
     .lc-line1 { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; margin-bottom: 4px; }
     .lc-sa { font-family: "Noto Serif Devanagari", serif; font-size: 19px; font-weight: 900; }
     .lc-root { font-family: "Noto Serif Devanagari", serif; font-size: 13.5px; }
-    .lc-en { font-weight: 700; font-size: 13.5px; }
+    .lc-en { font-family: "Libre Franklin", sans-serif; font-weight: 700; font-size: 13px; }
     .lc-phrase { font-family: "Noto Serif Devanagari", serif; font-size: 15px; line-height: 1.4; margin-bottom: 3px; }
     .lc-phrase strong { font-weight: 900; background: #F8D030; padding: 0 3px; border-radius: 3px; }
-    .lc-meaning { font-size: 13px; line-height: 1.35; }
-    .ref-link { display: inline-block; margin-top: 10px; font-size: 12.5px; color: #121212; font-weight: 700; }
+    .lc-meaning { font-family: "Newsreader", Georgia, serif; font-size: 13.5px; line-height: 1.35; }
+    .ref-link { display: inline-block; margin-top: 10px; font-family: "Libre Franklin", sans-serif; font-size: 12.5px; color: #121212; font-weight: 700; }
   </style>
 </head>
 <body>
