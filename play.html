@@ -29,8 +29,8 @@
     .ws-svg { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
     .ws-grid { position: relative; z-index: 2; display: grid; width: 100%; height: 100%; }
     .ws-cell { display: flex; align-items: center; justify-content: center; font-family: "Noto Serif Devanagari", serif; font-size: 22px; font-weight: 400; cursor: pointer; }
-    .pill-bank { width: 100%; display: grid; grid-template-columns: 1fr 1fr; gap: 7px 12px; padding-top: 6px; justify-items: center; }
-    .word-pill { width: fit-content; max-width: 100%; padding: 4px 10px; border: 1px solid #121212; border-radius: 999px; background: #FFFFFF; font-size: 13px; line-height: 1.35; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .pill-bank { width: 100%; display: grid; grid-template-columns: 1fr 1fr; gap: 6px 10px; padding-top: 6px; justify-items: center; }
+    .word-pill { width: fit-content; max-width: 100%; padding: 3px 10px; border: 1px solid #121212; border-radius: 999px; background: #FFFFFF; font-size: 13px; line-height: 1.35; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
     .word-pill strong { font-family: "Noto Serif Devanagari", serif; font-weight: 700; margin-right: 4px; }
     .word-pill.solved { background: #F8D030; }
     .conn-wrap { width: 100%; display: flex; flex-direction: column; gap: 6px; }
@@ -52,12 +52,12 @@
     .win-bar.show { display: flex; }
     .win-btn { background: #F8D030; color: #121212; border: 1.5px solid #121212; font-family: Georgia, serif; font-weight: 900; font-size: 13.5px; padding: 7px 14px; border-radius: 6px; text-decoration: none; cursor: pointer; }
 
-    /* Mini Lesson Drawer — 3-Line Card Template */
+    /* Mini Lesson Drawer — Full-Width Art & 3-Line Card Template */
     .drawer { position: absolute; inset: 0; background: #FFFFFF; z-index: 30; display: none; flex-direction: column; overflow-y: auto; }
     .drawer.open { display: flex; }
     .drawer-top { position: sticky; top: 0; background: #FFFFFF; border-bottom: 2px solid #121212; padding: 12px 16px; display: flex; justify-content: space-between; align-items: center; z-index: 5; }
     .drawer-body { padding: 16px; }
-    .lesson-art { display: block; max-width: 220px; margin: 0 auto 14px; }
+    .lesson-art { display: block; width: 100%; max-width: 100%; height: auto; border-radius: 8px; margin: 0 auto 14px; }
     .lesson-hook { font-size: 15px; font-style: italic; margin-bottom: 14px; }
     .lesson-card { border: 1px solid #121212; border-radius: 8px; padding: 10px 12px; margin-bottom: 10px; }
     .lc-line1 { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; margin-bottom: 4px; }
@@ -65,6 +65,7 @@
     .lc-root { font-family: "Noto Serif Devanagari", serif; font-size: 13.5px; }
     .lc-en { font-weight: 700; font-size: 13.5px; }
     .lc-phrase { font-family: "Noto Serif Devanagari", serif; font-size: 15px; line-height: 1.4; margin-bottom: 3px; }
+    .lc-phrase strong { font-weight: 900; background: #F8D030; padding: 0 3px; border-radius: 3px; }
     .lc-meaning { font-size: 13px; line-height: 1.35; }
     .ref-link { display: inline-block; margin-top: 10px; font-size: 12.5px; color: #121212; font-weight: 700; }
   </style>
@@ -83,7 +84,7 @@
       <button class="bulb-btn" id="clue-btn" title="Clue" aria-label="Clue">💡</button>
       <a class="u-item next-link" id="top-next" href="#">Next Game</a>
     </div>
-    <div class="status-line" id="status-line">Trace the akṣaras · 0 of 6 found</div>
+    <div class="status-line" id="status-line">Trace the akṣaras · 0 of 7 found</div>
     <div class="board-wrap" id="board-wrap"></div>
     <div class="win-bar" id="win-bar"><strong>Stage Complete!</strong><a class="win-btn" id="win-next" href="#">Next Game →</a></div>
     <section class="drawer" id="lesson-drawer">
@@ -155,7 +156,7 @@
       const fillers = ["क","म","त","स","व","र","न","प","ल","ज","द","श","ह","ग"];
       const dirs = [[0,1],[1,0],[1,1],[1,-1],[0,-1],[-1,0],[-1,-1],[-1,1]];
 
-      for (let attempt = 0; attempt < 400; attempt++) {
+      for (let attempt = 0; attempt < 500; attempt++) {
         const grid = Array.from({ length: N }, () => Array(N).fill(null)), placements = []; let ok = true;
         for (const w of wordLists) {
           const cands = [];
@@ -203,6 +204,14 @@
       if (stage.type === "word-search") renderWordSearch(stage); else if (stage.type === "connections") renderConnections(stage); else renderMatch(stage);
     }
 
+    function highlightWord(phrase, target) {
+      if (!phrase || !target) return phrase || "";
+      if (phrase.includes(target)) return phrase.replace(target, `<strong>${target}</strong>`);
+      const stem = target.replace(/[ःम्]$/, "");
+      if (stem.length >= 2 && phrase.includes(stem)) return phrase.replace(stem, `<strong>${stem}</strong>`);
+      return phrase;
+    }
+
     function renderDrawer(stage) {
       const drawer = document.getElementById("lesson-drawer"), body = document.getElementById("drawer-body");
       document.getElementById("open-lesson").onclick = () => drawer.classList.add("open");
@@ -216,13 +225,14 @@
         });
       } else {
         stage.items.forEach(it => {
+          const boldPhrase = highlightWord(it.phrase, it.sa);
           html += `<div class="lesson-card">
             <div class="lc-line1">
               <span class="lc-sa">${it.sa}</span>
               ${it.root ? `<span class="lc-root">${it.root}</span>` : ""}
               <span class="lc-en">${it.en}</span>
             </div>
-            ${it.phrase ? `<div class="lc-phrase">${it.phrase}</div>` : ""}
+            ${boldPhrase ? `<div class="lc-phrase">${boldPhrase}</div>` : ""}
             ${it.meaning ? `<div class="lc-meaning">${it.meaning}</div>` : ""}
           </div>`;
         });
