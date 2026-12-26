@@ -25,14 +25,38 @@
     .next-link { font-weight: 700; text-decoration: underline; }
     .status-line { text-align: center; font-size: 13px; font-weight: 700; min-height: 24px; padding: 6px 0 2px; font-family: "Noto Serif Devanagari", Georgia, serif; }
     .board-wrap { flex: 1; display: flex; flex-direction: column; justify-content: center; align-items: center; min-height: 0; }
-    .ws-stage { position: relative; width: min(86vw, 340px); height: min(86vw, 340px); touch-action: none; user-select: none; }
+    .ws-stage { position: relative; width: min(84vw, 330px); height: min(84vw, 330px); touch-action: none; user-select: none; }
     .ws-svg { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
     .ws-grid { position: relative; z-index: 2; display: grid; width: 100%; height: 100%; }
     .ws-cell { display: flex; align-items: center; justify-content: center; font-family: "Noto Serif Devanagari", serif; font-size: 22px; font-weight: 400; cursor: pointer; }
-    .pill-bank { width: 100%; display: grid; grid-template-columns: 1fr 1fr; gap: 6px 10px; padding-top: 6px; justify-items: center; }
-    .word-pill { width: fit-content; max-width: 100%; padding: 3px 10px; border: 1px solid #121212; border-radius: 999px; background: #FFFFFF; font-size: 13px; line-height: 1.35; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+    /* Bottom Key Words — Horizontal Divider Line & Borderless Clean Text */
+    .pill-bank {
+      width: 100%;
+      border-top: 1px solid #121212;
+      margin-top: 10px;
+      padding-top: 10px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6px 12px;
+      justify-items: center;
+    }
+    .word-pill {
+      width: fit-content;
+      max-width: 100%;
+      padding: 2px 8px;
+      border: none;
+      border-radius: 4px;
+      background: #FFFFFF;
+      font-size: 13.5px;
+      line-height: 1.35;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
     .word-pill strong { font-family: "Noto Serif Devanagari", serif; font-weight: 700; margin-right: 4px; }
     .word-pill.solved { background: #F8D030; }
+
     .conn-wrap { width: 100%; display: flex; flex-direction: column; gap: 6px; }
     .conn-solved { border: 1.5px solid #121212; background: #FFFFFF; border-radius: 7px; padding: 7px 10px; text-align: center; font-family: "Noto Serif Devanagari", serif; font-size: 13px; }
     .conn-solved strong { display: block; font-size: 14px; }
@@ -217,7 +241,10 @@
       document.getElementById("open-lesson").onclick = () => drawer.classList.add("open");
       document.getElementById("close-lesson").onclick = () => drawer.classList.remove("open");
       let html = "";
-      if (stage.image) html += `<img class="lesson-art" src="${stage.image}" alt="" onerror="this.style.display='none'" />`;
+      if (stage.image) {
+        const pngFallback = stage.image.replace(/\.jpg$/i, ".png");
+        html += `<img class="lesson-art" src="${stage.image}" alt="" onerror="if(this.src.endsWith('.jpg')){this.src='${pngFallback}';}else{this.style.display='none';}" />`;
+      }
       if (stage.hook) html += `<p class="lesson-hook">${stage.hook}</p>`;
       if (stage.type === "connections") {
         stage.items.forEach(g => {
