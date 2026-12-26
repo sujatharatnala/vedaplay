@@ -19,17 +19,41 @@ Hook: यथाऽऽपः प्रवताऽऽयन्ति । | यथ
 - मासाः | months | | यथा मासा अहर्जरम् | like months flowing into the turning year
 - अहर्जरम् | ripening days | | यथा मासा अहर्जरम् | come like days ripening into the wisdom of years
 
-## siksha | 2/13 | Teacher's Silent Prayer | match | Easy
+## siksha | 2/13 | Teacher's Vision | match | Easy
 Ref: https://upanishads.org.in
-Hook: Before teaching begins, the guide prays for clarity of memory, attentive ears, and inner radiance.
-- Hold the immortal wisdom | धारणो भूयासम्
-- Hear the subtle truth | कर्णाभ्यां भूरि विश्व्रुवम्
-- Guard what I have heard | तन्मे गोपाय
-- May abundance enter me | आ मा विशतु भगा
-- May I merge into source | त्वां भगा प्रविशानि
-- Purify me in your light | सहस्रशाखे त्वयि मृजे
+Image: assets/lessons/siksha-02-bull.jpg
+Hook: O mighty bull of the Vedas, springing forth the nectar of wisdom! | May I be a vessel, ready to receive. | May my ears drink in its sounds, my tongue rejoice in sweet words. | May my intelligence blossom, my body and senses be strong—may the veil be uncovered!
+Hook: यश्छन्दसामृषभो विश्वरूपः । | छन्दोभ्योऽध्यमृतात्सम्बभूव । | स मेन्द्रो मेधया स्पृणोतु । | अमृतस्य देव धारणो भूयासम् । | शरीरं मे विचर्षणम् । जिह्वा मे मधुमत्तमा । | कर्णाभ्यां भूरिविश्रुवम् । | ब्रह्मणः कोशोऽसि मेधया पिहितः । श्रुतं मे गोपाय ।
+Hook: Wash me clean in your thousand-branched stream. | Shine upon me. Dwell in me. | May I enter you, and may you enter me!
+Hook: तस्मिन् सहस्रशाखे । नि भगाहं त्वयि मृजे स्वाहा । | प्रतिवेशोऽसि । प्र मा भाहि । प्र मा पद्यस्व ।
+- छन्दसामृषभः | O mighty bull of the Vedas | | यश्छन्दसामृषभो विश्वरूपः | O mighty bull of the Vedic hymns
+- मेधया स्पृणोतु | strengthen me with  intelligence | | स मेन्द्रो मेधया स्पृणोतु | may the Lord strengthen me with sharp intelligence
+- धारणो भूयासम् | may I become a vessel | धृ | अमृतस्य देव धारणो भूयासम् | O Divine, may I be a vessel of immortality
+- जिह्वा मधुमत्तमा | my tongue sweet as honey | | जिह्वा मे मधुमत्तमा | may my tongue drop pure honey
+- भूरि विश्रुवम् | hear vast wisdom | श्रु | कर्णाभ्यां भूरिविश्रुवम् | may I hear vast manifold lore with both ears
+- श्रुतं मे गोपाय | guard what I have heard | गुप् | श्रुतं मे गोपाय | preserve whole the sacred lore I have studied
+- त्वयि मृजे | wash me clean in you | मृज् | नि भगाहं त्वयि मृजे स्वाहा | in your thousand-branched stream, wash me clean
+- प्रतिवेशोऽसि | you dwell right beside me | | प्रतिवेशोऽसि । प्र मा भाहि । प्र मा पद्यस्व | you are my close neighbor—shine upon and enter me
 
-## siksha | 3/13 | Parts of Sound | word-search | Easy
+## siksha | 3/13 | Teacher's Vision | word-search | Easy
+Ref: https://upanishads.org.in
+Image: assets/lessons/siksha-02-bull.jpg
+Hook: O mighty bull of the Vedas, springing forth the nectar of wisdom! | May I be a vessel, ready to receive. | May my ears drink in its sounds, my tongue rejoice in sweet words. | May my intelligence blossom, my body and senses be strong—may the veil be uncovered!
+Hook: यश्छन्दसामृषभो विश्वरूपः । | छन्दोभ्योऽध्यमृतात्सम्बभूव । | स मेन्द्रो मेधया स्पृणोतु । | अमृतस्य देव धारणो भूयासम् । | शरीरं मे विचर्षणम् । जिह्वा मे मधुमत्तमा । | कर्णाभ्यां भूरिविश्रुवम् । | ब्रह्मणः कोशोऽसि मेधया पिहितः । श्रुतं मे गोपाय ।
+Hook: Wash me clean in your thousand-branched stream. | Shine upon me. Dwell in me. | May I enter you, and may you enter me!
+Hook: तस्मिन् सहस्रशाखे । नि भगाहं त्वयि मृजे स्वाहा । | प्रतिवेशोऽसि । प्र मा भाहि । प्र मा पद्यस्व ।
+- ऋषभः | bull | | यश्छन्दसामृषभो विश्वरूपः | O mighty bull of the hymns
+- मेधया | with intelligence | | स मेन्द्रो मेधया स्पृणोतु | may he strengthen me with intelligence
+- जिह्वा | tongue | | जिह्वा मे मधुमत्तमा | may my tongue speak with pure sweetness
+- कर्णाभ्याम् | with ears | | कर्णाभ्यां भूरिविश्रुवम् | may I drink in vast wisdom with both ears
+- गोपाय | guard | गुप् | श्रुतं मे गोपाय | protect and preserve the sacred lore I have studied
+- मृजे | purify | मृज् | नि भगाहं त्वयि मृजे स्वाहा | in your thousand-branched stream, may I wash myself clean
+- प्रतिवेशः | neighbor | | प्रतिवेशोऽसि । प्र मा भाहि । प्र मा पद्यस्व | you dwell right beside me—may you shine upon me and enter
+
+
+
+
+## siksha | 3/13 | Architecture of Chant  | word-search | Easy
 Ref: https://upanishads.org.in
 Image: assets/lessons/siksha-03-sound.jpg
 Hook: Sacred chanting begins with precision—discover the six pillars that give Vedic sound its living power.
