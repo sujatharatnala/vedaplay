@@ -1,0 +1,63 @@
+html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>vedaplay: Sanskrit Word Games</title>
+  <link rel="preconnect" href="https://googleapis.com" />
+  <link rel="preconnect" href="https://gstatic.com" crossorigin />
+  <link href="https://googleapis.com" rel="stylesheet" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { background: #FFFFFF; color: #121212; font-family: Georgia, "Times New Roman", serif; line-height: 1.55; display: flex; justify-content: center; }
+    .sheet { width: 100%; max-width: 480px; min-height: 100dvh; background: #FFFFFF; padding: 22px 20px 36px; }
+    header { border-bottom: 2px solid #121212; padding-bottom: 10px; margin-bottom: 18px; display: flex; justify-content: space-between; align-items: baseline; }
+    .brand { font-size: 28px; font-weight: 900; letter-spacing: -0.5px; }
+    .tagline { font-size: 13px; font-style: italic; }
+    .hero-art { display: block; width: 170px; height: auto; margin: 4px auto 14px; }
+    h1 { font-size: 22px; margin-bottom: 8px; }
+    p { font-size: 15px; margin-bottom: 12px; }
+    .section-label { font-size: 12px; text-transform: uppercase; letter-spacing: 1px; border-top: 2px solid #121212; padding-top: 14px; margin: 22px 0 12px; font-weight: 700; }
+    .deck-card { border: 1px solid #121212; border-radius: 8px; padding: 14px 16px; margin-bottom: 12px; display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+    .valli-head { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+    .valli-sa { font-family: "Noto Serif Devanagari", serif; font-size: 23px; font-weight: 900; line-height: 1.38; }
+    .valli-count { font-size: 13px; font-weight: 700; }
+    .valli-desc { font-size: 13px; margin-top: 4px; }
+    .play-btn { background: #121212; color: #FFFFFF; text-decoration: none; font-size: 13px; font-weight: 700; padding: 9px 14px; border-radius: 6px; white-space: nowrap; }
+    .upcoming { border: 1px dashed #121212; border-radius: 8px; padding: 12px 14px; margin-bottom: 10px; font-size: 13.5px; }
+    footer { margin-top: 28px; padding-top: 14px; border-top: 1px solid #121212; font-size: 12.5px; text-align: center; }
+    .disclaimer { margin-top: 12px; font-size: 11.5px; line-height: 1.45; }
+  </style>
+</head>
+<body>
+  <main class="sheet">
+    <header><div class="brand">vedaplay</div><div class="tagline">Sanskrit Word Games</div></header>
+    <img class="hero-art" src="assets/hero-bird.png" alt="Bird solving a Sanskrit word puzzle" onerror="this.style.display='none'" />
+    <h1>Dear curious seeker!</h1>
+    <p>A humble effort to gamify word games based on beginner sūktams, Rudram, and Taittirīya Upaniṣad. Why not? The sacred sounds fire thoughts and connections, though language and diction can become a barrier.</p>
+    <p>Step into ancient wisdom through <strong>Find the Word</strong>, <strong>Connections</strong>, and <strong>Match the Pairs</strong>—crisp broadsheet puzzles across <strong>Easy</strong> and <strong>Medium</strong> levels, paired with bite-sized mini lessons and illustrations for key chapters.</p>
+    <div class="section-label">Taittirīya Upaniṣad · 28 Games</div>
+    <div class="deck-card">
+      <div><div class="valli-head"><span class="valli-sa">शीक्षावल्ली</span><span class="valli-count">· 13 Games</span></div><div class="valli-desc">Phonetics, cosmic cities, sacred 3s &amp; 5s, and graduation vows.</div></div>
+      <a class="play-btn" href="play.html?deck=TU&valli=siksha&stage=1">Play →</a>
+    </div>
+    <div class="deck-card">
+      <div><div class="valli-head"><span class="valli-sa">ब्रह्मानन्दवल्ली</span><span class="valli-count">· 10 Games</span></div><div class="valli-desc">The five inner sheaths, cosmic creation, and the ladder of bliss.</div></div>
+      <a class="play-btn" href="play.html?deck=TU&valli=brahmananda&stage=1">Play →</a>
+    </div>
+    <div class="deck-card">
+      <div><div class="valli-head"><span class="valli-sa">भृगुवल्ली</span><span class="valli-count">· 5 Games</span></div><div class="valli-desc">Gateways to Brahman, deep inquiry, sacred food vows, and oneness.</div></div>
+      <a class="play-btn" href="play.html?deck=TU&valli=bhrugu&stage=1">Play →</a>
+    </div>
+    <div class="section-label">Upcoming Decks</div>
+    <div class="upcoming"><strong>The Beginner Sūktams</strong> — Puruṣa, Śrī, Nārāyaṇa, Viṣṇu, Bhū, Durgā, Medhā, Mantra Puṣpam · <em>Curating</em></div>
+    <div class="upcoming"><strong>Rudram &amp; Camakam</strong> — Verbs, occupations, nature, weapons · <em>Curating</em></div>
+    <footer>
+      <div>In the spirit of learning and teaching</div>
+      <div><strong>Śrī Gurubhyo Namaḥ</strong></div>
+      <div class="disclaimer">Disclaimer: Language used is conversational and engaging, only meant for getting the diction and ideas, not for deep philosophical message.<br />Powered by Gemini AI for review and web design.</div>
+    </footer>
+  </main>
+</body>
+</html>
