@@ -1,4 +1,3 @@
-html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -31,72 +30,59 @@ html
   </style>
 </head>
 <body>
-  <main class="sheet" id="app"></main>
-  <script>
-    function mdInline(text) {
-      return text.replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>").replace(/\*(.+?)\*/g, "<em>$1</em>");
-    }
+  <main class="sheet">
+    <header>
+      <div class="brand">vedaplay</div>
+      <div class="tagline">Sanskrit Word Games</div>
+    </header>
 
-    async function loadHome() {
-      const res = await fetch(`home.md?v=${Date.now()}`);
-      const md = await res.text();
-      let brand = "vedaplay", tagline = "", image = "", heading = "", paras = [];
-      let sections = [], curSec = null, footer1 = "", footer2 = "", disclaimer = "", credit = "";
+    <img class="hero-art" src="assets/hero-bird.jpg" alt="Bird solving a Sanskrit word puzzle" onerror="if(this.src.endsWith('.jpg')){this.src='assets/hero-bird.png';}else{this.style.display='none';}" />
 
-      md.split(/\r?\n/).forEach(raw => {
-        const line = raw.trim();
-        if (!line) return;
-        if (line.startsWith("Brand:")) brand = line.slice(6).trim();
-        else if (line.startsWith("Tagline:")) tagline = line.slice(8).trim();
-        else if (line.startsWith("Image:")) image = line.slice(6).trim();
-        else if (line.startsWith("# ")) heading = line.slice(2).trim();
-        else if (line.startsWith("## ")) {
-          curSec = { title: line.slice(3).trim(), items: [] };
-          sections.push(curSec);
-        } else if (line.startsWith("- ") && curSec) {
-          curSec.items.push(line.slice(2).split("|").map(s => s.trim()));
-        } else if (line.startsWith("Footer1:")) footer1 = line.slice(8).trim();
-        else if (line.startsWith("Footer2:")) footer2 = line.slice(8).trim();
-        else if (line.startsWith("Disclaimer:")) disclaimer = line.slice(11).trim();
-        else if (line.startsWith("Credit:")) credit = line.slice(7).trim();
-        else if (!curSec) paras.push(line);
-      });
+    <h1>Suswagatam! Come on in!</h1>
+    <p>A humble effort to bring word games from beginner Sūktams, Rudram, and the Taittirīya Upaniṣad.</p>
+    <p>And why not? The familiar sounds kindle the fire of thought. The birds of connection trying to take wing. A little play can give some lift!</p>
+    <p>Step into <strong>Find the Word</strong>, <strong>Connections</strong>, and <strong>Match the Pairs</strong>. Explore vibrant Devanāgarī puzzle sheets across <strong>Easy</strong> and <strong>Medium</strong> levels, with bite-sized mini-lessons and illustrations.</p>
+    <p>Come for the fun, take home new words and connections!</p>
 
-      const pngFallback = image.replace(/\.jpg$/i, ".png");
-      let html = `<header><div class="brand">${brand}</div><div class="tagline">${tagline}</div></header>`;
-      if (image) {
-        html += `<img class="hero-art" src="${image}" alt="" onerror="if(this.src.endsWith('.jpg')){this.src='${pngFallback}';}else{this.style.display='none';}" />`;
-      }
-      if (heading) html += `<h1>${heading}</h1>`;
-      paras.forEach(p => { html += `<p>${mdInline(p)}</p>`; });
+    <div class="section-label">Taittirīya Upaniṣad · 28 Games</div>
 
-      sections.forEach(sec => {
-        html += `<div class="section-label">${sec.title}</div>`;
-        sec.items.forEach(cols => {
-          if (cols.length >= 4) {
-            html += `<div class="deck-card">
-              <div>
-                <div class="valli-head"><span class="valli-sa">${cols[0]}</span><span class="valli-count">${cols[1]}</span></div>
-                <div class="valli-desc">${cols[2]}</div>
-              </div>
-              <a class="play-btn" href="${cols[3]}">Play →</a>
-            </div>`;
-          } else {
-            html += `<div class="upcoming"><strong>${cols[0]}</strong> — ${mdInline(cols[1] || "")}</div>`;
-          }
-        });
-      });
+    <div class="deck-card">
+      <div>
+        <div class="valli-head"><span class="valli-sa">शीक्षावल्ली</span><span class="valli-count">· 13 Games</span></div>
+        <div class="valli-desc">Phonetics, cosmic cities, sacred 3s &amp; 5s, and graduation vows.</div>
+      </div>
+      <a class="play-btn" href="play.html?deck=TU&valli=siksha&stage=1">Play →</a>
+    </div>
 
-      html += `<footer>
-        <div>${footer1}</div>
-        <div><strong>${footer2}</strong></div>
-        <div class="disclaimer">${disclaimer}<br />${credit}</div>
-      </footer>`;
+    <div class="deck-card">
+      <div>
+        <div class="valli-head"><span class="valli-sa">ब्रह्मानन्दवल्ली</span><span class="valli-count">· 10 Games</span></div>
+        <div class="valli-desc">The five inner sheaths, cosmic creation, and the ladder of bliss.</div>
+      </div>
+      <a class="play-btn" href="play.html?deck=TU&valli=brahmananda&stage=1">Play →</a>
+    </div>
 
-      document.getElementById("app").innerHTML = html;
-    }
+    <div class="deck-card">
+      <div>
+        <div class="valli-head"><span class="valli-sa">भृगुवल्ली</span><span class="valli-count">· 5 Games</span></div>
+        <div class="valli-desc">Gateways to Brahman, deep inquiry, sacred food vows, and oneness.</div>
+      </div>
+      <a class="play-btn" href="play.html?deck=TU&valli=bhrugu&stage=1">Play →</a>
+    </div>
 
-    loadHome();
-  </script>
+    <div class="section-label">Upcoming Decks</div>
+
+    <div class="upcoming"><strong>The Beginner Sūktams</strong> — Puruṣa, Śrī, Nārāyaṇa, Viṣṇu, Bhū, Durgā, Medhā, Mantra Puṣpam · <em>Curating</em></div>
+    <div class="upcoming"><strong>Rudram &amp; Camakam</strong> — Verbs, occupations, nature, weapons · <em>Curating</em></div>
+
+    <footer>
+      <div>In the spirit of learning and teaching</div>
+      <div><strong>Śrī Gurubhyo Namaḥ.</strong> Ode to the line of teachers!</div>
+      <div class="disclaimer">
+        Disclaimer: Language used is conversational and engaging, only meant for getting the diction and ideas, not for deep philosophical message.<br />
+        Gemini AI for data validation
+      </div>
+    </footer>
+  </main>
 </body>
 </html>
