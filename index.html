@@ -10,24 +10,23 @@
   <link href="https://googleapis.com" rel="stylesheet" />
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
-    body { background: #FFFFFF; color: #121212; font-family: Georgia, "Times New Roman", serif; line-height: 1.55; display: flex; justify-content: center; }
+    body { background: #FFFFFF; color: #121212; font-family: "Newsreader", Georgia, "Times New Roman", serif; line-height: 1.55; display: flex; justify-content: center; }
     .sheet { width: 100%; max-width: 480px; min-height: 100dvh; background: #FFFFFF; padding: 22px 20px 36px; }
-    header { border-bottom: 2px solid #121212; padding-bottom: 10px; margin-bottom: 16px; display: flex; justify-content: space-between; align-items: center; }
+    header { border-bottom: 2px solid #121212; padding-bottom: 10px; margin-bottom: 18px; display: flex; justify-content: space-between; align-items: center; }
     .brand-lockup { display: flex; align-items: center; gap: 8px; }
     .brand { font-size: 28px; font-weight: 900; letter-spacing: -0.5px; }
-    .tagline { font-size: 13px; font-style: italic; }
-    .hero-art { display: block; width: 240px; max-width: 80%; height: auto; margin: 4px auto 14px; }
-    h1 { font-size: 22px; margin-bottom: 10px; }
-    p { font-size: 15px; margin-bottom: 12px; text-align: justify; text-justify: inter-word; }
-    .section-label { font-size: 12px; text-transform: uppercase; letter-spacing: 1px; border-top: 2px solid #121212; padding-top: 14px; margin: 22px 0 12px; font-weight: 700; }
+    .tagline { font-size: 13.5px; font-style: italic; }
+    h1 { font-size: 23px; font-weight: 800; margin-bottom: 10px; }
+    p { font-size: 15.5px; margin-bottom: 12px; text-align: justify; text-justify: inter-word; }
+    .section-label { font-family: "Libre Franklin", sans-serif; font-size: 11.5px; text-transform: uppercase; letter-spacing: 1px; border-top: 2px solid #121212; padding-top: 14px; margin: 22px 0 12px; font-weight: 800; }
     .deck-card { border: 1px solid #121212; border-radius: 8px; padding: 14px 16px; margin-bottom: 12px; display: flex; justify-content: space-between; align-items: center; gap: 12px; }
     .valli-head { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
     .valli-sa { font-family: "Noto Serif Devanagari", serif; font-size: 23px; font-weight: 900; line-height: 1.38; }
-    .valli-count { font-size: 13px; font-weight: 700; }
-    .valli-desc { font-size: 13px; margin-top: 4px; }
-    .play-btn { background: #121212; color: #FFFFFF; text-decoration: none; font-size: 13px; font-weight: 700; padding: 9px 14px; border-radius: 6px; white-space: nowrap; }
-    .upcoming { border: 1px dashed #121212; border-radius: 8px; padding: 12px 14px; margin-bottom: 10px; font-size: 13.5px; }
-    footer { margin-top: 28px; padding-top: 14px; border-top: 1px solid #121212; font-size: 12.5px; text-align: center; }
+    .valli-count { font-family: "Libre Franklin", sans-serif; font-size: 12.5px; font-weight: 700; }
+    .valli-desc { font-size: 13.5px; margin-top: 4px; }
+    .play-btn { background: #121212; color: #FFFFFF; text-decoration: none; font-family: "Libre Franklin", sans-serif; font-size: 12.5px; font-weight: 800; letter-spacing: 0.5px; padding: 9px 14px; border-radius: 6px; white-space: nowrap; }
+    .upcoming { border: 1px dashed #121212; border-radius: 8px; padding: 12px 14px; margin-bottom: 10px; font-size: 14px; }
+    footer { margin-top: 28px; padding-top: 14px; border-top: 1px solid #121212; font-size: 13px; text-align: center; }
     .disclaimer { margin-top: 12px; font-size: 11.5px; line-height: 1.45; }
   </style>
 </head>
@@ -35,18 +34,12 @@
   <main class="sheet">
     <header>
       <div class="brand-lockup">
-       <svg id="brand-bird" width="40" height="40" viewBox="0 0 128 128" aria-hidden="true">
-          <!-- Clean 2-feather swallowtail -->
+        <svg id="brand-bird" width="40" height="40" viewBox="0 0 128 128" aria-hidden="true">
           <path d="M30 70 L10 52 L18 70 L10 82 L30 80 Z" fill="#F8D030" stroke="#121212" stroke-width="5.5" stroke-linejoin="round"/>
-          <!-- Two legs & feet -->
           <path d="M58 96 L56 116 M48 116 L65 116 M76 96 L78 116 M70 116 L87 116" stroke="#121212" stroke-width="5.5" stroke-linecap="round"/>
-          <!-- Smooth round head & plump body -->
           <path d="M28 74 C30 96, 62 104, 88 92 C104 84, 106 64, 96 52 C102 40, 96 22, 80 20 C64 18, 54 32, 58 46 C44 48, 32 58, 28 74 Z" fill="#F8D030" stroke="#121212" stroke-width="5.5" stroke-linejoin="round"/>
-          <!-- Single neat side wing -->
           <path d="M46 66 Q66 58 72 78 Q52 88 46 66 Z" fill="#FFFFFF" stroke="#121212" stroke-width="5" stroke-linejoin="round"/>
-          <!-- Pointed beak -->
           <polygon points="97,34 118,40 97,46" fill="#FFFFFF" stroke="#121212" stroke-width="5.5" stroke-linejoin="round"/>
-          <!-- Curious eye -->
           <circle cx="84" cy="35" r="7.5" fill="#121212"/>
           <circle cx="86.5" cy="32.5" r="2.6" fill="#FFFFFF"/>
         </svg>
@@ -54,8 +47,6 @@
       </div>
       <div class="tagline">Sanskrit Word Games</div>
     </header>
-
-    <img class="hero-art" src="assets/hero-bird.jpg" alt="Bird solving a Sanskrit word puzzle" onerror="if(this.src.endsWith('.jpg')){this.src='assets/hero-bird.png';}else{this.style.display='none';}" />
 
     <h1>Suswagatam! Come on in!</h1>
     <p>A humble effort to bring word games from beginner Sūktams, Rudram, and the Taittirīya Upaniṣad.</p>
