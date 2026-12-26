@@ -60,13 +60,7 @@
     .lesson-art { display: block; max-width: 220px; margin: 0 auto 14px; }
     .lesson-hook { font-size: 15px; font-style: italic; margin-bottom: 14px; }
     .lesson-card { border: 1px solid #121212; border-radius: 8px; padding: 10px 12px; margin-bottom: 10px; }
-    .lc-line1 {
-      display: flex;
-      justify-content: space-between;
-      align-items: baseline;
-      gap: 8px;
-      margin-bottom: 4px;
-    }
+    .lc-line1 { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; margin-bottom: 4px; }
     .lc-sa { font-family: "Noto Serif Devanagari", serif; font-size: 19px; font-weight: 900; }
     .lc-root { font-family: "Noto Serif Devanagari", serif; font-size: 13.5px; }
     .lc-en { font-weight: 700; font-size: 13.5px; }
@@ -100,6 +94,14 @@
   <script>
     const VALLI_META = { siksha: { sa: "शीक्षावल्ली", total: 13 }, brahmananda: { sa: "ब्रह्मानन्दवल्ली", total: 10 }, bhrugu: { sa: "भृगुवल्ली", total: 5 } };
     const VERDA = ["#E8DDD0", "#D5E2D0", "#EED3CC", "#D2E0EC", "#F7E39C", "#F8D030"];
+    const ANUVAAKA = {
+      "siksha:1": "1.4", "siksha:2": "1.4", "siksha:3": "1.2", "siksha:4": "1.3", "siksha:5": "1.3",
+      "siksha:6": "1.3", "siksha:7": "1.3", "siksha:8": "1.3", "siksha:9": "1.3", "siksha:10": "1.5",
+      "siksha:11": "1.7", "siksha:12": "1.11", "siksha:13": "1.11",
+      "brahmananda:1": "2.1", "brahmananda:2": "2.2", "brahmananda:3": "2.3", "brahmananda:4": "2.4", "brahmananda:5": "2.5",
+      "brahmananda:6": "2.1", "brahmananda:7": "2.2", "brahmananda:8": "2.6", "brahmananda:9": "2.8", "brahmananda:10": "2.8",
+      "bhrugu:1": "3.1", "bhrugu:2": "3.2", "bhrugu:3": "3.1", "bhrugu:4": "3.7", "bhrugu:5": "3.10"
+    };
 
     function splitAksharas(word) {
       const clean = word.replace(/\s+/g, "");
@@ -225,7 +227,10 @@
           </div>`;
         });
       }
-      if (stage.ref) html += `<a class="ref-link" href="${stage.ref}" target="_blank" rel="noopener">Heritage IIT Kanpur Reference →</a>`;
+      const passage = ANUVAAKA[`${stage.valli}:${stage.stageNum}`];
+      const base = "https://upanishads.org.in";
+      const refUrl = passage ? `${base}${passage}` : stage.ref;
+      if (refUrl) html += `<a class="ref-link" href="${refUrl}" target="_blank" rel="noopener">Read Original Passage (${passage || "Upanishads"}) →</a>`;
       body.innerHTML = html;
     }
 
