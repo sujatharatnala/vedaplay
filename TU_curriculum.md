@@ -260,7 +260,7 @@ Hook: Match each of the five nested sheaths with its five anatomical parts.
 - विज्ञानमयः: श्रद्धा, ऋतम्, सत्यम्, योगः, महः
 - आनन्दमयः: प्रियम्, मोदः, प्रमोदः, आनन्दः, ब्रह्म
 
-## brahmananda | 7/11 | The Verbs in Layers | word-search | Medium
+## brahmananda | 7/11 | The Verbs in Inner Layers | word-search | Medium
 Ref:  2.1
 Hook: Trace the action verbs describing how beings emerge, grow, and attain the supreme.
 - आप्नोति | attain | आप् | ब्रह्मविदाप्नोति परम् | the knower of Brahman attains the supreme
