@@ -1,5 +1,16 @@
 <!DOCTYPE html>
 <html lang="en">
+<script>
+  (function () {
+    const f1 = "family=Libre+Franklin:wght@700;800";
+    const f2 = "family=Newsreader:ital,opsz,wght@0,6..72,400..800;1,6..72,400";
+    const f3 = "family=Noto+Serif+Devanagari:wght@400;600;700;900";
+    const l = document.createElement("link");
+    l.rel = "stylesheet";
+    l.href = "https://fonts." + "googleapis.com?" + [f1, f2, f3, "display=swap"].join("&");
+    document.head.appendChild(l);
+  })();
+</script>
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
@@ -50,8 +61,8 @@
     .btn-bw.solid { background: #121212; color: #FFFFFF; }
     .match-grid { width: 100%; display: grid; grid-template-columns: 1fr 1.15fr; gap: 8px; margin-top: 4px; }
     .match-col { display: flex; flex-direction: column; gap: 7px; }
-    .match-card { border: 1px solid #121212; border-radius: 8px; background: #FFFFFF; color: #121212; font-family: "Newsreader", Georgia, serif; font-weight: 700; font-size: 13px; line-height: 1.3; padding: 8px 10px; min-height: 44px; display: flex; align-items: center; justify-content: center; text-align: center; cursor: pointer; }
-    .match-card.sa { font-family: "Noto Serif Devanagari", serif; font-size: 14.5px; }
+    .match-card { border: 1px solid #121212; border-radius: 8px; background: #FFFFFF; color: #121212; font-family: "Libre Franklin", -apple-system, sans-serif; font-weight: 600; font-size: 13px; line-height: 1.32; padding: 9px 10px; min-height: 46px; display: flex; align-items: center; justify-content: center; text-align: center; cursor: pointer; }
+    .match-card.sa { font-family: "Noto Serif Devanagari", serif; font-weight: 600; font-size: 15px; line-height: 1.38; }
     .match-card.selected { background: #121212; color: #FFFFFF; }
 
     /* Boxless Bottom Navigation Placed Tightly Below Content */
@@ -371,11 +382,15 @@
           </div>`;
         });
       }
-      const passage = ANUVAAKA[`${stage.valli}:${stage.stageNum}`];
-      const base = "https://upanishads.org.in" + "/u/taittiriya/p/";
-      const refUrl = passage ? `${base}${passage}` : stage.ref;
-      if (refUrl) html += `<a class="ref-link" href="${refUrl}" target="_blank" rel="noopener">Read Original Passage (${passage || "Upanishads"}) →</a>`;
+      if (stage.ref) {
+        const isFullUrl = /^https?:\/\//i.test(stage.ref);
+        const base = "https://upanishads." + "org.in/u/taittiriya/p/";
+        const refUrl = isFullUrl ? stage.ref : `${base}${stage.ref}`;
+        const label = isFullUrl ? "Read Original Passage" : `Read Original Passage (${stage.ref})`;
+        html += `<a class="ref-link" href="${refUrl}" target="_blank" rel="noopener">${label} →</a>`;
+      }
       body.innerHTML = html;
+
     }
 
     function renderWordSearch(stage) {
@@ -383,7 +398,7 @@
       const { N, grid, placements } = buildWordSearchGrid(stage.items);
       const solved = new Set(); let activePath = [], clueCell = null, dragging = false;
       const cellSpan = 500 / N;
-      status.textContent = `WORD SEARCH · 0 of ${stage.items.length} found`;
+      status.textContent = `WORD SEARCH · ${stage.level.toUpperCase()} · 0 of ${stage.items.length} found`;
       wrap.innerHTML = `<div class="ws-stage" id="ws-stage"><svg class="ws-svg" id="ws-svg" viewBox="0 0 500 500"></svg><div class="ws-grid" id="ws-grid" style="grid-template-columns:repeat(${N},1fr);grid-template-rows:repeat(${N},1fr);"></div></div><hr class="grid-divider" /><div class="pill-bank" id="pill-bank"></div>`;
       const gridEl = document.getElementById("ws-grid"), svgEl = document.getElementById("ws-svg"), bankEl = document.getElementById("pill-bank");
       for (let r = 0; r < N; r++) for (let c = 0; c < N; c++) { const cell = document.createElement("div"); cell.className = "ws-cell"; cell.textContent = grid[r][c]; gridEl.appendChild(cell); }
@@ -446,7 +461,7 @@
       const status = document.getElementById("status-line"), wrap = document.getElementById("board-wrap"), memberCount = stage.items[0].members.length, totalCols = memberCount + 1;
       let remaining = stage.items.map((g, idx) => ({ ...g, idx })), selected = new Set();
       function draw() {
-        status.textContent = `CONNECTIONS · Select 1 anchor + ${memberCount} items`;
+        status.textContent = `CONNECTIONS · ${stage.level.toUpperCase()} · Select 1 anchor + ${memberCount} items`;
         let html = `<div class="conn-wrap">`;
         stage.items.forEach((g, idx) => { if (!remaining.some(r => r.idx === idx)) html += `<div class="conn-solved"><strong>${g.anchor}</strong>${g.members.join(" · ")}</div>`; });
         if (remaining.length) {
@@ -477,7 +492,7 @@
       const leftList = stage.items.map((it, idx) => ({ text: it.sa, idx }));
       const rightList = stage.items.map((it, idx) => ({ text: it.en, idx })).sort(() => Math.random() - 0.5);
       const matched = new Map(); let selL = null, selR = null;
-      status.textContent = `MATCH PAIRS · 0 of ${stage.items.length}`;
+      status.textContent = `MATCH PAIRS · ${stage.level.toUpperCase()} · 0 of ${stage.items.length}`;
       let html = `<div class="match-grid"><div class="match-col">`;
       leftList.forEach(l => { html += `<button class="match-card sa" data-side="L" data-idx="${l.idx}">${l.text}</button>`; });
       html += `</div><div class="match-col">`;
