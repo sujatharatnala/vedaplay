@@ -3,7 +3,7 @@ markdown
 
 ---
 
-## siksha | 1/13 | Come On In, Students! | word-search | Easy
+## siksha | 1/14 | Come On In, Students! | word-search | Easy
 Ref: https://upanishads.org.in
 Image: assets/lessons/siksha-01-students.jpg
 Hook: O seekers of truth! | O Brahmacharins! Come on in! | Come from every direction. | Come to explore many subjects. | Come with discipline and quietness to learn!
@@ -19,7 +19,7 @@ Hook: यथाऽऽपः प्रवताऽऽयन्ति । | यथ
 - मासाः | months | | यथा मासा अहर्जरम् | like months flowing into the turning year
 - अहर्जरम् | ripening days | | यथा मासा अहर्जरम् | come like days ripening into the wisdom of years
 
-## siksha | 2/13 | Teacher's Vision | match | Easy
+## siksha | 2/14 | Teacher's Vision | match | Easy
 Ref: https://upanishads.org.in
 Image: assets/lessons/siksha-02-bull.jpg
 Hook: O mighty bull of the Vedas, springing forth the nectar of wisdom! | May I be a vessel, ready to receive. | May my ears drink in its sounds, my tongue rejoice in sweet words. | May my intelligence blossom, my body and senses be strong—may the veil be uncovered!
@@ -35,7 +35,7 @@ Hook: तस्मिन् सहस्रशाखे । नि भगाह�
 - त्वयि मृजे | wash me clean in you | मृज् | नि भगाहं त्वयि मृजे स्वाहा | in your thousand-branched stream, wash me clean
 - प्रतिवेशोऽसि | you dwell right beside me | | प्रतिवेशोऽसि । प्र मा भाहि । प्र मा पद्यस्व | you are my close neighbor—shine upon and enter me
 
-## siksha | 3/13 | Teacher's Vision | word-search | Easy
+## siksha | 3/14 | Teacher's Vision | word-search | Easy
 Ref: https://upanishads.org.in
 Image: assets/lessons/siksha-02-bull.jpg
 Hook: O mighty bull of the Vedas, springing forth the nectar of wisdom! | May I be a vessel, ready to receive. | May my ears drink in its sounds, my tongue rejoice in sweet words. | May my intelligence blossom, my body and senses be strong—may the veil be uncovered!
@@ -53,63 +53,63 @@ Hook: तस्मिन् सहस्रशाखे । नि भगाह�
 
 
 
-## siksha | 3/13 | Architecture of Chant  | word-search | Easy
+## siksha | 4/14 | Architecture of Chanting  | word-search | Easy
 Ref: https://upanishads.org.in
 Image: assets/lessons/siksha-03-sound.jpg
 Hook: Sacred chanting begins with precision—discover the six pillars that give Vedic sound its living power.
-- वर्णः | letter | वृ | अथ शिक्षां व्याख्यास्यामः वर्णः स्वरः | first among phonetics is the pure syllable
-- स्वरः | pitch | स्वृ | उदात्त अनुदात्त स्वरितः | the three tonal accents that shape melody
-- मात्रा | duration | मा | मात्रा बलम् | the exact measure of short and long vowels
-- बलम् | effort | बल् | मात्रा बलम् | clarity and breath strength of articulation
-- साम | rhythm | सो | साम सन्तानः | evenness and smooth melodic flow
-- सन्तानः | continuity | सम् + तन् | साम सन्तानः | seamless linking of sounds in recitation
+- वर्णः | syllable | अथ शिक्षां व्याख्यास्यामः वर्णः स्वरः | first among phonetics is the pure syllable
+- स्वरः | pitch | उदात्त अनुदात्त स्वरितः | the three tonal accents that shape melody
+- मात्रा | duration |  मात्रा बलम् | the measure of short and long vowels
+- बलम् | effort | मात्रा बलम् | clarity and  strength of articulation
+- साम | rhythm | साम सन्तानः | evenness and fluid smooth  flow
+- सन्तानः | continuity | साम सन्तानः | seamless linking 
 
-## siksha | 4/13 | City of Earth | word-search | Easy
+## siksha | 5/14 | The 5 Cities & 1. The Physical World | word-search | Easy
 Ref: https://upanishads.org.in
-Hook: Contemplate the vast cosmos as a sacred union bridging earth below and sky above.
-- अधिलोकम् | cosmos | अधि + लोक | अथाधिलोकम् | contemplation on the cosmic worlds
-- पृथिवी | earth | प्रथ् | पृथिवी पूर्वरूपम् | the earth is the first foundation
+Hook: Physical world as a sacred union of earth below and sky above.
+- अधिलोकम् | physical world | अधि + लोक | अथाधिलोकम् | contemplation on the cosmic worlds
+- पृथिवी | earth | पृथिवी पूर्वरूपम् | the earth is the first foundation
 - द्यौः | sky | दिव् | द्यौरुत्तररूपम् | the radiant heaven is the upper form
 - आकाशः | space | आ + काश् | आकाशः सन्धिः | open space is the meeting point between them
-- वायुः | wind | वा | वायुः सन्धानम् | the moving wind weaves them together
+- वायुः | wind | वा | वायुः सन्धानम् | the wind weaves them together
 
-## siksha | 5/13 | City of Lights | word-search | Easy
+## siksha | 6/14 | 2. The City of Lights | word-search | Easy
 Ref: https://upanishads.org.in
-Hook: From hearth fire to lightning flash, trace how light connects heaven and earth.
+Hook: The realm of Light and Vision -  The Fire. The Sun. The cosmic waters. The lightning.
 - अधिज्यौतिषम् | luminaries | अधि + ज्योतिस् | अथाधिज्यौतिषम् | contemplation on the realm of lights
-- अग्निः | fire | अग् | अग्निः पूर्वरूपम् | sacred fire on earth is the first form
-- आदित्यः | sun | अदिति | आदित्य उत्तररूपम् | the sun in heaven is the upper form
-- आपः | waters | आप् | आपः सन्धिः | cosmic waters bridge fire and sun
-- वैद्युतः | lightning | वि + द्युत् | वैद्युतः सन्धानम् | lightning is the spark uniting them
+- अग्निः | fire |  अग्निः पूर्वरूपम् | sacred fire on earth is the first form
+- आदित्यः | sun  आदित्य उत्तररूपम् | the sun in heaven is the upper form
+- आपः | waters | आपः सन्धिः | cosmic waters bridge fire and sun
+- वैद्युतः | lightning | वैद्युतः सन्धानम् | lightning is the spark uniting them
 
-## siksha | 6/13 | City of Knowledge | word-search | Easy
+## siksha | 7/14 | 3. City of Knowledge | word-search | Easy
 Ref: https://upanishads.org.in
-Hook: Wisdom stays alive only when teacher and student meet through shared inquiry.
+Hook: Realm of Knowledge: The teacher. The student. wisdom. the lessons.
 - अधिविद्यम् | learning | अधि + विद् | अथाधिविद्यम् | contemplation on the lineage of knowledge
-- आचार्यः | teacher | आ + चर् | आचार्यः पूर्वरूपम् | the teacher is the first pillar
-- अन्तेवासी | student | अन्ते + वस् | अन्तेवासी उत्तररूपम् | the dedicated student is the second pillar
-- विद्या | wisdom | विद् | विद्या सन्धिः | living knowledge is their meeting ground
-- प्रवचनम् | dialogue | प्र + वच् | प्रवचनं सन्धानम् | sacred recitation binds them as one
+- आचार्यः | teacher  आचार्यः पूर्वरूपम् | the teacher is the first pillar
+- अन्तेवासी | student | अन्ते + वस् | अन्तेवासी उत्तररूपम् | the resident student is the second pillar
+- विद्या | wisdom  | विद्या सन्धिः | living knowledge is their meeting ground
+- प्रवचनम् | dialogue |  प्रवचनं सन्धानम् | sacred lessons bind them
 
-## siksha | 7/13 | City of Progeny | word-search | Easy
+## siksha | 8/14 | 4. City of Progeny | word-search | Easy
 Ref: https://upanishads.org.in
-Hook: See the sacred continuity of family mirrored in the same timeless pattern.
+Hook: The Living world: The mother. The father. Child. Creation.
 - अधिप्रजम् | lineage | अधि + प्र + जन् | अथाधिप्रजम् | contemplation on the continuity of life
 - माता | mother | मा | माता पूर्वरूपम् | the mother is the first foundation
 - पिता | father | पा | पिता उत्तररूपम् | the father is the counterpart
 - प्रजा | child | प्र + जन् | प्रजा सन्धिः | the child is the living union
 - प्रजननम् | creation | प्र + जन् | प्रजननं सन्धानम् | the creative bond unites the family
 
-## siksha | 8/13 | City of Sounds | word-search | Easy
+## siksha | 9/14 | 5. The City of Sounds | word-search | Easy
 Ref: https://upanishads.org.in
-Hook: Turn inward to your own voice—the very instrument where sacred speech is born.
+Hook: jaw, tongue, speech becomes means of inner enquiry and learning
 - अध्यात्मम् | self | अधि + आत्मन् | अथाध्यात्मम् | contemplation on the inner instrument
 - अधरा हनुः | lower jaw | अधर + हनु | अधरा हनुः पूर्वरूपम् | the lower jaw is the base
 - उत्तरा हनुः | upper jaw | उत्तर + हनु | उत्तरा हनुरुत्तररूपम् | the upper jaw is the arch above
 - वाक् | speech | वच् | वाक्सन्धिः | spoken word arises where they meet
 - जिह्वा | tongue | लिह् | जिह्वा सन्धानम् | the tongue shapes every syllable
 
-## siksha | 9/13 | City Alchemy | connections | Easy
+## siksha | 10/14 | The 5 Grand Cities | connections | Easy
 Ref: https://upanishads.org.in
 Image: assets/lessons/siksha-09-cities.jpg
 Hook: Unite all five sacred contemplations—cosmos, lights, knowledge, lineage, and voice.
@@ -119,25 +119,24 @@ Hook: Unite all five sacred contemplations—cosmos, lights, knowledge, lineage,
 - अधिप्रजम्: माता, पिता, प्रजा, प्रजननम्
 - अध्यात्मम्: अधरा हनुः, उत्तरा हनुः, वाक्, जिह्वा
 
-## siksha | 10/13 | Dance of 3s | connections | Easy
+## siksha | 11/14 | The Dance of 3s | connections | Easy
 Ref: https://upanishads.org.in
 Hook: Worlds, lights, Vedas, and breaths all move in harmonious triads—group each trio with its source.
 - त्रयो लोकाः: भूः, भुवः, सुवः
 - त्रीणि ज्योतींषि: अग्निः, वायुः, आदित्यः
 - त्रयो वेदाः: ऋचः, सामानि, यजूंषि
 - त्रयः प्राणाः: प्राणः, अपानः, व्यानः
-- त्रीणि रत्नानि: मनोमयः, अमृतः, हिरण्मयः
 
-## siksha | 11/13 | The Sacred 5s | connections | Easy
+
+## siksha | 12/14 | The Sacred 5s | connections | Easy
 Ref: https://upanishads.org.in
 Hook: From outer elements to inner senses, the universe unfolds in fivefold symmetry.
 - अधिभूतम्: पृथिवी, अन्तरिक्षम्, द्यौः, दिशः, अवान्तरदिशः
-- अधिदैवतम्: अग्निः, वायुः, आदित्यः, चन्द्रमाः, नक्षत्राणि
 - अधिभूत-सारः: आपः, ओषधयः, वनस्पतयः, आकाशः, आत्मा
 - पञ्च प्राणाः: प्राणः, व्यानः, अपानः, उदानः, समानः
 - पञ्चेन्द्रियाणि: चक्षुः, श्रोत्रम्, मनः, वाक्, त्वक्
 
-## siksha | 12/13 | Graduation Day Charge | word-search | Medium
+## siksha | 13/14 | Graduation Day Charge | word-search | Medium
 Ref: https://upanishads.org.in
 Hook: As the student prepares to enter the world, the teacher delivers timeless parting commands.
 - वद | speak | वद् | सत्यं वद | speak the truth
@@ -147,7 +146,7 @@ Hook: As the student prepares to enter the world, the teacher delivers timeless 
 - भव | be | भू | मातृदेवो भव पितृदेवो भव | revere your mother and father as divine
 - उपासीत | honor | उप + आस् | यान्यनवद्यानि कर्माणि तानि सेवितव्यानि ... उपासीत | honor and emulate only blameless actions
 
-## siksha | 13/13 | On Role Models | match | Easy
+## siksha | 14/14 | On Role Models | match | Easy
 Ref: https://upanishads.org.in
 Hook: How should a graduate discern right action in daily life? Match the teacher's guidance with its Sanskrit anchor.
 - Adopt only good deeds of teachers, not others | नो इतराणि
