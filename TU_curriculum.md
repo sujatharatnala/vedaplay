@@ -4,7 +4,7 @@ markdown
 ---
 
 ## siksha | 1/17 | Come On In, Students! | word-search | Easy
-Ref: https://upanishads.org.in
+Ref: 1.4
 Image: assets/lessons/siksha-01-students.jpg
 Hook: O seekers of truth! | O Brahmacharins! Come on in! | Come from every direction. | Come to explore many subjects. | Come with discipline and quietness to learn!
 Hook: आमायन्तु ब्रह्मचारिणः स्वाहा । | वि मा यन्तु ब्रह्मचारिणः स्वाहा । | प्र मा यन्तु ब्रह्मचारिणः स्वाहा । | दमायन्तु ब्रह्मचारिणः स्वाहा । | शमायन्तु ब्रह्मचारिणः स्वाहा ।
@@ -20,7 +20,7 @@ Hook: यथाऽऽपः प्रवताऽऽयन्ति । | यथ
 - अहर्जरम् | ripening days | | यथा मासा अहर्जरम् | come like days ripening into the wisdom of years
 
 ## siksha | 2/17 | Teacher's Vision | match | Hard
-Ref: https://upanishads.org.in
+Ref: 1.4
 Image: assets/lessons/siksha-02-bull.jpg
 Hook: O mighty bull of the Vedas, springing forth the nectar of wisdom! | May I be a vessel, ready to receive. | May my ears drink in its sounds, my tongue rejoice in sweet words. | May my intelligence blossom, my body and senses be strong—may the veil be uncovered!
 Hook: यश्छन्दसामृषभो विश्वरूपः । | छन्दोभ्योऽध्यमृतात्सम्बभूव । | स मेन्द्रो मेधया स्पृणोतु । | अमृतस्य देव धारणो भूयासम् । | शरीरं मे विचर्षणम् । जिह्वा मे मधुमत्तमा । | कर्णाभ्यां भूरिविश्रुवम् । | ब्रह्मणः कोशोऽसि मेधया पिहितः । श्रुतं मे गोपाय ।
@@ -36,7 +36,7 @@ Hook: तस्मिन् सहस्रशाखे । नि भगाह�
 - प्रतिवेशोऽसि | you dwell right beside me | | प्रतिवेशोऽसि । प्र मा भाहि । प्र मा पद्यस्व | you are my close neighbor—shine upon and enter me
 
 ## siksha | 3/17 | Teacher's Vision | word-search | Easy
-Ref: https://upanishads.org.in
+Ref: 1.4
 Image: assets/lessons/siksha-02-bull.jpg
 Hook: O mighty bull of the Vedas, springing forth the nectar of wisdom! | May I be a vessel, ready to receive. | May my ears drink in its sounds, my tongue rejoice in sweet words. | May my intelligence blossom, my body and senses be strong—may the veil be uncovered!
 Hook: यश्छन्दसामृषभो विश्वरूपः । | छन्दोभ्योऽध्यमृतात्सम्बभूव । | स मेन्द्रो मेधया स्पृणोतु । | अमृतस्य देव धारणो भूयासम् । | शरीरं मे विचर्षणम् । जिह्वा मे मधुमत्तमा । | कर्णाभ्यां भूरिविश्रुवम् । | ब्रह्मणः कोशोऽसि मेधया पिहितः । श्रुतं मे गोपाय ।
@@ -54,7 +54,7 @@ Hook: तस्मिन् सहस्रशाखे । नि भगाह�
 
 
 ## siksha | 4/17 | The Architecture of Chant | word-search | Easy
-Ref: https://upanishads.org.in
+Ref: 1.2
 Image: assets/lessons/siksha-03-sound.jpg
 Hook: Sacred chanting begins with precision—discover the six pillars that give Vedic sound its living power.
 - वर्णः | syllable | अथ शिक्षां व्याख्यास्यामः वर्णः स्वरः | first among phonetics is the pure syllable
@@ -65,7 +65,7 @@ Hook: Sacred chanting begins with precision—discover the six pillars that give
 - सन्तानः | continuity | साम सन्तानः | seamless linking 
 
 ## siksha | 5/17 | Part I. The Physical World | word-search | Easy
-Ref: https://upanishads.org.in
+Ref: 1.3
 Image: assets/lessons/siksha-AB.jpg
 Hook: Physical world as a sacred union of earth below and sky above.
 - अधिलोकम् | physical world | अधि + लोक | अथाधिलोकम् | contemplation on the cosmic worlds
@@ -85,7 +85,7 @@ Hook: The realm of Light and Vision -  The Fire. The Sun. The cosmic waters. The
 - वैद्युतः | lightning | वैद्युतः सन्धानम् | lightning is the spark uniting them
 
 ## siksha | 7/17 | Part III. The City of Knowledge | word-search | Easy
-Ref: https://upanishads.org.in
+Ref: 1.3
 Image: assets/lessons/siksha-AV.jpg
 Hook: Realm of Knowledge: The teacher. The student. wisdom. the lessons.
 - अधिविद्यम् | learning world | अधि + विद् | अथाधिविद्यम् | contemplation on the lineage of knowledge
@@ -95,7 +95,7 @@ Hook: Realm of Knowledge: The teacher. The student. wisdom. the lessons.
 - प्रवचनम् | dialogue |  प्रवचनं सन्धानम् | sacred lessons bind them
 
 ## siksha | 8/17 | Part IV. The City of Progeny | word-search | Easy
-Ref: https://upanishads.org.in
+Ref: 1.3
 Image: assets/lessons/siksha-AP.jpg
 Hook: The Living world: The mother. The father. Child. Creation.
 - अधिप्रजम् | lineage world | अधि + प्र + जन् | अथाधिप्रजम् | contemplation on the continuity of life
@@ -104,8 +104,8 @@ Hook: The Living world: The mother. The father. Child. Creation.
 - प्रजा | child | प्र + जन् | प्रजा सन्धिः | the child is the living union
 - प्रजननम् | creation | प्र + जन् | प्रजननं सन्धानम् | the creative bond unites the family
 
-## siksha | 9/16 | Part V. The City of Sounds | word-search | Easy
-Ref: https://upanishads.org.in
+## siksha | 9/17 | Part V. The City of Sounds | word-search | Easy
+Ref:  1.3
 Image: assets/lessons/siksha-AA.jpg
 Hook: jaw, tongue, speech becomes means of inner enquiry and learning. Shabda Brahma!
 - अध्यात्मम् | self | अधि + आत्मन् | अथाध्यात्मम् | contemplation on the inner instrument
@@ -114,8 +114,8 @@ Hook: jaw, tongue, speech becomes means of inner enquiry and learning. Shabda Br
 - वाक् | speech | वच् | वाक्सन्धिः | spoken word arises where they meet
 - जिह्वा | tongue | लिह् | जिह्वा सन्धानम् | the tongue shapes every syllable
 
-## siksha | 10/16 | The 5 Grand Cities | connections | Medium
-Ref: https://upanishads.org.in
+## siksha | 10/17 | The 5 Grand Cities | connections | Medium
+Ref:  1.3
 Image: assets/lessons/siksha-09-cities.jpg
 Hook: Unite all five sacred contemplations—cosmos, lights, knowledge, lineage, and voice.
 - अधिलोकम्: पृथिवी, द्यौः, आकाशः, वायुः
@@ -124,8 +124,8 @@ Hook: Unite all five sacred contemplations—cosmos, lights, knowledge, lineage,
 - अधिप्रजम्: माता, पिता, प्रजा, प्रजननम्
 - अध्यात्मम्: अधरा हनुः, उत्तरा हनुः, वाक्, जिह्वा
 
-## siksha | 11/16 | The Grand Dance of 3s | connections | Hard
-Ref: https://upanishads.org.in
+## siksha | 11/17 | The Grand Dance of 3s | connections | Hard
+Ref:  1.5
 Hook: Worlds, lights, Vedas, and breaths all move in harmonious triads. 
 - त्रयो लोकाः: भूः, भुवः, सुवः
 - त्रीणि ज्योतींषि: अग्निः, वायुः, आदित्यः
@@ -133,7 +133,8 @@ Hook: Worlds, lights, Vedas, and breaths all move in harmonious triads.
 - त्रयः प्राणाः: प्राणः, अपानः, व्यानः
 
 
-## siksha | 12/16 | The Vast Dance of 5s | connections | Hard
+## siksha | 12/17 | The Vast Dance of 5s | connections | Hard
+Ref:  1.7
 Hook: The Vast Dance of 5s — पाङ्क्तं वा इदंसर्वम्  - from the outer elements of earth and sky, through water and medicinal plants, to the 5 breaths, the 5 sense organs, and 5 bodily tissues (skin, muscle, tissue, bone, marrow).
 - अधिभूतम्: पृथिवी, अन्तरिक्षम्, द्यौः, दिशः, अवान्तरदिशः
 - अधिभूत-सारः: आपः, ओषधयः, वनस्पतयः, आकाशः, आत्मा
@@ -141,8 +142,8 @@ Hook: The Vast Dance of 5s — पाङ्क्तं वा इदंसर�
 - पञ्चेन्द्रियाणि: चक्षुः, श्रोत्रम्, मनः, वाक्, त्वक्
 - पञ्च धातवः: चर्म, मांसम्, स्नावा, अस्थि, मज्ज
 
-## siksha | 13/16 | Eulogy on OM | match | Medium
-Ref: https://upanishads.org.in
+## siksha | 13/17 | Eulogy on OM | match | Medium
+Ref:  1.8
 Hook: Eulogy to OM! OM is Brahman; OM is everything. | Sāma singers chant OM; "Om Shom!" they recite; OM is invoked before Agnihotra and every auspicious beginning.
 Hook: ओमिति ब्रह्म । ओमितीदँ सर्वम् । | ओमिति सामानि गायन्ति । ओँ शोमिति शस्त्राणि शँसन्ति । | ओमित्यग्निहोत्रमुपाकरोति । ब्रह्मैवाप्नोति ।
 - ओमिति ब्रह्म | OM is infinite Brahma
@@ -152,8 +153,8 @@ Hook: ओमिति ब्रह्म । ओमितीदँ सर्व�
 - ओमित्यग्निहोत्रमुपाकरोति | Invoked before Agnihotra & auspicious starts
 - ब्रह्मैवाप्नोति | Through OM, one attains Brahman
 
-## siksha | 14/16 | The Sages Debated..| match | Hard
-Ref: https://upanishads.org.in
+## siksha | 14/17 | The Sages Debated..| match | Hard
+Ref:  1.9
 Hook: The Sages Debated what is the supreme thing?  "Truth alone!" declared Sage Satyavacas Rāthītara.  "Tapas indeed! Tapas!" said Sage Pauruśiṣṭi. "Svādhyāya and Pravacana alone!" declared Sage Nāka Maudgalya.
 Hook: सत्यमिति सत्यवचा राथीतरः । | तप इति तपोनित्यः पौरुशिष्टिः । | स्वाध्यायप्रवचने एवेति नाको मौद्गल्यः । तद्धि तपस्तद्धि तपः ।
 - सत्यमिति सत्यवचा राथीतरः | "Truth alone!" declared Satyavacas Rāthītara
@@ -163,8 +164,8 @@ Hook: सत्यमिति सत्यवचा राथीतरः । |
 
 
 
-## siksha | 15/16 | The Graduation Day Charge | match | Medium
-Ref: https://upanishads.org.in
+## siksha | 15/17 | The Graduation Day Charge | match | Medium
+Ref:  1.11
 Hook: As the student prepares to enter the world, the teacher delivers timeless parting commands.
 - सत्यं वद | Speak the truth
 - धर्मं चर | walk the path of dharma
@@ -174,7 +175,7 @@ Hook: As the student prepares to enter the world, the teacher delivers timeless 
 
 
 ## siksha | 16/17 | The Graduation Day Charge | word-search | Easy
-Ref: https://upanishads.org.in
+Ref:  1.11
 Hook: As the student prepares to enter the world, the teacher delivers timeless parting commands.
 - वद | speak | वद् | सत्यं वद | speak the truth
 - चर | practice | चर् | धर्मं चर | walk the path of dharma
@@ -184,7 +185,7 @@ Hook: As the student prepares to enter the world, the teacher delivers timeless 
 - उपासीत | honor | उप + आस् | यान्यनवद्यानि कर्माणि तानि सेवितव्यानि ... उपासीत | honor and emulate only blameless actions
 
 ## siksha | 17/17 | On Role Models | match | Hard
-Ref: https://upanishads.org.in
+Ref:  1.11
 Hook: How should a graduate discern right action in daily life? Match the teacher's guidance with its Sanskrit anchor.
 - Adopt only good deeds of teachers, not others | नो इतराणि
 - Honor wiser elders | श्रेयांसो ब्राह्मणाः
@@ -194,8 +195,8 @@ Hook: How should a graduate discern right action in daily life? Match the teache
 
 ---
 
-## brahmananda | 1/10 | The Physical Bird | word-search | Easy
-Ref: https://upanishads.org.in
+## brahmananda | 1/11 | The Physical Bird | word-search | Easy
+Ref:  2.2
 Image: assets/lessons/brahmananda-06-birds.jpg
 Hook: Visualize the outermost physical sheath as a soaring bird with head, wings, trunk, and tail.
 - अन्नमयः | food sheath | अन् + मय | स वा एष पुरुषोऽन्नरसमयः | this human form is nourished by food
@@ -205,8 +206,8 @@ Hook: Visualize the outermost physical sheath as a soaring bird with head, wings
 - आत्मा | trunk | अत् | अयमात्मा | the central torso is its body
 - पुच्छम् | tail base | पुच्छ् | इदं पुच्छं प्रतिष्ठा | the lower base is its stabilizing tail
 
-## brahmananda | 2/10 | The Breath Bird | word-search | Easy
-Ref: https://upanishads.org.in
+## brahmananda | 2/11 | The Breath Bird | word-search | Easy
+Ref:  2.3
 Image: assets/lessons/brahmananda-06-birds.jpg
 Hook: Inside the body of food lives the subtle bird of vital breath—trace its currents and grounding.
 - प्राणमयः | breath sheath | प्र + अन् + मय | तस्माद्वा एतस्मादन्नरसमयात् अन्योऽन्तर आत्मा प्राणमयः | within the physical self lies the self of vital breath
@@ -216,8 +217,8 @@ Hook: Inside the body of food lives the subtle bird of vital breath—trace its 
 - आकाशः | space | आ + काश् | आकाश आत्मा | inner space is its trunk
 - पृथिवी | earth | प्रथ् | पृथिवी पुच्छं प्रतिष्ठा | the earth is its grounding tail
 
-## brahmananda | 3/10 | The Mind Bird | word-search | Easy
-Ref: https://upanishads.org.in
+## brahmananda | 3/11 | The Mind Bird | word-search | Easy
+Ref:  2.4
 Image: assets/lessons/brahmananda-06-birds.jpg
 Hook: Deeper than breath soars the bird of thought and sacred chant—discover its Vedic wings.
 - मनोमयः | mind sheath | मन् + मय | अन्योऽन्तर आत्मा मनोमयः | deeper within lies the self made of mind
@@ -227,8 +228,8 @@ Hook: Deeper than breath soars the bird of thought and sacred chant—discover i
 - आदेशः | teaching | आ + दिश् | आदेश आत्मा | sacred instruction is its central body
 - अथर्वाङ्गिरसः | atharva | अथर्वन् | अथर्वाङ्गिरसः पुच्छं प्रतिष्ठा | the Atharva wisdom is its foundation
 
-## brahmananda | 4/10 | The Wisdom Bird | word-search | Easy
-Ref: https://upanishads.org.in
+## brahmananda | 4/11 | The Wisdom Bird | word-search | Easy
+Ref:  2.5
 Image: assets/lessons/brahmananda-06-birds.jpg
 Hook: Beyond restless thought rises the luminous bird of discernment—guided by faith, order, and truth.
 - विज्ञानमयः | wisdom sheath | वि + ज्ञा + मय | अन्योऽन्तर आत्मा विज्ञानमयः | deeper within lies the self of clear discernment
@@ -238,8 +239,8 @@ Hook: Beyond restless thought rises the luminous bird of discernment—guided by
 - योगः | union | युज् | योग आत्मा | meditative integration is its trunk
 - महः | greatness | मह् | महः पुच्छं प्रतिष्ठा | vast clarity is its grounding tail
 
-## brahmananda | 5/10 | The Bliss Bird | word-search | Easy
-Ref: https://upanishads.org.in
+## brahmananda | 5/11 | The Bliss Bird | word-search | Easy
+Ref:  2.6
 Image: assets/lessons/brahmananda-06-birds.jpg
 Hook: At the innermost core rests the bird of pure joy—where delight deepens into boundless Brahman.
 - आनन्दमयः | bliss sheath | आ + नन्द् + मय | अन्योऽन्तर आत्मा आनन्दमयः | at the core lies the self of pure bliss
@@ -249,8 +250,8 @@ Hook: At the innermost core rests the bird of pure joy—where delight deepens i
 - आनन्दः | bliss | आ + नन्द् | आनन्द आत्मा | serene bliss is its very body
 - ब्रह्म | brahman | बृह् | ब्रह्म पुच्छं प्रतिष्ठा | infinite Brahman is its eternal foundation
 
-## brahmananda | 6/10 | The 5 Inner Birds | connections | Medium
-Ref: https://upanishads.org.in
+## brahmananda | 6/11 | The 5 Inner Birds | connections | Medium
+Ref:  2.6
 Image: assets/lessons/brahmananda-06-birds.jpg
 Hook: Match each of the five nested sheaths with its five anatomical parts.
 - अन्नमयः: शिरः, दक्षिणः पक्षः, उत्तरः पक्षः, आत्मा, पुच्छम्
@@ -259,8 +260,8 @@ Hook: Match each of the five nested sheaths with its five anatomical parts.
 - विज्ञानमयः: श्रद्धा, ऋतम्, सत्यम्, योगः, महः
 - आनन्दमयः: प्रियम्, मोदः, प्रमोदः, आनन्दः, ब्रह्म
 
-## brahmananda | 7/10 | The Verbs in Layers | word-search | Medium
-Ref: https://upanishads.org.in
+## brahmananda | 7/11 | The Verbs in Layers | word-search | Medium
+Ref:  2.1
 Hook: Trace the action verbs describing how beings emerge, grow, and attain the supreme.
 - आप्नोति | attain | आप् | ब्रह्मविदाप्नोति परम् | the knower of Brahman attains the supreme
 - अश्नुते | reach | अश् | सोऽश्नुते सर्वान् कामान् सह | he attains all fulfillments together
@@ -269,17 +270,28 @@ Hook: Trace the action verbs describing how beings emerge, grow, and attain the 
 - वर्धन्ते | grow | वृध् | अन्नेन जातानि जीवन्ति वर्धन्ते | by food, once born, they live and grow
 - अत्ति | consume | अद् | अद्यतेऽत्ति च भूतानि | it is eaten and eats all beings
 
-## brahmananda | 8/10 | He Becomes Many | word-search | Medium
-Ref: https://upanishads.org.in
-Hook: Witness the cosmic story of creation—from a single silent wish to entering every form.
+## brahmananda | 8/11 | He Becomes Many | word-search | Easy
+Ref:  2.6
+Hook: The story of cosmic creation 
 - अकामयत | desire | कम् | सोऽकामयत बहु स्यां प्रजायेयेति | he desired, may I become many, may I be born
 - अतप्यत | brood | तप् | स तपोऽतप्यत | he brooded in deep creative contemplation
 - असृजत | project | सृज् | इदं सर्वमसृजत यदिदं किञ्च | he projected all this, whatever exists
 - अनुप्राविशत् | enter | अनु + प्र + विश् | तत्सृष्ट्वा तदेवानुप्राविशत् | having created it, he entered right into it
 - अभवत् | become | भू | सच्च त्यच्चाभवत् | he became both the manifest and the unmanifest
 
-## brahmananda | 9/10 | Nature Fears Him | word-search | Medium
-Ref: https://upanishads.org.in
+## brahmananda | 9/11 | The Dance of Opposites  | word-search | Medium
+Ref: 2.6
+Image: assets/lessons/brahmananda-08-many.jpg
+Hook: "May I become many! May I be born forth!" | It entered right inside its own creation—unfolding as the cosmic dance of opposites.
+Hook: सोऽकामयत । बहुस्यां प्रजायेयेति । स तपोऽतप्यत । | तत्सृष्ट्वा । तदेवानुप्राविशत् । | सच्च त्यच्चाभवत् । निरुक्तं चानिरुक्तं च । | निलयनं चानिलयनं च । विज्ञानं चाविज्ञानं च । | सत्यं चानृतं च सत्यमभवत् । तत्सत्यमित्याचक्षते ।
+- सच्च त्यच्च | Manifest and unmanifest
+- निरुक्तं चानिरुक्तं च | Defined and indefinable
+- निलयनं चानिलयनं च | Grounded and supportless
+- विज्ञानं चाविज्ञानं च | Conscious and non-conscious
+- सत्यं चानृतं च | Truth and apparent untruth
+
+## brahmananda | 10/11 | Nature Fears Him | word-search | Medium
+Ref:  2.8
 Hook: Out of cosmic awe, wind blows, sun shines, and words turn back before the boundless.
 - पवते | blow | पू | भीषास्माद्वातः पवते | out of awe of him, the wind blows
 - तपति | shine | तप् | भीषोदेति सूर्यः तपति | out of awe of him, the sun rises and shines
@@ -288,8 +300,8 @@ Hook: Out of cosmic awe, wind blows, sun shines, and words turn back before the 
 - बिभेति | fear | भी | न बिभेति कदाचन | he never fears anything at all
 - निवर्तन्ते | turn back | नि + वृत् | यतो वाचो निवर्तन्ते अप्राप्य मनसा सह | whence words turn back, unable to reach, along with the mind
 
-## brahmananda | 10/10 | The Ladder of Happiness | match | Easy
-Ref: https://upanishads.org.in
+## brahmananda | 11/11 | The Ladder of Happiness | match | Easy
+Ref:  2.8
 Image: assets/lessons/brahmananda-10-ladder.png
 Hook: Climb the Upaniṣadic calculus of joy—from vibrant youth to the sage free of craving.
 - One unit of human joy: noble, vigorous youth | युवा साधुः आशिष्ठः
@@ -301,7 +313,7 @@ Hook: Climb the Upaniṣadic calculus of joy—from vibrant youth to the sage fr
 ---
 
 ## bhrugu | 1/5 | Father's Gateway Clues | match | Easy
-Ref: https://upanishads.org.in
+Ref:  3.1
 Hook: Varuṇa points his son Bhṛgu toward six living doorways through which Brahman is known.
 - Sustenance that nourishes all beings | अन्नम्
 - Vital life force sustaining breath | प्राणः
