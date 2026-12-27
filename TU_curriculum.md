@@ -78,7 +78,7 @@ Ref: https://upanishads.org.in
 Hook: The realm of Light and Vision -  The Fire. The Sun. The cosmic waters. The lightning.
 - अधिज्यौतिषम् | lighted world | अधि + ज्योतिस् | अथाधिज्यौतिषम् | contemplation on the realm of lights
 - अग्निः | fire |  अग्निः पूर्वरूपम् | sacred fire on earth is the first form
-- आदित्यः | sun  आदित्य उत्तररूपम् | the sun in heaven is the upper form
+- आदित्यः | sun | आदित्य उत्तररूपम् | the sun in heaven is the upper form
 - आपः | waters | आपः सन्धिः | cosmic waters bridge fire and sun
 - वैद्युतः | lightning | वैद्युतः सन्धानम् | lightning is the spark uniting them
 
@@ -119,7 +119,7 @@ Hook: Unite all five sacred contemplations—cosmos, lights, knowledge, lineage,
 - अधिप्रजम्: माता, पिता, प्रजा, प्रजननम्
 - अध्यात्मम्: अधरा हनुः, उत्तरा हनुः, वाक्, जिह्वा
 
-## siksha | 11/14 | The Dance of 3s | connections | Easy
+## siksha | 11/14 | The Grand Dance of 3s | connections | Easy
 Ref: https://upanishads.org.in
 Hook: Worlds, lights, Vedas, and breaths all move in harmonious triads. 
 - त्रयो लोकाः: भूः, भुवः, सुवः
@@ -136,7 +136,7 @@ Hook: The Vast Dance of 5s — पाङ्क्तं वा इदंसर�
 - पञ्चेन्द्रियाणि: चक्षुः, श्रोत्रम्, मनः, वाक्, त्वक्
 - पञ्च धातवः: चर्म, मांसम्, स्नावा, अस्थि, मज्जा
 
-## siksha | 13/14 | Graduation Day Charge | word-search | Medium
+## siksha | 13/14 | The Graduation Day Charge | word-search | Medium
 Ref: https://upanishads.org.in
 Hook: As the student prepares to enter the world, the teacher delivers timeless parting commands.
 - वद | speak | वद् | सत्यं वद | speak the truth
