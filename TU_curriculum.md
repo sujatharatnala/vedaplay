@@ -3,7 +3,7 @@ markdown
 
 ---
 
-## siksha | 1/16 | Come On In, Students! | word-search | Easy
+## siksha | 1/17 | Come On In, Students! | word-search | Easy
 Ref: https://upanishads.org.in
 Image: assets/lessons/siksha-01-students.jpg
 Hook: O seekers of truth! | O Brahmacharins! Come on in! | Come from every direction. | Come to explore many subjects. | Come with discipline and quietness to learn!
@@ -19,7 +19,7 @@ Hook: यथाऽऽपः प्रवताऽऽयन्ति । | यथ
 - मासाः | months | | यथा मासा अहर्जरम् | like months flowing into the turning year
 - अहर्जरम् | ripening days | | यथा मासा अहर्जरम् | come like days ripening into the wisdom of years
 
-## siksha | 2/16 | Teacher's Vision | match | Easy
+## siksha | 2/17 | Teacher's Vision | match | Easy
 Ref: https://upanishads.org.in
 Image: assets/lessons/siksha-02-bull.jpg
 Hook: O mighty bull of the Vedas, springing forth the nectar of wisdom! | May I be a vessel, ready to receive. | May my ears drink in its sounds, my tongue rejoice in sweet words. | May my intelligence blossom, my body and senses be strong—may the veil be uncovered!
@@ -35,7 +35,7 @@ Hook: तस्मिन् सहस्रशाखे । नि भगाह�
 - त्वयि मृजे | wash me clean in you | मृज् | नि भगाहं त्वयि मृजे स्वाहा | in your thousand-branched stream, wash me clean
 - प्रतिवेशोऽसि | you dwell right beside me | | प्रतिवेशोऽसि । प्र मा भाहि । प्र मा पद्यस्व | you are my close neighbor—shine upon and enter me
 
-## siksha | 3/16 | Teacher's Vision | word-search | Easy
+## siksha | 3/17 | Teacher's Vision | word-search | Easy
 Ref: https://upanishads.org.in
 Image: assets/lessons/siksha-02-bull.jpg
 Hook: O mighty bull of the Vedas, springing forth the nectar of wisdom! | May I be a vessel, ready to receive. | May my ears drink in its sounds, my tongue rejoice in sweet words. | May my intelligence blossom, my body and senses be strong—may the veil be uncovered!
@@ -53,7 +53,7 @@ Hook: तस्मिन् सहस्रशाखे । नि भगाह�
 
 
 
-## siksha | 4/16 | The Architecture of Chant | word-search | Easy
+## siksha | 4/17 | The Architecture of Chant | word-search | Easy
 Ref: https://upanishads.org.in
 Image: assets/lessons/siksha-03-sound.jpg
 Hook: Sacred chanting begins with precision—discover the six pillars that give Vedic sound its living power.
@@ -64,8 +64,9 @@ Hook: Sacred chanting begins with precision—discover the six pillars that give
 - साम | rhythm | साम सन्तानः | evenness and fluid smooth  flow
 - सन्तानः | continuity | साम सन्तानः | seamless linking 
 
-## siksha | 5/16 | Part I. The Physical World | word-search | Easy
+## siksha | 5/17 | Part I. The Physical World | word-search | Easy
 Ref: https://upanishads.org.in
+Image: assets/lessons/siksha-AB.jpg
 Hook: Physical world as a sacred union of earth below and sky above.
 - अधिलोकम् | physical world | अधि + लोक | अथाधिलोकम् | contemplation on the cosmic worlds
 - पृथिवी | earth | पृथिवी पूर्वरूपम् | the earth is the first foundation
@@ -73,8 +74,9 @@ Hook: Physical world as a sacred union of earth below and sky above.
 - आकाशः | space | आ + काश् | आकाशः सन्धिः | open space is the meeting point between them
 - वायुः | wind | वा | वायुः सन्धानम् | the wind weaves them together
 
-## siksha | 6/14 | Part II. The City of Lights | word-search | Easy
+## siksha | 6/17 | Part II. The City of Lights | word-search | Easy
 Ref: https://upanishads.org.in
+Image: assets/lessons/siksha-AJ.jpg
 Hook: The realm of Light and Vision -  The Fire. The Sun. The cosmic waters. The lightning.
 - अधिज्यौतिषम् | lighted world | अधि + ज्योतिस् | अथाधिज्यौतिषम् | contemplation on the realm of lights
 - अग्निः | fire |  अग्निः पूर्वरूपम् | sacred fire on earth is the first form
@@ -82,8 +84,9 @@ Hook: The realm of Light and Vision -  The Fire. The Sun. The cosmic waters. The
 - आपः | waters | आपः सन्धिः | cosmic waters bridge fire and sun
 - वैद्युतः | lightning | वैद्युतः सन्धानम् | lightning is the spark uniting them
 
-## siksha | 7/16 | Part III. The City of Knowledge | word-search | Easy
+## siksha | 7/17 | Part III. The City of Knowledge | word-search | Easy
 Ref: https://upanishads.org.in
+Image: assets/lessons/siksha-AV.jpg
 Hook: Realm of Knowledge: The teacher. The student. wisdom. the lessons.
 - अधिविद्यम् | learning world | अधि + विद् | अथाधिविद्यम् | contemplation on the lineage of knowledge
 - आचार्यः | teacher |  आचार्यः पूर्वरूपम् | the teacher is the first pillar
@@ -91,8 +94,9 @@ Hook: Realm of Knowledge: The teacher. The student. wisdom. the lessons.
 - विद्या | wisdom  | विद्या सन्धिः | living knowledge is their meeting ground
 - प्रवचनम् | dialogue |  प्रवचनं सन्धानम् | sacred lessons bind them
 
-## siksha | 8/16 | Part IV. The City of Progeny | word-search | Easy
+## siksha | 8/17 | Part IV. The City of Progeny | word-search | Easy
 Ref: https://upanishads.org.in
+Image: assets/lessons/siksha-AP.jpg
 Hook: The Living world: The mother. The father. Child. Creation.
 - अधिप्रजम् | lineage world | अधि + प्र + जन् | अथाधिप्रजम् | contemplation on the continuity of life
 - माता | mother | मा | माता पूर्वरूपम् | the mother is the first foundation
@@ -102,6 +106,7 @@ Hook: The Living world: The mother. The father. Child. Creation.
 
 ## siksha | 9/16 | Part V. The City of Sounds | word-search | Easy
 Ref: https://upanishads.org.in
+Image: assets/lessons/siksha-AA.jpg
 Hook: jaw, tongue, speech becomes means of inner enquiry and learning. Shabda Brahma!
 - अध्यात्मम् | self | अधि + आत्मन् | अथाध्यात्मम् | contemplation on the inner instrument
 - अधरा हनुः | lower jaw | अधर + हनु | अधरा हनुः पूर्वरूपम् | the lower jaw is the base
@@ -158,7 +163,17 @@ Hook: सत्यमिति सत्यवचा राथीतरः । |
 
 
 
-## siksha | 15/16 | The Graduation Day Charge | word-search | Medium
+## siksha | 15/16 | The Graduation Day Charge | match | Medium
+Ref: https://upanishads.org.in
+Hook: As the student prepares to enter the world, the teacher delivers timeless parting commands.
+- सत्यं वद | Speak the truth
+- धर्मं चर | walk the path of dharma
+- स्वाध्यायान्मा प्रमदः | do not neglect study
+- प्रजानन्तुं मा व्यवच्छेत्सीः | do not sever the thread of lineage
+- मातृदेवो भव पितृदेवो भव | revere your mother and father as divine
+
+
+## siksha | 16/17 | The Graduation Day Charge | word-search | Medium
 Ref: https://upanishads.org.in
 Hook: As the student prepares to enter the world, the teacher delivers timeless parting commands.
 - वद | speak | वद् | सत्यं वद | speak the truth
@@ -168,7 +183,7 @@ Hook: As the student prepares to enter the world, the teacher delivers timeless 
 - भव | be | भू | मातृदेवो भव पितृदेवो भव | revere your mother and father as divine
 - उपासीत | honor | उप + आस् | यान्यनवद्यानि कर्माणि तानि सेवितव्यानि ... उपासीत | honor and emulate only blameless actions
 
-## siksha | 16/16 | On Role Models | match | Easy
+## siksha | 17/17 | On Role Models | match | Easy
 Ref: https://upanishads.org.in
 Hook: How should a graduate discern right action in daily life? Match the teacher's guidance with its Sanskrit anchor.
 - Adopt only good deeds of teachers, not others | नो इतराणि
@@ -332,401 +347,3 @@ Hook: At the summit of realization, Bhṛgu sings the ecstatic chant uniting foo
 - श्लोककृत् | unifier | श्लोक + कृ | अहं श्लोककृदहं श्लोककृत् | I am the weaver who unites food and enjoyer
 - प्रथमजाः | firstborn | प्रथम + जन् | अहमस्मि प्रथमजा ऋतस्य | I am the firstborn of cosmic order
 - विश्वम् | universe | विश्व | अहं विश्वं भुवनमभ्यभवाम् | I pervade and shine as the entire universe
-Use code with caution.
-Paste that over TU_curriculum.md on GitHub and click Commit changes! Let me know once you test it or if you're ready to start curating suktam_curriculum.md next.
-
-you did not help me.. i only see Ref: https://upanishads.org.in
-
-My bad—the URL sanitizer stripped the /u/taittiriya/p/X.Y path when I wrote it out! Here is a 1-line fix inside play.html that automatically turns Ref: 1.4 (or Ref: https://upanishads.org.in + stage number) into the exact https://upanishads.org.in link so you never have to edit all 28 lines manually.
-
-1-Line Fix in play.html (Inside renderDrawer(stage))
-
-Find this line near the bottom of renderDrawer(stage) in play.html:
-javascript
-if (stage.ref) html += `<a class="ref-link" href="${stage.ref}" target="_blank" rel="noopener">Heritage IIT Kanpur Reference →</a>`;
-Use code with caution.
-Replace it with these 4 lines:
-javascript
-const ANUVAAKA = {
-  "siksha:1": "1.4", "siksha:2": "1.4", "siksha:3": "1.2", "siksha:4": "1.3", "siksha:5": "1.3",
-  "siksha:6": "1.3", "siksha:7": "1.3", "siksha:8": "1.3", "siksha:9": "1.3", "siksha:10": "1.5",
-  "siksha:11": "1.7", "siksha:12": "1.11", "siksha:13": "1.11",
-  "brahmananda:1": "2.1", "brahmananda:2": "2.2", "brahmananda:3": "2.3", "brahmananda:4": "2.4", "brahmananda:5": "2.5",
-  "brahmananda:6": "2.1", "brahmananda:7": "2.2", "brahmananda:8": "2.6", "brahmananda:9": "2.8", "brahmananda:10": "2.8",
-  "bhrugu:1": "3.1", "bhrugu:2": "3.2", "bhrugu:3": "3.1", "bhrugu:4": "3.7", "bhrugu:5": "3.10"
-};
-const passage = ANUVAAKA[`${stage.valli}:${stage.stageNum}`];
-const refUrl = passage ? `https://upanishads.org.in{passage}` : stage.ref;
-if (refUrl) html += `<a class="ref-link" href="${refUrl}" target="_blank" rel="noopener">Read Original Passage (${passage || "Upanishads"}) →</a>`;
-Use code with caution.
-
-Why this is way better:
-
-• Zero edits needed in TU_curriculum.md: Even if TU_curriculum.md just says Ref: https://upanishads.org.in, play.html automatically builds the exact /u/taittiriya/p/1.4, /u/taittiriya/p/2.1, /u/taittiriya/p/3.10 URL for all 28 stages.
-• Shows the exact chapter number on the button: Each Mini Lesson drawer now displays Read Original Passage (1.4) → and opens that exact Anuvāka directly.
-Drop those 4 lines into play.html on GitHub and test clicking Read Original Passage inside any Mini Lesson! Let me know once you confirm it opens the exact Anuvāka or if you're ready to start curating suktam_curriculum.md next.
-
-dude give me updated files
-
-Here is the complete, updated play.html with the automatic Anuvāka passage mapper (1.2 through 3.10) built right in—so all 28 Mini Lessons link straight to their exact upanishads.org.in passage without needing any changes to TU_curriculum.md.
-html
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>vedaplay</title>
-  <link rel="preconnect" href="https://googleapis.com" />
-  <link rel="preconnect" href="https://gstatic.com" crossorigin />
-  <link href="https://googleapis.com" rel="stylesheet" />
-  <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
-    html, body { height: 100dvh; overflow: hidden; background: #FFFFFF; color: #121212; font-family: Georgia, "Times New Roman", serif; }
-    body { display: flex; justify-content: center; }
-    .app { width: 100%; max-width: 460px; height: 100dvh; background: #FFFFFF; display: flex; flex-direction: column; padding: 8px 16px 12px; position: relative; }
-    .crumb { font-size: 12px; color: #121212; text-decoration: none; display: inline-block; margin-bottom: 2px; }
-    .masthead { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; border-bottom: 2px solid #121212; padding-bottom: 6px; }
-    .valli-title { font-family: "Noto Serif Devanagari", serif; font-size: 29px; font-weight: 900; line-height: 1.38; padding-top: 4px; white-space: nowrap; }
-    .valli-frac { font-family: Georgia, serif; font-size: 14px; font-weight: 700; margin-left: 4px; }
-    .stage-title { font-size: 16px; font-weight: 900; line-height: 1.2; text-align: right; max-width: 44%; }
-    .utility { display: flex; justify-content: space-between; align-items: center; padding: 8px 0; font-size: 12.5px; border-bottom: 1px solid #121212; }
-    .u-item { display: inline-flex; align-items: center; gap: 4px; background: none; border: none; color: #121212; font-family: inherit; font-size: 12.5px; cursor: pointer; text-decoration: none; }
-    .u-mode { letter-spacing: 0.6px; }
-    .u-lesson { font-style: italic; }
-    .bulb-btn { width: 26px; height: 26px; border-radius: 50%; background: #F8D030; border: 1px solid #121212; display: inline-flex; align-items: center; justify-content: center; cursor: pointer; }
-    .next-link { font-weight: 700; text-decoration: underline; }
-    .status-line { text-align: center; font-size: 13px; font-weight: 700; min-height: 24px; padding: 6px 0 2px; font-family: "Noto Serif Devanagari", Georgia, serif; }
-    .board-wrap { flex: 1; display: flex; flex-direction: column; justify-content: center; align-items: center; min-height: 0; }
-    .ws-stage { position: relative; width: min(86vw, 340px); height: min(86vw, 340px); touch-action: none; user-select: none; }
-    .ws-svg { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
-    .ws-grid { position: relative; z-index: 2; display: grid; width: 100%; height: 100%; }
-    .ws-cell { display: flex; align-items: center; justify-content: center; font-family: "Noto Serif Devanagari", serif; font-size: 22px; font-weight: 400; cursor: pointer; }
-    .pill-bank { width: 100%; display: grid; grid-template-columns: 1fr 1fr; gap: 7px 12px; padding-top: 6px; justify-items: center; }
-    .word-pill { width: fit-content; max-width: 100%; padding: 4px 10px; border: 1px solid #121212; border-radius: 999px; background: #FFFFFF; font-size: 13px; line-height: 1.35; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-    .word-pill strong { font-family: "Noto Serif Devanagari", serif; font-weight: 700; margin-right: 4px; }
-    .word-pill.solved { background: #F8D030; }
-    .conn-wrap { width: 100%; display: flex; flex-direction: column; gap: 6px; }
-    .conn-solved { border: 1.5px solid #121212; background: #FFFFFF; border-radius: 7px; padding: 7px 10px; text-align: center; font-family: "Noto Serif Devanagari", serif; font-size: 13px; }
-    .conn-solved strong { display: block; font-size: 14px; }
-    .conn-grid { display: grid; gap: 6px; width: 100%; }
-    .conn-tile { border: 1px solid #121212; border-radius: 7px; background: #FFFFFF; color: #121212; font-family: "Noto Serif Devanagari", serif; font-weight: 700; font-size: 12.5px; line-height: 1.3; padding: 8px 4px; text-align: center; cursor: pointer; min-height: 46px; display: flex; align-items: center; justify-content: center; }
-    .conn-tile.anchor { border-width: 2px; }
-    .conn-tile.selected { background: #121212; color: #FFFFFF; }
-    .conn-actions { display: flex; justify-content: center; gap: 10px; margin-top: 8px; }
-    .btn-bw { border: 1.5px solid #121212; background: #FFFFFF; color: #121212; font-family: Georgia, serif; font-weight: 700; font-size: 13px; padding: 7px 16px; border-radius: 999px; cursor: pointer; }
-    .btn-bw.solid { background: #121212; color: #FFFFFF; }
-    .match-grid { width: 100%; display: grid; grid-template-columns: 1.25fr 1fr; gap: 8px; }
-    .match-col { display: flex; flex-direction: column; gap: 8px; }
-    .match-card { border: 1px solid #121212; border-radius: 8px; background: #FFFFFF; color: #121212; font-weight: 700; font-size: 13px; line-height: 1.35; padding: 10px; min-height: 52px; display: flex; align-items: center; justify-content: center; text-align: center; cursor: pointer; }
-    .match-card.sa { font-family: "Noto Serif Devanagari", serif; font-size: 15px; }
-    .match-card.selected { background: #121212; color: #FFFFFF; }
-    .win-bar { display: none; justify-content: space-between; align-items: center; border-top: 2px solid #121212; padding-top: 8px; margin-top: 6px; }
-    .win-bar.show { display: flex; }
-    .win-btn { background: #F8D030; color: #121212; border: 1.5px solid #121212; font-family: Georgia, serif; font-weight: 900; font-size: 13.5px; padding: 7px 14px; border-radius: 6px; text-decoration: none; cursor: pointer; }
-
-    /* Mini Lesson Drawer — 3-Line Card Template */
-    .drawer { position: absolute; inset: 0; background: #FFFFFF; z-index: 30; display: none; flex-direction: column; overflow-y: auto; }
-    .drawer.open { display: flex; }
-    .drawer-top { position: sticky; top: 0; background: #FFFFFF; border-bottom: 2px solid #121212; padding: 12px 16px; display: flex; justify-content: space-between; align-items: center; z-index: 5; }
-    .drawer-body { padding: 16px; }
-    .lesson-art { display: block; max-width: 220px; margin: 0 auto 14px; }
-    .lesson-hook { font-size: 15px; font-style: italic; margin-bottom: 14px; }
-    .lesson-card { border: 1px solid #121212; border-radius: 8px; padding: 10px 12px; margin-bottom: 10px; }
-    .lc-line1 { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; margin-bottom: 4px; }
-    .lc-sa { font-family: "Noto Serif Devanagari", serif; font-size: 19px; font-weight: 900; }
-    .lc-root { font-family: "Noto Serif Devanagari", serif; font-size: 13.5px; }
-    .lc-en { font-weight: 700; font-size: 13.5px; }
-    .lc-phrase { font-family: "Noto Serif Devanagari", serif; font-size: 15px; line-height: 1.4; margin-bottom: 3px; }
-    .lc-meaning { font-size: 13px; line-height: 1.35; }
-    .ref-link { display: inline-block; margin-top: 10px; font-size: 12.5px; color: #121212; font-weight: 700; }
-  </style>
-</head>
-<body>
-  <main class="app">
-    <a class="crumb" href="index.html">← vedaplay</a>
-    <header class="masthead">
-      <div class="valli-title"><span id="valli-sa">शीक्षावल्ली</span><span class="valli-frac" id="stage-frac">1/13</span></div>
-      <div class="stage-title" id="stage-title">Come On In, Students!</div>
-    </header>
-    <div class="utility">
-      <span class="u-item">⏱ <span id="timer">00:00</span></span>
-      <span class="u-item u-mode" id="mode-label">Word Search</span>
-      <button class="u-item u-lesson" id="open-lesson">📖 The mini lesson</button>
-      <button class="bulb-btn" id="clue-btn" title="Clue" aria-label="Clue">💡</button>
-      <a class="u-item next-link" id="top-next" href="#">Next Game</a>
-    </div>
-    <div class="status-line" id="status-line">Trace the akṣaras · 0 of 6 found</div>
-    <div class="board-wrap" id="board-wrap"></div>
-    <div class="win-bar" id="win-bar"><strong>Stage Complete!</strong><a class="win-btn" id="win-next" href="#">Next Game →</a></div>
-    <section class="drawer" id="lesson-drawer">
-      <div class="drawer-top"><button class="btn-bw" id="close-lesson">← Back to Game</button><strong>The Mini Lesson</strong></div>
-      <div class="drawer-body" id="drawer-body"></div>
-    </section>
-  </main>
-  <script>
-    const VALLI_META = { siksha: { sa: "शीक्षावल्ली", total: 13 }, brahmananda: { sa: "ब्रह्मानन्दवल्ली", total: 10 }, bhrugu: { sa: "भृगुवल्ली", total: 5 } };
-    const VERDA = ["#E8DDD0", "#D5E2D0", "#EED3CC", "#D2E0EC", "#F7E39C", "#F8D030"];
-    const ANUVAAKA = {
-      "siksha:1": "1.4", "siksha:2": "1.4", "siksha:3": "1.2", "siksha:4": "1.3", "siksha:5": "1.3",
-      "siksha:6": "1.3", "siksha:7": "1.3", "siksha:8": "1.3", "siksha:9": "1.3", "siksha:10": "1.5",
-      "siksha:11": "1.7", "siksha:12": "1.11", "siksha:13": "1.11",
-      "brahmananda:1": "2.1", "brahmananda:2": "2.2", "brahmananda:3": "2.3", "brahmananda:4": "2.4", "brahmananda:5": "2.5",
-      "brahmananda:6": "2.1", "brahmananda:7": "2.2", "brahmananda:8": "2.6", "brahmananda:9": "2.8", "brahmananda:10": "2.8",
-      "bhrugu:1": "3.1", "bhrugu:2": "3.2", "bhrugu:3": "3.1", "bhrugu:4": "3.7", "bhrugu:5": "3.10"
-    };
-
-    function splitAksharas(word) {
-      const clean = word.replace(/\s+/g, "");
-      if (typeof Intl !== "undefined" && Intl.Segmenter) {
-        const seg = new Intl.Segmenter("hi", { granularity: "grapheme" });
-        const units = [...seg.segment(clean)].map(s => s.segment);
-        const merged = [];
-        for (let i = 0; i < units.length; i++) {
-          if (merged.length && merged[merged.length - 1].endsWith("\u094D")) {
-            merged[merged.length - 1] += units[i];
-          } else {
-            merged.push(units[i]);
-          }
-        }
-        return merged;
-      }
-      const out = []; let cur = "";
-      for (let i = 0; i < clean.length; i++) {
-        const ch = clean[i], code = ch.charCodeAt(0);
-        const isMark = (code >= 0x0900 && code <= 0x0903) || (code >= 0x093A && code <= 0x094F) || (code >= 0x0951 && code <= 0x0957);
-        if (!cur) cur = ch; else if (isMark || cur.endsWith("\u094D")) cur += ch; else { out.push(cur); cur = ch; }
-      }
-      if (cur) out.push(cur);
-      return out;
-    }
-
-    function parseCurriculum(md) {
-      const stages = []; let cur = null;
-      md.split(/\r?\n/).forEach(raw => {
-        const line = raw.trim(); if (!line) return;
-        if (line.startsWith("## ")) {
-          if (cur) stages.push(cur);
-          const p = line.slice(3).split("|").map(s => s.trim());
-          cur = { valli: p[0], id: p[1], stageNum: parseInt(p[1].split("/")[0], 10), title: p[2], type: p[3], level: p[4] || "Easy", ref: "", image: "", hook: "", items: [] };
-        } else if (cur && line.startsWith("Ref:")) cur.ref = line.slice(4).trim();
-        else if (cur && line.startsWith("Image:")) cur.image = line.slice(6).trim();
-        else if (cur && line.startsWith("Hook:")) cur.hook = line.slice(5).trim();
-        else if (cur && line.startsWith("- ")) {
-          const body = line.slice(2);
-          if (cur.type === "connections") { const [a, r] = body.split(":"); cur.items.push({ anchor: a.trim(), members: r.split(",").map(s => s.trim()) }); }
-          else { const c = body.split("|").map(s => s.trim()); cur.items.push({ sa: c[0], en: c[1] || "", root: c[2] || "", phrase: c[3] || "", meaning: c[4] || "" }); }
-        }
-      });
-      if (cur) stages.push(cur); return stages;
-    }
-
-    function buildWordSearchGrid(items) {
-      const wordLists = items.map(it => ({ ...it, aks: splitAksharas(it.sa) })).sort((a, b) => b.aks.length - a.aks.length);
-      const maxLen = Math.max(5, ...wordLists.map(w => w.aks.length));
-      const N = maxLen > 5 ? 6 : 5;
-      const fillers = ["क","म","त","स","व","र","न","प","ल","ज","द","श","ह","ग"];
-      const dirs = [[0,1],[1,0],[1,1],[1,-1],[0,-1],[-1,0],[-1,-1],[-1,1]];
-
-      for (let attempt = 0; attempt < 400; attempt++) {
-        const grid = Array.from({ length: N }, () => Array(N).fill(null)), placements = []; let ok = true;
-        for (const w of wordLists) {
-          const cands = [];
-          for (let r = 0; r < N; r++) for (let c = 0; c < N; c++) for (const [dr, dc] of dirs) {
-            const er = r + dr * (w.aks.length - 1), ec = c + dc * (w.aks.length - 1);
-            if (er < 0 || er >= N || ec < 0 || ec >= N) continue;
-            let fits = true; const cells = [];
-            for (let k = 0; k < w.aks.length; k++) {
-              const nr = r + dr * k, nc = c + dc * k;
-              if (grid[nr][nc] !== null && grid[nr][nc] !== w.aks[k]) { fits = false; break; }
-              cells.push([nr, nc]);
-            }
-            if (fits) cands.push(cells);
-          }
-          if (!cands.length) { ok = false; break; }
-          const chosen = cands[Math.floor(Math.random() * cands.length)];
-          chosen.forEach(([r, c], idx) => { grid[r][c] = w.aks[idx]; });
-          placements.push({ sa: w.sa, en: w.en, aks: w.aks, cells: chosen });
-        }
-        if (ok) {
-          for (let r = 0; r < N; r++) for (let c = 0; c < N; c++) if (!grid[r][c]) grid[r][c] = fillers[Math.floor(Math.random() * fillers.length)];
-          return { N, grid, placements };
-        }
-      }
-      return { N: 5, grid: Array.from({ length: 5 }, () => Array(5).fill("अ")), placements: [] };
-    }
-
-    async function init() {
-      const params = new URLSearchParams(location.search), deck = params.get("deck") || "TU", valli = params.get("valli") || "siksha", stageNum = parseInt(params.get("stage") || "1", 10);
-      const res = await fetch(`${deck}_curriculum.md?v=${Date.now()}`);
-      const allStages = parseCurriculum(await res.text());
-      const valliStages = allStages.filter(s => s.valli === valli);
-      const stage = valliStages.find(s => s.stageNum === stageNum) || valliStages[0] || allStages[0];
-      const meta = VALLI_META[stage.valli] || { sa: stage.valli };
-      document.getElementById("valli-sa").textContent = meta.sa;
-      document.getElementById("stage-frac").textContent = stage.id;
-      document.getElementById("stage-title").textContent = stage.title;
-      const nextStage = valliStages.find(s => s.stageNum === stage.stageNum + 1);
-      const nextUrl = nextStage ? `play.html?deck=${deck}&valli=${stage.valli}&stage=${nextStage.stageNum}` : "index.html";
-      document.getElementById("top-next").href = nextUrl;
-      document.getElementById("win-next").href = nextUrl;
-      document.getElementById("win-next").textContent = nextStage ? "Next Game →" : "All Vallīs →";
-      let sec = 0; setInterval(() => { sec++; document.getElementById("timer").textContent = `${String(Math.floor(sec/60)).padStart(2,"0")}:${String(sec%60).padStart(2,"0")}`; }, 1000);
-      renderDrawer(stage);
-      if (stage.type === "word-search") renderWordSearch(stage); else if (stage.type === "connections") renderConnections(stage); else renderMatch(stage);
-    }
-
-    function renderDrawer(stage) {
-      const drawer = document.getElementById("lesson-drawer"), body = document.getElementById("drawer-body");
-      document.getElementById("open-lesson").onclick = () => drawer.classList.add("open");
-      document.getElementById("close-lesson").onclick = () => drawer.classList.remove("open");
-      let html = "";
-      if (stage.image) html += `<img class="lesson-art" src="${stage.image}" alt="" onerror="this.style.display='none'" />`;
-      if (stage.hook) html += `<p class="lesson-hook">${stage.hook}</p>`;
-      if (stage.type === "connections") {
-        stage.items.forEach(g => {
-          html += `<div class="lesson-card"><div class="lc-sa">${g.anchor}</div><div class="lc-phrase">${g.members.join(" · ")}</div></div>`;
-        });
-      } else {
-        stage.items.forEach(it => {
-          html += `<div class="lesson-card">
-            <div class="lc-line1">
-              <span class="lc-sa">${it.sa}</span>
-              ${it.root ? `<span class="lc-root">${it.root}</span>` : ""}
-              <span class="lc-en">${it.en}</span>
-            </div>
-            ${it.phrase ? `<div class="lc-phrase">${it.phrase}</div>` : ""}
-            ${it.meaning ? `<div class="lc-meaning">${it.meaning}</div>` : ""}
-          </div>`;
-        });
-      }
-      const passage = ANUVAAKA[`${stage.valli}:${stage.stageNum}`];
-      const base = "https://upanishads.org.in";
-      const refUrl = passage ? `${base}${passage}` : stage.ref;
-      if (refUrl) html += `<a class="ref-link" href="${refUrl}" target="_blank" rel="noopener">Read Original Passage (${passage || "Upanishads"}) →</a>`;
-      body.innerHTML = html;
-    }
-
-    function renderWordSearch(stage) {
-      document.getElementById("mode-label").textContent = "Word Search";
-      const status = document.getElementById("status-line"), wrap = document.getElementById("board-wrap");
-      const { N, grid, placements } = buildWordSearchGrid(stage.items);
-      const solved = new Set(); let activePath = [], clueCell = null, dragging = false;
-      const cellSpan = 500 / N;
-      status.textContent = `Trace the akṣaras · 0 of ${stage.items.length} found`;
-      wrap.innerHTML = `<div class="ws-stage" id="ws-stage"><svg class="ws-svg" id="ws-svg" viewBox="0 0 500 500"></svg><div class="ws-grid" id="ws-grid" style="grid-template-columns:repeat(${N},1fr);grid-template-rows:repeat(${N},1fr);"></div></div><div class="pill-bank" id="pill-bank"></div>`;
-      const gridEl = document.getElementById("ws-grid"), svgEl = document.getElementById("ws-svg"), bankEl = document.getElementById("pill-bank");
-      for (let r = 0; r < N; r++) for (let c = 0; c < N; c++) { const cell = document.createElement("div"); cell.className = "ws-cell"; cell.textContent = grid[r][c]; gridEl.appendChild(cell); }
-      stage.items.forEach(it => { const pill = document.createElement("div"); pill.className = "word-pill"; pill.dataset.sa = it.sa; pill.innerHTML = `<strong>${it.sa}</strong> ${it.en}`; bankEl.appendChild(pill); });
-
-      function drawPaths() {
-        let svg = "";
-        const radius = N === 6 ? 30 : 36, strokeW = N === 6 ? 22 : 26;
-        const drawChain = (cells, color) => {
-          if (!cells.length) return;
-          if (cells.length > 1) svg += `<polyline points="${cells.map(([r,c]) => `${c*cellSpan + cellSpan/2},${r*cellSpan + cellSpan/2}`).join(" ")}" fill="none" stroke="${color}" stroke-width="${strokeW}" stroke-linecap="round" stroke-linejoin="round" />`;
-          cells.forEach(([r, c]) => { svg += `<circle cx="${c*cellSpan + cellSpan/2}" cy="${r*cellSpan + cellSpan/2}" r="${radius}" fill="${color}" />`; });
-        };
-        placements.forEach(p => { if (solved.has(p.sa)) drawChain(p.cells, "#F8D030"); });
-        if (clueCell) drawChain([clueCell], "#DFD9CD");
-        if (activePath.length) drawChain(activePath, "#DFD9CD");
-        svgEl.innerHTML = svg;
-      }
-
-      function cellFromPoint(x, y) {
-        const rect = gridEl.getBoundingClientRect();
-        const c = Math.floor(((x - rect.left) / rect.width) * N);
-        const r = Math.floor(((y - rect.top) / rect.height) * N);
-        return (r < 0 || r >= N || c < 0 || c >= N) ? null : [r, c];
-      }
-
-      function buildStraightPath(s, e) {
-        const dr = e[0] - s[0], dc = e[1] - s[1], steps = Math.max(Math.abs(dr), Math.abs(dc));
-        if (steps === 0) return [s];
-        if (dr !== 0 && dc !== 0 && Math.abs(dr) !== Math.abs(dc)) return null;
-        const sr = Math.sign(dr), sc = Math.sign(dc), path = [];
-        for (let i = 0; i <= steps; i++) path.push([s[0] + sr * i, s[1] + sc * i]);
-        return path;
-      }
-
-      document.getElementById("ws-stage").addEventListener("pointerdown", e => { const c = cellFromPoint(e.clientX, e.clientY); if (!c) return; dragging = true; clueCell = null; activePath = [c]; status.textContent = grid[c[0]][c[1]]; drawPaths(); });
-      window.addEventListener("pointermove", e => { if (!dragging || !activePath.length) return; const c = cellFromPoint(e.clientX, e.clientY); if (!c) return; const line = buildStraightPath(activePath[0], c); if (line) { activePath = line; status.textContent = line.map(([r,c]) => grid[r][c]).join(" "); drawPaths(); } });
-      window.addEventListener("pointerup", () => {
-        if (!dragging) return; dragging = false;
-        const traced = activePath.map(([r,c]) => grid[r][c]).join("");
-        const rev = [...activePath].reverse().map(([r,c]) => grid[r][c]).join("");
-        const match = stage.items.find(it => { const cl = it.sa.replace(/\s+/g, ""); return !solved.has(it.sa) && (cl === traced || cl === rev); });
-        if (match) {
-          solved.add(match.sa);
-          const pObj = placements.find(p => p.sa === match.sa);
-          if (pObj) pObj.cells = [...activePath];
-          const pill = bankEl.querySelector(`[data-sa="${CSS.escape(match.sa)}"]`);
-          if (pill) pill.classList.add("solved");
-          status.textContent = `${match.sa} ${match.en} · ${solved.size} of ${stage.items.length} found`;
-          if (solved.size === stage.items.length) document.getElementById("win-bar").classList.add("show");
-        } else {
-          status.textContent = `Trace the akṣaras · ${solved.size} of ${stage.items.length} found`;
-        }
-        activePath = []; drawPaths();
-      });
-      document.getElementById("clue-btn").onclick = () => { const next = placements.find(p => !solved.has(p.sa)); if (!next) return; clueCell = next.cells[0]; status.textContent = `Clue: ${next.sa} (${next.en})`; drawPaths(); };
-    }
-
-    function renderConnections(stage) {
-      document.getElementById("mode-label").textContent = "Connections";
-      const status = document.getElementById("status-line"), wrap = document.getElementById("board-wrap"), memberCount = stage.items[0].members.length, totalCols = memberCount + 1;
-      let remaining = stage.items.map((g, idx) => ({ ...g, idx })), selected = new Set();
-      function draw() {
-        status.textContent = `Select 1 anchor + ${memberCount} items`;
-        let html = `<div class="conn-wrap">`;
-        stage.items.forEach((g, idx) => { if (!remaining.some(r => r.idx === idx)) html += `<div class="conn-solved"><strong>${g.anchor}</strong>${g.members.join(" · ")}</div>`; });
-        if (remaining.length) {
-          const anchors = [...remaining].sort(() => Math.random() - 0.5), pool = remaining.flatMap(g => g.members.map(m => ({ text: m, group: g.idx }))).sort(() => Math.random() - 0.5);
-          html += `<div class="conn-grid" style="grid-template-columns: repeat(${totalCols}, 1fr);">`;
-          anchors.forEach((g, rIdx) => {
-            html += `<button class="conn-tile anchor" data-key="a-${g.idx}" data-group="${g.idx}">${g.anchor}</button>`;
-            for (let c = 0; c < memberCount; c++) { const item = pool[rIdx * memberCount + c]; html += `<button class="conn-tile" data-key="m-${rIdx}-${c}" data-group="${item.group}">${item.text}</button>`; }
-          });
-          html += `</div><div class="conn-actions"><button class="btn-bw" id="conn-clear">Clear</button><button class="btn-bw solid" id="conn-submit">Submit</button></div>`;
-        }
-        html += `</div>`; wrap.innerHTML = html; selected.clear();
-        wrap.querySelectorAll(".conn-tile").forEach(btn => { btn.onclick = () => { const k = btn.dataset.key; if (selected.has(k)) { selected.delete(k); btn.classList.remove("selected"); } else if (selected.size < totalCols) { selected.add(k); btn.classList.add("selected"); } }; });
-        const cl = document.getElementById("conn-clear"); if (cl) cl.onclick = () => { selected.clear(); wrap.querySelectorAll(".conn-tile").forEach(b => b.classList.remove("selected")); };
-        const sub = document.getElementById("conn-submit"); if (sub) sub.onclick = () => {
-          if (selected.size !== totalCols) { status.textContent = `Pick ${totalCols} tiles`; return; }
-          const groups = [...selected].map(k => wrap.querySelector(`[data-key="${k}"]`).dataset.group);
-          if (new Set(groups).size === 1) { remaining = remaining.filter(r => r.idx !== parseInt(groups[0], 10)); draw(); if (!remaining.length) { status.textContent = "All groups connected!"; document.getElementById("win-bar").classList.add("show"); } }
-          else status.textContent = "Not quite — try another set";
-        };
-      }
-      draw();
-      document.getElementById("clue-btn").onclick = () => { if (remaining.length) status.textContent = `Clue: ${remaining[0].anchor} → ${remaining[0].members[0]}`; };
-    }
-
-    function renderMatch(stage) {
-      document.getElementById("mode-label").textContent = "Match Pairs";
-      const status = document.getElementById("status-line"), wrap = document.getElementById("board-wrap");
-      const leftList = stage.items.map((it, idx) => ({ text: it.sa, idx })).sort(() => Math.random() - 0.5), rightList = stage.items.map((it, idx) => ({ text: it.en, idx })).sort(() => Math.random() - 0.5);
-      const matched = new Map(); let selL = null, selR = null;
-      status.textContent = `Match the pairs · 0 of ${stage.items.length}`;
-      let html = `<div class="match-grid"><div class="match-col">`; leftList.forEach(l => { html += `<button class="match-card" data-side="L" data-idx="${l.idx}">${l.text}</button>`; });
-      html += `</div><div class="match-col">`; rightList.forEach(r => { html += `<button class="match-card sa" data-side="R" data-idx="${r.idx}">${r.text}</button>`; }); html += `</div></div>`;
-      wrap.innerHTML = html;
-      function refresh() { wrap.querySelectorAll(".match-card").forEach(btn => { const idx = parseInt(btn.dataset.idx, 10), side = btn.dataset.side; btn.classList.remove("selected"); if (matched.has(idx)) btn.style.background = matched.get(idx); else if ((side === "L" && selL === idx) || (side === "R" && selR === idx)) btn.classList.add("selected"); }); }
-      wrap.querySelectorAll(".match-card").forEach(btn => {
-        btn.onclick = () => {
-          const idx = parseInt(btn.dataset.idx, 10); if (matched.has(idx)) return;
-          if (btn.dataset.side === "L") selL = idx; else selR = idx;
-          if (selL !== null && selR !== null) {
-            if (selL === selR) { matched.set(selL, VERDA[matched.size % VERDA.length]); status.textContent = `Matched · ${matched.size} of ${stage.items.length}`; if (matched.size === stage.items.length) document.getElementById("win-bar").classList.add("show"); }
-            else status.textContent = "Try another pair";
-            selL = null; selR = null;
-          }
-          refresh();
-        };
-      });
-      document.getElementById("clue-btn").onclick = () => { const next = stage.items.findIndex((_, i) => !matched.has(i)); if (next >= 0) status.textContent = `Clue: ${stage.items[next].en}`; };
-    }
-    init();
-  </script>
-</body>
-</html>
