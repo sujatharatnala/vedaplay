@@ -3,7 +3,7 @@ markdown
 
 ---
 
-## siksha | 1/14 | Come On In, Students! | word-search | Easy
+## siksha | 1/16 | Come On In, Students! | word-search | Easy
 Ref: https://upanishads.org.in
 Image: assets/lessons/siksha-01-students.jpg
 Hook: O seekers of truth! | O Brahmacharins! Come on in! | Come from every direction. | Come to explore many subjects. | Come with discipline and quietness to learn!
@@ -19,7 +19,7 @@ Hook: यथाऽऽपः प्रवताऽऽयन्ति । | यथ
 - मासाः | months | | यथा मासा अहर्जरम् | like months flowing into the turning year
 - अहर्जरम् | ripening days | | यथा मासा अहर्जरम् | come like days ripening into the wisdom of years
 
-## siksha | 2/14 | Teacher's Vision | match | Easy
+## siksha | 2/16 | Teacher's Vision | match | Easy
 Ref: https://upanishads.org.in
 Image: assets/lessons/siksha-02-bull.jpg
 Hook: O mighty bull of the Vedas, springing forth the nectar of wisdom! | May I be a vessel, ready to receive. | May my ears drink in its sounds, my tongue rejoice in sweet words. | May my intelligence blossom, my body and senses be strong—may the veil be uncovered!
@@ -35,7 +35,7 @@ Hook: तस्मिन् सहस्रशाखे । नि भगाह�
 - त्वयि मृजे | wash me clean in you | मृज् | नि भगाहं त्वयि मृजे स्वाहा | in your thousand-branched stream, wash me clean
 - प्रतिवेशोऽसि | you dwell right beside me | | प्रतिवेशोऽसि । प्र मा भाहि । प्र मा पद्यस्व | you are my close neighbor—shine upon and enter me
 
-## siksha | 3/14 | Teacher's Vision | word-search | Easy
+## siksha | 3/16 | Teacher's Vision | word-search | Easy
 Ref: https://upanishads.org.in
 Image: assets/lessons/siksha-02-bull.jpg
 Hook: O mighty bull of the Vedas, springing forth the nectar of wisdom! | May I be a vessel, ready to receive. | May my ears drink in its sounds, my tongue rejoice in sweet words. | May my intelligence blossom, my body and senses be strong—may the veil be uncovered!
@@ -53,7 +53,7 @@ Hook: तस्मिन् सहस्रशाखे । नि भगाह�
 
 
 
-## siksha | 4/14 | The Architecture of Chant | word-search | Easy
+## siksha | 4/16 | The Architecture of Chant | word-search | Easy
 Ref: https://upanishads.org.in
 Image: assets/lessons/siksha-03-sound.jpg
 Hook: Sacred chanting begins with precision—discover the six pillars that give Vedic sound its living power.
@@ -64,7 +64,7 @@ Hook: Sacred chanting begins with precision—discover the six pillars that give
 - साम | rhythm | साम सन्तानः | evenness and fluid smooth  flow
 - सन्तानः | continuity | साम सन्तानः | seamless linking 
 
-## siksha | 5/14 | Part I. The Physical World | word-search | Easy
+## siksha | 5/16 | Part I. The Physical World | word-search | Easy
 Ref: https://upanishads.org.in
 Hook: Physical world as a sacred union of earth below and sky above.
 - अधिलोकम् | physical world | अधि + लोक | अथाधिलोकम् | contemplation on the cosmic worlds
@@ -82,7 +82,7 @@ Hook: The realm of Light and Vision -  The Fire. The Sun. The cosmic waters. The
 - आपः | waters | आपः सन्धिः | cosmic waters bridge fire and sun
 - वैद्युतः | lightning | वैद्युतः सन्धानम् | lightning is the spark uniting them
 
-## siksha | 7/14 | Part III. The City of Knowledge | word-search | Easy
+## siksha | 7/16 | Part III. The City of Knowledge | word-search | Easy
 Ref: https://upanishads.org.in
 Hook: Realm of Knowledge: The teacher. The student. wisdom. the lessons.
 - अधिविद्यम् | learning world | अधि + विद् | अथाधिविद्यम् | contemplation on the lineage of knowledge
@@ -91,7 +91,7 @@ Hook: Realm of Knowledge: The teacher. The student. wisdom. the lessons.
 - विद्या | wisdom  | विद्या सन्धिः | living knowledge is their meeting ground
 - प्रवचनम् | dialogue |  प्रवचनं सन्धानम् | sacred lessons bind them
 
-## siksha | 8/14 | Part IV. The City of Progeny | word-search | Easy
+## siksha | 8/16 | Part IV. The City of Progeny | word-search | Easy
 Ref: https://upanishads.org.in
 Hook: The Living world: The mother. The father. Child. Creation.
 - अधिप्रजम् | lineage world | अधि + प्र + जन् | अथाधिप्रजम् | contemplation on the continuity of life
@@ -100,7 +100,7 @@ Hook: The Living world: The mother. The father. Child. Creation.
 - प्रजा | child | प्र + जन् | प्रजा सन्धिः | the child is the living union
 - प्रजननम् | creation | प्र + जन् | प्रजननं सन्धानम् | the creative bond unites the family
 
-## siksha | 9/14 | Part V. The City of Sounds | word-search | Easy
+## siksha | 9/16 | Part V. The City of Sounds | word-search | Easy
 Ref: https://upanishads.org.in
 Hook: jaw, tongue, speech becomes means of inner enquiry and learning. Shabda Brahma!
 - अध्यात्मम् | self | अधि + आत्मन् | अथाध्यात्मम् | contemplation on the inner instrument
@@ -109,7 +109,7 @@ Hook: jaw, tongue, speech becomes means of inner enquiry and learning. Shabda Br
 - वाक् | speech | वच् | वाक्सन्धिः | spoken word arises where they meet
 - जिह्वा | tongue | लिह् | जिह्वा सन्धानम् | the tongue shapes every syllable
 
-## siksha | 10/14 | The 5 Grand Cities | connections | Easy
+## siksha | 10/16 | The 5 Grand Cities | connections | Easy
 Ref: https://upanishads.org.in
 Image: assets/lessons/siksha-09-cities.jpg
 Hook: Unite all five sacred contemplations—cosmos, lights, knowledge, lineage, and voice.
@@ -119,7 +119,7 @@ Hook: Unite all five sacred contemplations—cosmos, lights, knowledge, lineage,
 - अधिप्रजम्: माता, पिता, प्रजा, प्रजननम्
 - अध्यात्मम्: अधरा हनुः, उत्तरा हनुः, वाक्, जिह्वा
 
-## siksha | 11/14 | The Grand Dance of 3s | connections | Easy
+## siksha | 11/16 | The Grand Dance of 3s | connections | Easy
 Ref: https://upanishads.org.in
 Hook: Worlds, lights, Vedas, and breaths all move in harmonious triads. 
 - त्रयो लोकाः: भूः, भुवः, सुवः
@@ -128,15 +128,37 @@ Hook: Worlds, lights, Vedas, and breaths all move in harmonious triads.
 - त्रयः प्राणाः: प्राणः, अपानः, व्यानः
 
 
-## siksha | 12/14 | The Vast Dance of 5s | connections | Easy
+## siksha | 12/16 | The Vast Dance of 5s | connections | Easy
 Hook: The Vast Dance of 5s — पाङ्क्तं वा इदंसर्वम्  - from the outer elements of earth and sky, through water and medicinal plants, to the 5 breaths, the 5 sense organs, and 5 bodily tissues (skin, muscle, tissue, bone, marrow).
 - अधिभूतम्: पृथिवी, अन्तरिक्षम्, द्यौः, दिशः, अवान्तरदिशः
 - अधिभूत-सारः: आपः, ओषधयः, वनस्पतयः, आकाशः, आत्मा
 - पञ्च प्राणाः: प्राणः, व्यानः, अपानः, उदानः, समानः
 - पञ्चेन्द्रियाणि: चक्षुः, श्रोत्रम्, मनः, वाक्, त्वक्
-- पञ्च धातवः: चर्म, मांसम्, स्नावा, अस्थि, मज्जा
+- पञ्च धातवः: चर्म, मांसम्, स्नावा, अस्थि, मज्ज
 
-## siksha | 13/14 | The Graduation Day Charge | word-search | Medium
+## siksha | 13/16 | Eulogy on OM | match | Easy
+Ref: https://upanishads.org.in
+Hook: Eulogy to OM! OM is Brahman; OM is everything. | Sāma singers chant OM; "Om Shom!" they recite; OM is invoked before Agnihotra and every auspicious beginning.
+Hook: ओमिति ब्रह्म । ओमितीदँ सर्वम् । | ओमिति सामानि गायन्ति । ओँ शोमिति शस्त्राणि शँसन्ति । | ओमित्यग्निहोत्रमुपाकरोति । ब्रह्मैवाप्नोति ।
+- ओमिति ब्रह्म | OM is infinite Brahma
+- ओमितीदँ सर्वम् | OM is everything 
+- ओमिति सामानि गायन्ति | Sāma singers chant OM 
+- ओँ शोमिति शस्त्राणि शँसन्ति | "Om Shom!" they recite 
+- ओमित्यग्निहोत्रमुपाकरोति | Invoked before Agnihotra & auspicious starts
+- ब्रह्मैवाप्नोति | Through OM, one attains Brahman
+
+## siksha | 14/16 | The Sages Debated..| match | Easy
+Ref: https://upanishads.org.in
+Hook: The Sages Debated what is the supreme thing?  "Truth alone!" declared Sage Satyavacas Rāthītara.  "Tapas indeed! Tapas!" said Sage Pauruśiṣṭi. "Svādhyāya and Pravacana alone!" declared Sage Nāka Maudgalya.
+Hook: सत्यमिति सत्यवचा राथीतरः । | तप इति तपोनित्यः पौरुशिष्टिः । | स्वाध्यायप्रवचने एवेति नाको मौद्गल्यः । तद्धि तपस्तद्धि तपः ।
+- सत्यमिति सत्यवचा राथीतरः | "Truth alone!" declared Satyavacas Rāthītara
+- तप इति पौरुशिष्टिः | "Tapas indeed!" said Pauruśiṣṭi 
+- स्वाध्यायप्रवचने एव | "Study and teaching alone!" said Nāka Maudgalya 
+- अहं वृक्षस्य रेरिवा.. कीर्तिः पृष्ठं गिरेरिव । I am the mighty mover of the tree! Fame rises behind me like a towering mountain peak!"—so sang Sage Triśaṅku upon realizing the Self.
+
+
+
+## siksha | 15/16 | The Graduation Day Charge | word-search | Medium
 Ref: https://upanishads.org.in
 Hook: As the student prepares to enter the world, the teacher delivers timeless parting commands.
 - वद | speak | वद् | सत्यं वद | speak the truth
@@ -146,7 +168,7 @@ Hook: As the student prepares to enter the world, the teacher delivers timeless 
 - भव | be | भू | मातृदेवो भव पितृदेवो भव | revere your mother and father as divine
 - उपासीत | honor | उप + आस् | यान्यनवद्यानि कर्माणि तानि सेवितव्यानि ... उपासीत | honor and emulate only blameless actions
 
-## siksha | 14/14 | On Role Models | match | Easy
+## siksha | 16/16 | On Role Models | match | Easy
 Ref: https://upanishads.org.in
 Hook: How should a graduate discern right action in daily life? Match the teacher's guidance with its Sanskrit anchor.
 - Adopt only good deeds of teachers, not others | नो इतराणि
