@@ -19,7 +19,7 @@ Hook: यथाऽऽपः प्रवताऽऽयन्ति । | यथ
 - मासाः | months | | यथा मासा अहर्जरम् | like months flowing into the turning year
 - अहर्जरम् | ripening days | | यथा मासा अहर्जरम् | come like days ripening into the wisdom of years
 
-## siksha | 2/17 | Teacher's Vision | match | Easy
+## siksha | 2/17 | Teacher's Vision | match | Hard
 Ref: https://upanishads.org.in
 Image: assets/lessons/siksha-02-bull.jpg
 Hook: O mighty bull of the Vedas, springing forth the nectar of wisdom! | May I be a vessel, ready to receive. | May my ears drink in its sounds, my tongue rejoice in sweet words. | May my intelligence blossom, my body and senses be strong—may the veil be uncovered!
@@ -114,7 +114,7 @@ Hook: jaw, tongue, speech becomes means of inner enquiry and learning. Shabda Br
 - वाक् | speech | वच् | वाक्सन्धिः | spoken word arises where they meet
 - जिह्वा | tongue | लिह् | जिह्वा सन्धानम् | the tongue shapes every syllable
 
-## siksha | 10/16 | The 5 Grand Cities | connections | Easy
+## siksha | 10/16 | The 5 Grand Cities | connections | Medium
 Ref: https://upanishads.org.in
 Image: assets/lessons/siksha-09-cities.jpg
 Hook: Unite all five sacred contemplations—cosmos, lights, knowledge, lineage, and voice.
@@ -124,7 +124,7 @@ Hook: Unite all five sacred contemplations—cosmos, lights, knowledge, lineage,
 - अधिप्रजम्: माता, पिता, प्रजा, प्रजननम्
 - अध्यात्मम्: अधरा हनुः, उत्तरा हनुः, वाक्, जिह्वा
 
-## siksha | 11/16 | The Grand Dance of 3s | connections | Easy
+## siksha | 11/16 | The Grand Dance of 3s | connections | Hard
 Ref: https://upanishads.org.in
 Hook: Worlds, lights, Vedas, and breaths all move in harmonious triads. 
 - त्रयो लोकाः: भूः, भुवः, सुवः
@@ -133,7 +133,7 @@ Hook: Worlds, lights, Vedas, and breaths all move in harmonious triads.
 - त्रयः प्राणाः: प्राणः, अपानः, व्यानः
 
 
-## siksha | 12/16 | The Vast Dance of 5s | connections | Easy
+## siksha | 12/16 | The Vast Dance of 5s | connections | Hard
 Hook: The Vast Dance of 5s — पाङ्क्तं वा इदंसर्वम्  - from the outer elements of earth and sky, through water and medicinal plants, to the 5 breaths, the 5 sense organs, and 5 bodily tissues (skin, muscle, tissue, bone, marrow).
 - अधिभूतम्: पृथिवी, अन्तरिक्षम्, द्यौः, दिशः, अवान्तरदिशः
 - अधिभूत-सारः: आपः, ओषधयः, वनस्पतयः, आकाशः, आत्मा
@@ -141,7 +141,7 @@ Hook: The Vast Dance of 5s — पाङ्क्तं वा इदंसर�
 - पञ्चेन्द्रियाणि: चक्षुः, श्रोत्रम्, मनः, वाक्, त्वक्
 - पञ्च धातवः: चर्म, मांसम्, स्नावा, अस्थि, मज्ज
 
-## siksha | 13/16 | Eulogy on OM | match | Easy
+## siksha | 13/16 | Eulogy on OM | match | Medium
 Ref: https://upanishads.org.in
 Hook: Eulogy to OM! OM is Brahman; OM is everything. | Sāma singers chant OM; "Om Shom!" they recite; OM is invoked before Agnihotra and every auspicious beginning.
 Hook: ओमिति ब्रह्म । ओमितीदँ सर्वम् । | ओमिति सामानि गायन्ति । ओँ शोमिति शस्त्राणि शँसन्ति । | ओमित्यग्निहोत्रमुपाकरोति । ब्रह्मैवाप्नोति ।
@@ -152,14 +152,14 @@ Hook: ओमिति ब्रह्म । ओमितीदँ सर्व�
 - ओमित्यग्निहोत्रमुपाकरोति | Invoked before Agnihotra & auspicious starts
 - ब्रह्मैवाप्नोति | Through OM, one attains Brahman
 
-## siksha | 14/16 | The Sages Debated..| match | Easy
+## siksha | 14/16 | The Sages Debated..| match | Hard
 Ref: https://upanishads.org.in
 Hook: The Sages Debated what is the supreme thing?  "Truth alone!" declared Sage Satyavacas Rāthītara.  "Tapas indeed! Tapas!" said Sage Pauruśiṣṭi. "Svādhyāya and Pravacana alone!" declared Sage Nāka Maudgalya.
 Hook: सत्यमिति सत्यवचा राथीतरः । | तप इति तपोनित्यः पौरुशिष्टिः । | स्वाध्यायप्रवचने एवेति नाको मौद्गल्यः । तद्धि तपस्तद्धि तपः ।
 - सत्यमिति सत्यवचा राथीतरः | "Truth alone!" declared Satyavacas Rāthītara
 - तप इति पौरुशिष्टिः | "Tapas indeed!" said Pauruśiṣṭi 
 - स्वाध्यायप्रवचने एव | "Study and teaching alone!" said Nāka Maudgalya 
-- अहं वृक्षस्य रेरिवा.. कीर्तिः पृष्ठं गिरेरिव । I am the mighty mover of the tree! Fame rises behind me like a towering mountain peak!"—so sang Sage Triśaṅku upon realizing the Self.
+- अहं वृक्षस्य रेरिवा, कीर्तिः पृष्ठं गिरेरिव | I am the mighty mover of the tree! Fame rises behind me like a towering mountain peak!"—so sang Sage Triśaṅku upon realizing the Self.
 
 
 
@@ -173,7 +173,7 @@ Hook: As the student prepares to enter the world, the teacher delivers timeless 
 - मातृदेवो भव पितृदेवो भव | revere your mother and father as divine
 
 
-## siksha | 16/17 | The Graduation Day Charge | word-search | Medium
+## siksha | 16/17 | The Graduation Day Charge | word-search | Easy
 Ref: https://upanishads.org.in
 Hook: As the student prepares to enter the world, the teacher delivers timeless parting commands.
 - वद | speak | वद् | सत्यं वद | speak the truth
@@ -183,7 +183,7 @@ Hook: As the student prepares to enter the world, the teacher delivers timeless 
 - भव | be | भू | मातृदेवो भव पितृदेवो भव | revere your mother and father as divine
 - उपासीत | honor | उप + आस् | यान्यनवद्यानि कर्माणि तानि सेवितव्यानि ... उपासीत | honor and emulate only blameless actions
 
-## siksha | 17/17 | On Role Models | match | Easy
+## siksha | 17/17 | On Role Models | match | Hard
 Ref: https://upanishads.org.in
 Hook: How should a graduate discern right action in daily life? Match the teacher's guidance with its Sanskrit anchor.
 - Adopt only good deeds of teachers, not others | नो इतराणि
