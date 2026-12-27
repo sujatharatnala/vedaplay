@@ -153,7 +153,7 @@ Hook: ओमिति ब्रह्म । ओमितीदँ सर्व�
 - ओमित्यग्निहोत्रमुपाकरोति | Invoked before Agnihotra & auspicious starts
 - ब्रह्मैवाप्नोति | Through OM, one attains Brahman
 
-## siksha | 14/17 | The Sages Debated..| match | Hard
+## siksha | 14/17 | The Sages Debated | match | Hard
 Ref:  1.9
 Hook: The Sages Debated what is the supreme thing?  "Truth alone!" declared Sage Satyavacas Rāthītara.  "Tapas indeed! Tapas!" said Sage Pauruśiṣṭi. "Svādhyāya and Pravacana alone!" declared Sage Nāka Maudgalya.
 Hook: सत्यमिति सत्यवचा राथीतरः । | तप इति तपोनित्यः पौरुशिष्टिः । | स्वाध्यायप्रवचने एवेति नाको मौद्गल्यः । तद्धि तपस्तद्धि तपः ।
