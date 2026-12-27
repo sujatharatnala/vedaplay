@@ -53,7 +53,7 @@ Hook: तस्मिन् सहस्रशाखे । नि भगाह�
 
 
 
-## siksha | 4/14 | Architecture of Chanting  | word-search | Easy
+## siksha | 4/14 | The Architecture of Chant | word-search | Easy
 Ref: https://upanishads.org.in
 Image: assets/lessons/siksha-03-sound.jpg
 Hook: Sacred chanting begins with precision—discover the six pillars that give Vedic sound its living power.
@@ -64,7 +64,7 @@ Hook: Sacred chanting begins with precision—discover the six pillars that give
 - साम | rhythm | साम सन्तानः | evenness and fluid smooth  flow
 - सन्तानः | continuity | साम सन्तानः | seamless linking 
 
-## siksha | 5/14 | The 5 Cities & 1. The Physical World | word-search | Easy
+## siksha | 5/14 | Part I. The Physical World | word-search | Easy
 Ref: https://upanishads.org.in
 Hook: Physical world as a sacred union of earth below and sky above.
 - अधिलोकम् | physical world | अधि + लोक | अथाधिलोकम् | contemplation on the cosmic worlds
@@ -73,36 +73,36 @@ Hook: Physical world as a sacred union of earth below and sky above.
 - आकाशः | space | आ + काश् | आकाशः सन्धिः | open space is the meeting point between them
 - वायुः | wind | वा | वायुः सन्धानम् | the wind weaves them together
 
-## siksha | 6/14 | 2. The City of Lights | word-search | Easy
+## siksha | 6/14 | Part II. The City of Lights | word-search | Easy
 Ref: https://upanishads.org.in
 Hook: The realm of Light and Vision -  The Fire. The Sun. The cosmic waters. The lightning.
-- अधिज्यौतिषम् | luminaries | अधि + ज्योतिस् | अथाधिज्यौतिषम् | contemplation on the realm of lights
+- अधिज्यौतिषम् | lighted world | अधि + ज्योतिस् | अथाधिज्यौतिषम् | contemplation on the realm of lights
 - अग्निः | fire |  अग्निः पूर्वरूपम् | sacred fire on earth is the first form
 - आदित्यः | sun  आदित्य उत्तररूपम् | the sun in heaven is the upper form
 - आपः | waters | आपः सन्धिः | cosmic waters bridge fire and sun
 - वैद्युतः | lightning | वैद्युतः सन्धानम् | lightning is the spark uniting them
 
-## siksha | 7/14 | 3. City of Knowledge | word-search | Easy
+## siksha | 7/14 | Part III. The City of Knowledge | word-search | Easy
 Ref: https://upanishads.org.in
 Hook: Realm of Knowledge: The teacher. The student. wisdom. the lessons.
-- अधिविद्यम् | learning | अधि + विद् | अथाधिविद्यम् | contemplation on the lineage of knowledge
-- आचार्यः | teacher  आचार्यः पूर्वरूपम् | the teacher is the first pillar
+- अधिविद्यम् | learning world | अधि + विद् | अथाधिविद्यम् | contemplation on the lineage of knowledge
+- आचार्यः | teacher |  आचार्यः पूर्वरूपम् | the teacher is the first pillar
 - अन्तेवासी | student | अन्ते + वस् | अन्तेवासी उत्तररूपम् | the resident student is the second pillar
 - विद्या | wisdom  | विद्या सन्धिः | living knowledge is their meeting ground
 - प्रवचनम् | dialogue |  प्रवचनं सन्धानम् | sacred lessons bind them
 
-## siksha | 8/14 | 4. City of Progeny | word-search | Easy
+## siksha | 8/14 | Part IV. The City of Progeny | word-search | Easy
 Ref: https://upanishads.org.in
 Hook: The Living world: The mother. The father. Child. Creation.
-- अधिप्रजम् | lineage | अधि + प्र + जन् | अथाधिप्रजम् | contemplation on the continuity of life
+- अधिप्रजम् | lineage world | अधि + प्र + जन् | अथाधिप्रजम् | contemplation on the continuity of life
 - माता | mother | मा | माता पूर्वरूपम् | the mother is the first foundation
 - पिता | father | पा | पिता उत्तररूपम् | the father is the counterpart
 - प्रजा | child | प्र + जन् | प्रजा सन्धिः | the child is the living union
 - प्रजननम् | creation | प्र + जन् | प्रजननं सन्धानम् | the creative bond unites the family
 
-## siksha | 9/14 | 5. The City of Sounds | word-search | Easy
+## siksha | 9/14 | Part V. The City of Sounds | word-search | Easy
 Ref: https://upanishads.org.in
-Hook: jaw, tongue, speech becomes means of inner enquiry and learning
+Hook: jaw, tongue, speech becomes means of inner enquiry and learning. Shabda Brahma!
 - अध्यात्मम् | self | अधि + आत्मन् | अथाध्यात्मम् | contemplation on the inner instrument
 - अधरा हनुः | lower jaw | अधर + हनु | अधरा हनुः पूर्वरूपम् | the lower jaw is the base
 - उत्तरा हनुः | upper jaw | उत्तर + हनु | उत्तरा हनुरुत्तररूपम् | the upper jaw is the arch above
@@ -121,20 +121,20 @@ Hook: Unite all five sacred contemplations—cosmos, lights, knowledge, lineage,
 
 ## siksha | 11/14 | The Dance of 3s | connections | Easy
 Ref: https://upanishads.org.in
-Hook: Worlds, lights, Vedas, and breaths all move in harmonious triads—group each trio with its source.
+Hook: Worlds, lights, Vedas, and breaths all move in harmonious triads. 
 - त्रयो लोकाः: भूः, भुवः, सुवः
 - त्रीणि ज्योतींषि: अग्निः, वायुः, आदित्यः
 - त्रयो वेदाः: ऋचः, सामानि, यजूंषि
 - त्रयः प्राणाः: प्राणः, अपानः, व्यानः
 
 
-## siksha | 12/14 | The Sacred 5s | connections | Easy
-Ref: https://upanishads.org.in
-Hook: From outer elements to inner senses, the universe unfolds in fivefold symmetry.
+## siksha | 12/14 | The Vast Dance of 5s | connections | Easy
+Hook: The Vast Dance of 5s — पाङ्क्तं वा इदंसर्वम्  - from the outer elements of earth and sky, through water and medicinal plants, to the 5 breaths, the 5 sense organs, and 5 bodily tissues (skin, muscle, tissue, bone, marrow).
 - अधिभूतम्: पृथिवी, अन्तरिक्षम्, द्यौः, दिशः, अवान्तरदिशः
 - अधिभूत-सारः: आपः, ओषधयः, वनस्पतयः, आकाशः, आत्मा
 - पञ्च प्राणाः: प्राणः, व्यानः, अपानः, उदानः, समानः
 - पञ्चेन्द्रियाणि: चक्षुः, श्रोत्रम्, मनः, वाक्, त्वक्
+- पञ्च धातवः: चर्म, मांसम्, स्नावा, अस्थि, मज्जा
 
 ## siksha | 13/14 | Graduation Day Charge | word-search | Medium
 Ref: https://upanishads.org.in
