@@ -488,13 +488,7 @@
     }
 
     function renderMatch(stage) {
-       const hasDeva = txt => /[\u0900-\u097F]/.test(txt);
-      let html = `<div class="match-grid"><div class="match-col">`;
-      leftList.forEach(l => { html += `<button class="match-card ${hasDeva(l.text) ? "sa" : ""}" data-side="L" data-idx="${l.idx}">${l.text}</button>`; });
-      html += `</div><div class="match-col">`;
-      rightList.forEach(r => { html += `<button class="match-card ${hasDeva(r.text) ? "sa" : ""}" data-side="R" data-idx="${r.idx}">${r.text}</button>`; });
-      html += `</div></div>`;
-      wrap.innerHTML = html;
+  
       
       const status = document.getElementById("status-line"), wrap = document.getElementById("board-wrap");
       const leftList = stage.items.map((it, idx) => ({ text: it.sa, idx }));
