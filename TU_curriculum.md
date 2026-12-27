@@ -195,7 +195,7 @@ Hook: How should a graduate discern right action in daily life? Match the teache
 
 ---
 
-## brahmananda | 1/11 | The Physical Bird | word-search | Easy
+## brahmananda | 1/11 | Layer 1. The Physical Bird | word-search | Easy
 Ref:  2.2
 Image: assets/lessons/brahmananda-06-birds.jpg
 Hook: Visualize the outermost physical sheath as a soaring bird with head, wings, trunk, and tail.
@@ -206,7 +206,7 @@ Hook: Visualize the outermost physical sheath as a soaring bird with head, wings
 - आत्मा | trunk | अत् | अयमात्मा | the central torso is its body
 - पुच्छम् | tail base | पुच्छ् | इदं पुच्छं प्रतिष्ठा | the lower base is its stabilizing tail
 
-## brahmananda | 2/11 | The Breath Bird | word-search | Easy
+## brahmananda | 2/11 | Layer 2. The Breath Bird | word-search | Easy
 Ref:  2.3
 Image: assets/lessons/brahmananda-06-birds.jpg
 Hook: Inside the body of food lives the subtle bird of vital breath—trace its currents and grounding.
@@ -217,7 +217,7 @@ Hook: Inside the body of food lives the subtle bird of vital breath—trace its 
 - आकाशः | space | आ + काश् | आकाश आत्मा | inner space is its trunk
 - पृथिवी | earth | प्रथ् | पृथिवी पुच्छं प्रतिष्ठा | the earth is its grounding tail
 
-## brahmananda | 3/11 | The Mind Bird | word-search | Easy
+## brahmananda | 3/11 | Layer 3. The Mind Bird | word-search | Easy
 Ref:  2.4
 Image: assets/lessons/brahmananda-06-birds.jpg
 Hook: Deeper than breath soars the bird of thought and sacred chant—discover its Vedic wings.
@@ -228,7 +228,7 @@ Hook: Deeper than breath soars the bird of thought and sacred chant—discover i
 - आदेशः | teaching | आ + दिश् | आदेश आत्मा | sacred instruction is its central body
 - अथर्वाङ्गिरसः | atharva | अथर्वन् | अथर्वाङ्गिरसः पुच्छं प्रतिष्ठा | the Atharva wisdom is its foundation
 
-## brahmananda | 4/11 | The Wisdom Bird | word-search | Easy
+## brahmananda | 4/11 | Layer 4. The Wisdom Bird | word-search | Easy
 Ref:  2.5
 Image: assets/lessons/brahmananda-06-birds.jpg
 Hook: Beyond restless thought rises the luminous bird of discernment—guided by faith, order, and truth.
@@ -239,7 +239,7 @@ Hook: Beyond restless thought rises the luminous bird of discernment—guided by
 - योगः | union | युज् | योग आत्मा | meditative integration is its trunk
 - महः | greatness | मह् | महः पुच्छं प्रतिष्ठा | vast clarity is its grounding tail
 
-## brahmananda | 5/11 | The Bliss Bird | word-search | Easy
+## brahmananda | 5/11 | Layer 5. The Bliss Bird | word-search | Easy
 Ref:  2.6
 Image: assets/lessons/brahmananda-06-birds.jpg
 Hook: At the innermost core rests the bird of pure joy—where delight deepens into boundless Brahman.
@@ -250,7 +250,7 @@ Hook: At the innermost core rests the bird of pure joy—where delight deepens i
 - आनन्दः | bliss | आ + नन्द् | आनन्द आत्मा | serene bliss is its very body
 - ब्रह्म | brahman | बृह् | ब्रह्म पुच्छं प्रतिष्ठा | infinite Brahman is its eternal foundation
 
-## brahmananda | 6/11 | The 5 Inner Birds | connections | Medium
+## brahmananda | 6/11 | The 5 Nested Birds | connections | Medium
 Ref:  2.6
 Image: assets/lessons/brahmananda-06-birds.jpg
 Hook: Match each of the five nested sheaths with its five anatomical parts.
@@ -272,18 +272,19 @@ Hook: Trace the action verbs describing how beings emerge, grow, and attain the 
 
 ## brahmananda | 8/11 | He Becomes Many | word-search | Easy
 Ref:  2.6
-Hook: The story of cosmic creation 
+Hook: The story of cosmic creation. It desired to become many and entered into its own creation. 
+Hook: सोऽकामयत । बहुस्यां प्रजायेयेति । स तपोऽतप्यत । | तत्सृष्ट्वा । तदेवानुप्राविशत् ।
 - अकामयत | desire | कम् | सोऽकामयत बहु स्यां प्रजायेयेति | he desired, may I become many, may I be born
 - अतप्यत | brood | तप् | स तपोऽतप्यत | he brooded in deep creative contemplation
 - असृजत | project | सृज् | इदं सर्वमसृजत यदिदं किञ्च | he projected all this, whatever exists
 - अनुप्राविशत् | enter | अनु + प्र + विश् | तत्सृष्ट्वा तदेवानुप्राविशत् | having created it, he entered right into it
 - अभवत् | become | भू | सच्च त्यच्चाभवत् | he became both the manifest and the unmanifest
 
-## brahmananda | 9/11 | The Dance of Opposites  | word-search | Medium
+## brahmananda | 9/11 | The Dance of Opposites  | match | Medium
 Ref: 2.6
 Image: assets/lessons/brahmananda-08-many.jpg
-Hook: "May I become many! May I be born forth!" | It entered right inside its own creation—unfolding as the cosmic dance of opposites.
-Hook: सोऽकामयत । बहुस्यां प्रजायेयेति । स तपोऽतप्यत । | तत्सृष्ट्वा । तदेवानुप्राविशत् । | सच्च त्यच्चाभवत् । निरुक्तं चानिरुक्तं च । | निलयनं चानिलयनं च । विज्ञानं चाविज्ञानं च । | सत्यं चानृतं च सत्यमभवत् । तत्सत्यमित्याचक्षते ।
+Hook: It entered right inside its own creation—unfolding as the cosmic dance of opposites.
+Hook: सच्च त्यच्चाभवत् । निरुक्तं चानिरुक्तं च । | निलयनं चानिलयनं च । विज्ञानं चाविज्ञानं च । | सत्यं चानृतं च सत्यमभवत् । तत्सत्यमित्याचक्षते ।
 - सच्च त्यच्च | Manifest and unmanifest
 - निरुक्तं चानिरुक्तं च | Defined and indefinable
 - निलयनं चानिलयनं च | Grounded and supportless
@@ -303,12 +304,15 @@ Hook: Out of cosmic awe, wind blows, sun shines, and words turn back before the 
 ## brahmananda | 11/11 | The Ladder of Happiness | match | Easy
 Ref:  2.8
 Image: assets/lessons/brahmananda-10-ladder.png
-Hook: Climb the Upaniṣadic calculus of joy—from vibrant youth to the sage free of craving.
-- One unit of human joy: noble, vigorous youth | युवा साधुः आशिष्ठः
-- Celestial radiance of the solar sphere | आदित्यः
-- Bliss of the Creator's cosmic realm | प्रजापतिः
-- The boundless ocean of Supreme Bliss | ब्रह्म
+Hook: Climb the Upaniṣadic calculus of joy—from vibrant human youth, rising hundredfold through Indra and Prajāpati to the ocean of Brahman, yet equaled at every rung by the sage free from craving.
+Hook: स एको मानुष आनन्दः । ते ये शतं मानुषा आनन्दाः । | स एक इन्द्रस्यानन्दः । स एकः प्रजापतेरानन्दः । | स एको ब्रह्मण आनन्दः । श्रोत्रियस्य चाकामहतस्य ।
+- A noble, vigorous youth | युवा साधुः आशिष्ठः
+- 100 times human joy | ते ये शतं मानुषा आनन्दाः
+- Joy of Indra | इन्द्रस्यानन्दः
+- Bliss of Prajāpati | प्रजापतेरानन्दः
+- The boundless ocean of Supreme Bliss | ब्रह्मण आनन्दः
 - Equal to every rung: the sage free from craving | श्रोत्रियस्य चाकामहतस्य
+
 
 ---
 
