@@ -285,40 +285,52 @@
       if (cur) stages.push(cur); return stages;
     }
 
-    function buildWordSearchGrid(items) {
-      const wordLists = items.map(it => ({ ...it, aks: splitAksharas(it.sa) })).sort((a, b) => b.aks.length - a.aks.length);
+   function buildWordSearchGrid(items) {
+      const wordLists = items
+        .map(it => ({ ...it, aks: splitAksharas(it.sa.replace(/\s+/g, "")) }))
+        .sort((a, b) => b.aks.length - a.aks.length);
+
       const maxLen = Math.max(5, ...wordLists.map(w => w.aks.length));
-      const N = maxLen > 5 ? 6 : 5;
+      const totalAks = wordLists.reduce((sum, w) => sum + w.aks.length, 0);
+
+      let startN = 5;
+      if (maxLen >= 7 || totalAks > 34 || wordLists.length > 10) startN = 7;
+      else if (maxLen === 6 || totalAks > 20 || wordLists.length > 7) startN = 6;
+
       const fillers = ["क","म","त","स","व","र","न","प","ल","ज","द","श","ह","ग"];
       const dirs = [[0,1],[1,0],[1,1],[1,-1],[0,-1],[-1,0],[-1,-1],[-1,1]];
 
-      for (let attempt = 0; attempt < 500; attempt++) {
-        const grid = Array.from({ length: N }, () => Array(N).fill(null)), placements = []; let ok = true;
-        for (const w of wordLists) {
-          const cands = [];
-          for (let r = 0; r < N; r++) for (let c = 0; c < N; c++) for (const [dr, dc] of dirs) {
-            const er = r + dr * (w.aks.length - 1), ec = c + dc * (w.aks.length - 1);
-            if (er < 0 || er >= N || ec < 0 || ec >= N) continue;
-            let fits = true; const cells = [];
-            for (let k = 0; k < w.aks.length; k++) {
-              const nr = r + dr * k, nc = c + dc * k;
-              if (grid[nr][nc] !== null && grid[nr][nc] !== w.aks[k]) { fits = false; break; }
-              cells.push([nr, nc]);
+      for (let N = startN; N <= 8; N++) {
+        for (let attempt = 0; attempt < 500; attempt++) {
+          const grid = Array.from({ length: N }, () => Array(N).fill(null)), placements = [];
+          let ok = true;
+          for (const w of wordLists) {
+            const cands = [];
+            for (let r = 0; r < N; r++) for (let c = 0; c < N; c++) for (const [dr, dc] of dirs) {
+              const er = r + dr * (w.aks.length - 1), ec = c + dc * (w.aks.length - 1);
+              if (er < 0 || er >= N || ec < 0 || ec >= N) continue;
+              let fits = true; const cells = [];
+              for (let k = 0; k < w.aks.length; k++) {
+                const nr = r + dr * k, nc = c + dc * k;
+                if (grid[nr][nc] !== null && grid[nr][nc] !== w.aks[k]) { fits = false; break; }
+                cells.push([nr, nc]);
+              }
+              if (fits) cands.push(cells);
             }
-            if (fits) cands.push(cells);
+            if (!cands.length) { ok = false; break; }
+            const chosen = cands[Math.floor(Math.random() * cands.length)];
+            chosen.forEach(([r, c], idx) => { grid[r][c] = w.aks[idx]; });
+            placements.push({ sa: w.sa, en: w.en, aks: w.aks, cells: chosen });
           }
-          if (!cands.length) { ok = false; break; }
-          const chosen = cands[Math.floor(Math.random() * cands.length)];
-          chosen.forEach(([r, c], idx) => { grid[r][c] = w.aks[idx]; });
-          placements.push({ sa: w.sa, en: w.en, aks: w.aks, cells: chosen });
-        }
-        if (ok) {
-          for (let r = 0; r < N; r++) for (let c = 0; c < N; c++) if (!grid[r][c]) grid[r][c] = fillers[Math.floor(Math.random() * fillers.length)];
-          return { N, grid, placements };
+          if (ok) {
+            for (let r = 0; r < N; r++) for (let c = 0; c < N; c++) if (!grid[r][c]) grid[r][c] = fillers[Math.floor(Math.random() * fillers.length)];
+            return { N, grid, placements };
+          }
         }
       }
-      return { N: 5, grid: Array.from({ length: 5 }, () => Array(5).fill("अ")), placements: [] };
+      return { N: startN, grid: Array.from({ length: startN }, () => Array(startN).fill("अ")), placements: [] };
     }
+    
 
     async function init() {
       const params = new URLSearchParams(location.search), deck = params.get("deck") || "TU", valli = params.get("valli") || "siksha", stageNum = parseInt(params.get("stage") || "1", 10);
