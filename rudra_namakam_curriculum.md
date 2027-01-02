@@ -94,13 +94,13 @@ Hook: Hear the five-syllable mantra emerge as the source of peace, maker of joy,
 
 ---
 
-## namakam | 7/13 | Dance in Opposites [Av 5, 6] | match | Medium
+## namakam | 7/13 | Dance in Opposites | match | Medium
 Ref: Anuvākas 5–6
-Hook: Look at the pairs of opposites—creator and destroyer, oldest and youngest, vast and small—held in cosmic balance.
+Hook: Look at the pairs of opposites—creator and destroyer, small and vast, oldest and youngest—held in cosmic balance.
 - भवः - रुद्रः | Creator - Destroyer | | नमो भवाय च रुद्राय च (Av 5) | Salutations to the source of existence and the remover of sorrow
 - कपर्दी - व्युप्तकेशः | Matted Hair - Shaven Head | | नमः कपर्दिने च व्युप्तकेशाय च (Av 5) | Salutations to the one with matted locks and the shaven-headed ascetic
-- ह्रस्वः - वामनः | Short - Dwarf | | नमो ह्रस्वाय च वामनाय च (Av 5) | Salutations to the small and the subtle
-- बृहत् - वर्षीयः | Vast - Elder | | नमो बृहते च वर्षीयसे च (Av 5) | Salutations to the vast and the most ancient
+- ह्रस्वः - बृहत् | Small - Vast | | नमो ह्रस्वाय च ... नमो बृहते च (Av 5) | Salutations to the small and to the vast
+- वामनः - वर्षीयः | Dwarf - Full-Grown Elder | | नमो वामनाय च ... नमो वर्षीयसे च (Av 5) | Salutations to the diminutive and to the ancient, full-grown one
 - ज्येष्ठः - कनिष्ठः | Oldest - Youngest | | नमो ज्येष्ठाय च कनिष्ठाय च (Av 6) | Salutations to the eldest and the youngest
 - पूर्वजः - अपरजः | First-Born - Last-Born | | नमः पूर्वजाय चापरजाय च (Av 6) | Salutations to the one born before all and after all
 - याम्यः - क्षेम्यः | Controller of Death - Grantor of Peace | | नमो याम्याय च क्षेम्याय च (Av 6) | Salutations to the ruler of restraint and the giver of safety
@@ -122,8 +122,7 @@ Hook: Travel across earth and sky, from thunderclouds and lightning to desert sa
 - इरिण्याय | Barren Land | | नम इरिण्याय च | Salutations to him even in arid wastelands
 - प्रपथ्याय | Beaten Path | | नमः प्रपथ्याय च | Salutations to him on well-traveled roads
 - किंशिलाय | Pebbly Ground | | नमः किंशिलाय च | Salutations to him on rocky, pebbly soil
-- क्षयणाय | Habitable Land | क्षि | नमः क्षयणाय च | Salutations to him in fertile homesteads
-- अवसन्याय | Still Water | | नमो अवसन्याय च | Salutations to him in calm, settled waters
+
 
 ---
 
