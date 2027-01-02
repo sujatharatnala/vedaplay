@@ -129,39 +129,38 @@ Hook: Travel across earth and sky, from thunderclouds and lightning to desert sa
 ## namakam | 9/13 | Shield Home & Herd [Av 10] | match | Medium
 Ref: Anuvāka 10
 Hook: Hear the chant turn tender and personal—a family prayer to keep elders, toddlers, parents, and cattle safe from harm.
-- दरिद्रन्नीललोहित | Oh Minimalist, Violet Lord | | द्रापे अन्धसस्पते दरिद्रन्नीललोहित | O possessionless minimalist of violet hue
-- एषां पुरुषाणामेषां पशूनाम् | These People, These Cattle | | एषां पुरुषाणामेषां पशूनाम् | Among these people and these herds
-- मा भेर्मा रो मो किञ्चनाममत् | Do Not Terrorise Even a Bit | | मा भेर्मा रो मो किञ्चनाममत् | Let none be frightened or suffer harm
-- मा महान्तं मा अर्भकम् | Do Not Harm Elders & Toddlers | | मा नो महान्तमुत मा नो अर्भकम् | Do not strike our elders or toddlers
-- मा उक्षन्तं मा उक्षितम् | Do Not Harm Growing & Full-Grown | | मा न उक्षन्तमुत मा न उक्षितम् | Do not strike growing youth or adults
-- मा पितरं मातरं प्रियाः | Do Not Harm Father, Mother & Loved Ones | | मा नो वधीः पितरं मोत मातरं प्रियाः | Do not harm father, mother, or dear ones
-- मा तोके तनये आयुषि | Do Not Harm Children, Lineage & Lifespan | | मा नस्तोके तनये मा न आयुषि रीरिषः | Do not injure children, descendants, or lifespan
-- मा गोषु मा अश्वेषु वीरान् | Do Not Harm Cattle, Horses & Heroes | | मा नो गोषु मा नो अश्वेषु रीरिषो वीरान् | Do not harm cows, horses, or brave heroes
+- Oh Minimalist, Violet Lord | दरिद्रन्नीललोहित | | द्रापे अन्धसस्पते दरिद्रन्नीललोहित | O possessionless minimalist of violet hue
+- These People, These Cattle | एषां पुरुषाणामेषां पशूनाम् | | एषां पुरुषाणामेषां पशूनाम् | Among these people and these herds
+- Do Not Terrorise Even a Bit | मा भेर्मा रो मो किञ्चनाममत् | | मा भेर्मा रो मो किञ्चनाममत् | Let none be frightened or suffer harm
+- Do Not Harm Elders & Toddlers | मा महान्तं मा अर्भकम् | | मा नो महान्तमुत मा नो अर्भकम् | Do not strike our elders or toddlers
+- Do Not Harm Growing & Full-Grown | मा उक्षन्तं मा उक्षितम् | | मा न उक्षन्तमुत मा न उक्षितम् | Do not strike growing youth or adults
+- Do Not Harm Father, Mother & Loved Ones | मा पितरं मातरं प्रियाः | | मा नो वधीः पितरं मोत मातरं प्रियाः | Do not harm father, mother, or dear ones
+- Do Not Harm Children, Lineage & Lifespan | मा तोके तनये आयुषि | | मा नस्तोके तनये मा न आयुषि रीरिषः | Do not injure children, descendants, or lifespan
+- Do Not Harm Cattle, Horses & Heroes | मा गोषु मा अश्वेषु वीरान् | | मा नो गोषु मा नो अश्वेषु रीरिषो वीरान् | Do not harm cows, horses, or brave heroes
 
 ---
 
 ## namakam | 10/13 | Rudras in the Elements [Av 11] | match | Hard
 Ref: Anuvāka 11
 Hook: Look up, around, and within as countless Rudras fill earth, mid-sky, heaven, fire, and water, using nature's forces as arrows.
-- सहस्राणि सहस्रशो ये रुद्राः | Thousands & Thousands of Rudras | | सहस्राणि सहस्रशो ये रुद्रा अधि भूम्याम् | Countless Rudras across the earth
-- ये पृथिव्यां येषामन्नमिषवः | On Earth — Food Is Their Arrow | | नमो रुद्रेभ्यो ये पृथिव्यां येषामन्नमिषवः | Rudras on earth whose arrows are food
-- येऽन्तरिक्षे तेषां वात इषवः | In Mid-Sky — Wind Is Their Arrow | | येऽन्तरिक्षे तेषां वात इषवः | Rudras in mid-sky whose arrows are winds
-- ये दिवि तेषां वर्षमिषवः | In Heaven — Rain Is Their Arrow | | ये दिवि तेषां वर्षमिषवः | Rudras in heaven whose arrows are rains
-- यो रुद्रो अग्नौ यो अप्सु य ओषधीषु | In Fire, Waters & Healing Plants | | यो रुद्रो अग्नौ यो अप्सु य ओषधीषु | Rudra dwelling in fire, waters, and herbs
-- यो रुद्रो विश्वा भुवना आविवेश | Entered All Worlds, Salutations | | यो रुद्रो विश्वा भुवना आविवेश तस्मै रुद्राय नमो अस्तु | Salutations to Rudra who pervades all worlds
+- Thousands & Thousands of Rudras | सहस्राणि सहस्रशो ये रुद्राः | | सहस्राणि सहस्रशो ये रुद्रा अधि भूम्याम् | Countless Rudras across the earth
+- On Earth — Food Is Their Arrow | ये पृथिव्यां येषामन्नमिषवः | | नमो रुद्रेभ्यो ये पृथिव्यां येषामन्नमिषवः | Rudras on earth whose arrows are food
+- In Mid-Sky — Wind Is Their Arrow | येऽन्तरिक्षे तेषां वात इषवः | | येऽन्तरिक्षे तेषां वात इषवः | Rudras in mid-sky whose arrows are winds
+- In Heaven — Rain Is Their Arrow | ये दिवि तेषां वर्षमिषवः | | ये दिवि तेषां वर्षमिषवः | Rudras in heaven whose arrows are rains
+- In Fire, Waters & Healing Plants | यो रुद्रो अग्नौ यो अप्सु य ओषधीषु | | यो रुद्रो अग्नौ यो अप्सु य ओषधीषु | Rudra dwelling in fire, waters, and herbs
+- Entered All Worlds, Salutations | यो रुद्रो विश्वा भुवना आविवेश | | यो रुद्रो विश्वा भुवना आविवेश तस्मै रुद्राय नमो अस्तु | Salutations to Rudra who pervades all worlds
 
 ---
 
 ## namakam | 11/13 | Ten-Finger Bow Down [Av 11] | match | Hard
 Ref: Anuvāka 11
 Hook: Fold all ten fingers and bow in every direction—surrender bitterness, invoke healing, and break free like a ripe fruit.
-- दश प्राचीः दश दक्षिणा | Ten Fingers to East & South | | दश प्राचीर्दश दक्षिणा | Ten joined fingers bowing to the east and south
-- दश प्रतीचीः दश उदीचीः दश ऊर्ध्वाः तेभ्यः नमः | To West, North & Sky Above | | दश प्रतीचीर्दशोदीचीर्दशोर्ध्वास्तेभ्यो नमः | Ten to the west, north, and sky above—salutations
-- यं द्विष्मः यः च नः द्वेष्टि तं जम्भे दधामि | Whomsoever We Hate — We Throw Into His Jaws | | ते यं द्विष्मो यश्च नो द्वेष्टि तं वो जम्भे दधामि | Whomsoever we hate and who hates us, we place into your jaws
-- त्र्यम्बकं यजामहे सुगन्धिं पुष्टिवर्धनम् | Fragrant Three-Eyed Lord | | त्र्यम्बकं यजामहे सुगन्धिं पुष्टिवर्धनम् | We worship the fragrant three-eyed Lord who nourishes growth
-- उर्वारुकमिव बन्धनात् | Release Us Like a Ripe Cucumber | | उर्वारुकमिव बन्धनान्मृत्योर्मुक्षीय मामृतात् | Free us from bondage like a ripe cucumber from its vine
-- अयं मे हस्तो भगवान् | This Hand of Mine Is Divine | | अयं मे हस्तो भगवानयं मे विश्वभेषजः | This hand of mine is blessed and holds all healing
-
+- Ten Fingers to East & South | दश प्राचीः दश दक्षिणा | | दश प्राचीर्दश दक्षिणा | Ten joined fingers bowing to the east and south
+- To West, North & Sky Above | दश प्रतीचीः दश उदीचीः दश ऊर्ध्वाः तेभ्यः नमः | | दश प्रतीचीर्दशोदीचीर्दशोर्ध्वास्तेभ्यो नमः | Ten to the west, north, and sky above—salutations
+- Whomsoever We Hate — We Throw Into His Jaws | यं द्विष्मः यः च नः द्वेष्टि तं जम्भे दधामि | | ते यं द्विष्मो यश्च नो द्वेष्टि तं वो जम्भे दधामि | Whomsoever we hate and who hates us, we place into your jaws
+- Fragrant Three-Eyed Lord | त्र्यम्बकं यजामहे सुगन्धिं पुष्टिवर्धनम् | | त्र्यम्बकं यजामहे सुगन्धिं पुष्टिवर्धनम् | We worship the fragrant three-eyed Lord who nourishes growth
+- Release Us Like a Ripe Cucumber | उर्वारुकमिव बन्धनात् | | उर्वारुकमिव बन्धनान्मृत्योर्मुक्षीय मामृतात् | Free us from bondage like a ripe cucumber from its vine
+- This very Hand of Mine Is Divine | अयं मे हस्तो भगवान् | | अयं मे हस्तो भगवानयं मे विश्वभेषजः | This hand of mine is blessed and holds all healing
 ---
 
 ## namakam | 12/13 | Verbs: His Action Words | word-search | Hard
