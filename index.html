@@ -45,6 +45,21 @@
         </svg>
         <div class="brand">vedaplay</div>
       </div>
+
+      <!-- Hidden symbol for the cute mustard bow -->
+      <svg width="0" height="0" style="position:absolute; visibility:hidden;" aria-hidden="true">
+        <defs>
+          <symbol id="icon-bow" viewBox="0 0 128 128">
+            <path d="M36 20 C76 24, 104 52, 108 92 C98 94, 92 88, 90 78 C86 56, 72 42, 50 38 C40 36, 34 30, 36 20 Z" fill="#F8D030" stroke="#121212" stroke-width="5.5" stroke-linejoin="round"/>
+            <line x1="36" y1="22" x2="106" y2="92" stroke="#121212" stroke-width="4.5" stroke-linecap="round"/>
+            <line x1="22" y1="106" x2="98" y2="30" stroke="#121212" stroke-width="5.5" stroke-linecap="round"/>
+            <polygon points="104,24 78,28 100,50" fill="#F8D030" stroke="#121212" stroke-width="5.5" stroke-linejoin="round"/>
+            <path d="M22 106 L18 90 M22 106 L38 110" stroke="#121212" stroke-width="5.5" stroke-linecap="round"/>
+          </symbol>
+        </defs>
+      </svg>
+
+      
       <div class="tagline">Sanskrit Word Games</div>
     </header>
 
@@ -64,6 +79,15 @@
       .deck-card.rudram .play-btn { background: #B85042; border-color: #B85042; color: #FFFFFF; }
       .upcoming.suktam-m   { border-left: 4px solid #2B547E; padding-left: 10px; }
       .upcoming.suktam-f   { border-left: 4px solid #A63A50; padding-left: 10px; }
+
+      .valli-head {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+      }
+      .deck-icon {
+        flex-shrink: 0;
+      }
     </style>
 
     <h1>Welcome Gamer. Come on in!</h1>
@@ -72,50 +96,53 @@
     <p>Step into <strong>Find the Word</strong>, <strong>Connections</strong>, and <strong>Match the Pairs</strong>. Explore vibrant Devanāgarī puzzle sheets across <strong>Easy</strong>, <strong>Medium</strong>, and <strong>Hard</strong> levels, with bite-sized mini-lessons.</p>
     <p>Come for the fun, take home new words and connections!</p>
 
-    <div class="section-label">Taittirīya Upaniṣad · 33 Games</div>
-    <p class="section-sub">Ancient forest dialogues on sound, the five inner layers of self, and the joy of truth.</p>
-
+   <!-- 1. Śīkṣā Vallī (Bird) -->
     <div class="deck-card upanishad">
       <div>
-        <div class="valli-head"><span class="valli-sa">शीक्षावल्ली</span><span class="valli-count">· 17 Games</span></div>
+        <div class="valli-head">
+          <svg class="deck-icon" width="24" height="24" viewBox="0 0 128 128" aria-hidden="true"><use href="#brand-bird"/></svg>
+          <span class="valli-sa">शीक्षावल्ली</span><span class="valli-count">· 17 Games</span>
+        </div>
         <div class="valli-desc">Phonetics, cosmic cities, sacred 3s &amp; 5s, and graduation vows.</div>
       </div>
       <a class="play-btn" href="play.html?deck=TU&valli=siksha&stage=1">Play →</a>
     </div>
 
+    <!-- 2. Brahmānanda Vallī (Bird) -->
     <div class="deck-card upanishad">
       <div>
-        <div class="valli-head"><span class="valli-sa">ब्रह्मानन्दवल्ली</span><span class="valli-count">· 11 Games</span></div>
+        <div class="valli-head">
+          <svg class="deck-icon" width="24" height="24" viewBox="0 0 128 128" aria-hidden="true"><use href="#brand-bird"/></svg>
+          <span class="valli-sa">ब्रह्मानन्दवल्ली</span><span class="valli-count">· 11 Games</span>
+        </div>
         <div class="valli-desc">The five inner sheaths, cosmic creation, and the ladder of bliss.</div>
       </div>
       <a class="play-btn" href="play.html?deck=TU&valli=brahmananda&stage=1">Play →</a>
     </div>
 
+    <!-- 3. Bhṛgu Vallī (Bird) -->
     <div class="deck-card upanishad">
       <div>
-        <div class="valli-head"><span class="valli-sa">भृगुवल्ली</span><span class="valli-count">· 5 Games</span></div>
+        <div class="valli-head">
+          <svg class="deck-icon" width="24" height="24" viewBox="0 0 128 128" aria-hidden="true"><use href="#brand-bird"/></svg>
+          <span class="valli-sa">भृगुवल्ली</span><span class="valli-count">· 5 Games</span>
+        </div>
         <div class="valli-desc">Gateways to Brahman, deep inquiry, sacred food vows, and oneness.</div>
       </div>
       <a class="play-btn" href="play.html?deck=TU&valli=bhrugu&stage=1">Play →</a>
     </div>
 
-    <div class="section-label">Śrī Rudram · 13 Games</div>
-    <p class="section-sub">A Vedic hymn turning fierce awe into peace—seeing the divine in nature, craft, and every direction.</p>
-
+    <!-- 4. Rudra Namakam (Bow) -->
     <div class="deck-card rudram">
       <div>
-        <div class="valli-head"><span class="valli-sa">🏹 रुद्रनमकम्</span><span class="valli-count">· 13 Games</span></div>
+        <div class="valli-head">
+          <svg class="deck-icon" width="24" height="24" viewBox="0 0 128 128" aria-hidden="true"><use href="#icon-bow"/></svg>
+          <span class="valli-sa">रुद्रनमकम्</span><span class="valli-count">· 13 Games</span>
+        </div>
         <div class="valli-desc">Ask the divine to lay down angry weapons, trace his walk through dawn colors, forests, crafts, landscapes, and opposites, pray protection for the whole village, meet him marching in thousands, and end in a grand salutation—plus two bonus verb lessons.</div>
       </div>
       <a class="play-btn" href="play.html?deck=rudra_namakam&valli=namakam&stage=1">Play →</a>
     </div>
-
-    <div class="section-label">Upcoming Decks</div>
-
-    <div class="upcoming suktam-m"><strong>पुरुषसूक्तम् · नारायणसूक्तम् · विष्णुसूक्तम्</strong> · <em>Curating</em></div>
-    <div class="upcoming suktam-f"><strong>श्रीसूक्तम् · भूसूक्तम् · दुर्गासूक्तम् · मेधासूक्तम्</strong> · <em>Curating</em></div>
-    <div class="upcoming"><strong>चमकम् (Camakam)</strong> · <em>Curating</em></div>
-
 
     <footer>
       <div><strong>Dedication</strong></div>
